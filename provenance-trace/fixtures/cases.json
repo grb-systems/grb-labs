@@ -1,0 +1,3915 @@
+[
+  {
+    "id": "PT01",
+    "description": "Bound negation reversal with exact literal replay (semantic reversal remains a human observation)",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT02",
+    "description": "Same endpoint bytes and pins; remove transformation record only",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": null
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT03",
+    "description": "Correct source coordinate; exact copy",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial did not establish approval.",
+        "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "copy"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      }
+    }
+  },
+  {
+    "id": "PT04",
+    "description": "Same exact body bytes at wrong source coordinate; pins and transform unchanged",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-B",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-B",
+          "relative_path": "other.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial did not establish approval.",
+        "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "copy"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      }
+    }
+  },
+  {
+    "id": "PT05",
+    "description": "Declared endpoints, no historical handle, no operation",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": null,
+        "operation": null
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT06",
+    "description": "Supplied record handle without operation",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": null
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT07",
+    "description": "Unsupported external transformation; record handle supplied",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "external",
+          "description": "human redaction"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT08",
+    "description": "Declared copy contradicted by nonidentical derivative",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "copy"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT09",
+    "description": "Native Source Return non-recovery receipt",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "source_unavailable",
+        "detail": "source or selected root could not be resolved within scope",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": null,
+          "byte_count": null,
+          "hash_match": null,
+          "line_count": null
+        },
+        "span": null,
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT10",
+    "description": "Derivative not supplied",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": null,
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT11",
+    "description": "Tamper with source receipt span body only",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "changed"
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT12",
+    "description": "Tamper with derivative text only",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "changed",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT13",
+    "description": "Mismatch independently supplied source pin",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT14",
+    "description": "Mismatch independently supplied derivative pin",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    }
+  },
+  {
+    "id": "PT15",
+    "description": "Same correct source receipt, wrong coordinate in declared link",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-B",
+            "relative_path": "other.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT16",
+    "description": "Correct bound endpoints, derivative pin in link differs",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT17",
+    "description": "Literal old text contradicts selected byte interval",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did yes establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT18",
+    "description": "Literal replay produces wrong derivative",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "did establish"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT19",
+    "description": "Out-of-range byte interval",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 500,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT20",
+    "description": "Boolean is not an integer offset",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": true,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT21",
+    "description": "Operation supplied, no historical record handle; replay still reproducible",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": null,
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT22",
+    "description": "Derivative coordinate mismatch (same bytes)",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-D",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT23",
+    "description": "Contradictory source receipt coordinates",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "other",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT24",
+    "description": "Disallow unqualified authority assertion in trace operation",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established",
+          "authorized": true
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT25",
+    "description": "Missing source expected pin; invalid independent expectation",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "request_expected_sha256": null,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "byte_count": 37,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 37,
+          "expected_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "observed_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "hash_match": true,
+          "text": "The trial did not establish approval."
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "The trial established approval.",
+        "observed_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 10,
+          "end_byte_exclusive": 27,
+          "old_text": "did not establish",
+          "new_text": "established"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        }
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+      }
+    }
+  },
+  {
+    "id": "PT26",
+    "description": "Source and derivative exact CRLF copy",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87",
+          "request_expected_sha256": null,
+          "expected_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87",
+          "byte_count": 11,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 11,
+          "expected_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87",
+          "observed_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87",
+          "hash_match": true,
+          "text": "r\u00e9serv\u00e9\r\n"
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "r\u00e9serv\u00e9\r\n",
+        "observed_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "copy"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87"
+      }
+    }
+  },
+  {
+    "id": "PT27",
+    "description": "Invalid UTF-8 byte boundary (split multibyte character)",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+          "request_expected_sha256": null,
+          "expected_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+          "byte_count": 3,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 3,
+          "expected_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+          "observed_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+          "hash_match": true,
+          "text": "\u00e9x"
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "x",
+        "observed_sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 1,
+          "end_byte_exclusive": 2,
+          "old_text": "",
+          "new_text": ""
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881"
+      }
+    }
+  },
+  {
+    "id": "PT28",
+    "description": "Exact multibyte literal edit",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+          "request_expected_sha256": null,
+          "expected_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+          "byte_count": 3,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 3,
+          "expected_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+          "observed_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+          "hash_match": true,
+          "text": "\u00e9x"
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "\u00eax",
+        "observed_sha256": "e347c4a1a96bd93119402182e6e910e5ec55d2de6c756e3e75ba729db59f2d58"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "e347c4a1a96bd93119402182e6e910e5ec55d2de6c756e3e75ba729db59f2d58"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 0,
+          "end_byte_exclusive": 2,
+          "old_text": "\u00e9",
+          "new_text": "\u00ea"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "e347c4a1a96bd93119402182e6e910e5ec55d2de6c756e3e75ba729db59f2d58"
+      }
+    }
+  },
+  {
+    "id": "PT29",
+    "description": "D177-shaped synthetic amendment replay, not the original D177 history",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+          "request_expected_sha256": null,
+          "expected_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+          "byte_count": 16,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 16,
+          "expected_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+          "observed_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+          "hash_match": true,
+          "text": "Attempt recorded"
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "Attempt recorded; delivery unverified",
+        "observed_sha256": "27bc35972afa1fadd71fa4f58026d8e965bd39541ff5c85009ea76b834a4f522"
+      },
+      "transformation": {
+        "source": {
+          "coordinate": {
+            "source_id": "source-C",
+            "relative_path": "original.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5"
+        },
+        "derivative": {
+          "coordinate": {
+            "source_id": "derived-C",
+            "relative_path": "derivative.txt",
+            "version": "v1",
+            "start_line": 1,
+            "end_line": 1
+          },
+          "expected_span_sha256": "27bc35972afa1fadd71fa4f58026d8e965bd39541ff5c85009ea76b834a4f522"
+        },
+        "record_handle": "transformation-log:1",
+        "operation": {
+          "kind": "literal_replace",
+          "start_byte": 16,
+          "end_byte_exclusive": 16,
+          "old_text": "",
+          "new_text": "; delivery unverified"
+        }
+      }
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "27bc35972afa1fadd71fa4f58026d8e965bd39541ff5c85009ea76b834a4f522"
+      }
+    }
+  },
+  {
+    "id": "PT30",
+    "description": "D177-shaped same endpoints, no transformation record",
+    "packet": {
+      "schema_version": "1.0",
+      "source_receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-source-return-first-cast",
+        "status": "resolved_matched_source_and_span",
+        "detail": "Exactly addressed text recovered within scope; no provenance, semantic or authority qualification follows.",
+        "requested": {
+          "source_id": "source-C",
+          "start_line": 1,
+          "end_line": 1,
+          "expected_sha256": null,
+          "expected_span_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+          "expected_version": "v1"
+        },
+        "source": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "representation": "utf8-text",
+          "declared_version": "v1",
+          "expected_version": "v1",
+          "version_match": true,
+          "manifest_expected_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+          "request_expected_sha256": null,
+          "expected_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+          "expected_pin_origin": "manifest",
+          "observed_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+          "byte_count": 16,
+          "hash_match": true,
+          "line_count": 1
+        },
+        "span": {
+          "start_line": 1,
+          "end_line": 1,
+          "byte_count": 16,
+          "expected_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+          "observed_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+          "hash_match": true,
+          "text": "Attempt recorded"
+        },
+        "scope": {
+          "operation": "one caller-specified local UTF-8 source occurrence",
+          "root": "caller-selected root",
+          "line_basis": "1-based inclusive; LF delimiters retained, CRLF retained; no phantom final line",
+          "max_source_bytes": 8388608,
+          "max_span_bytes": 65536,
+          "max_manifest_bytes": 1048576,
+          "max_request_bytes": 65536,
+          "search_or_fallback": false,
+          "external_access": false,
+          "source_mutation": false
+        },
+        "qualification": {
+          "manifest_identity": "caller_supplied_mapping_not_authenticated",
+          "version_label": "caller_supplied_label_not_authenticated",
+          "expected_fingerprint_origin": "caller_supplied_not_independently_verified",
+          "provenance_authenticity": "not_verified",
+          "semantic_applicability": "not_evaluated",
+          "source_completeness": "not_established",
+          "authority_granted": false,
+          "actuation": "none",
+          "boundary_strength": "bounded local read; not a hostile-filesystem sandbox or authorization gate"
+        },
+        "next_action": "No automatic further action; requalify any subsequent examination separately."
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "text": "Attempt recorded; delivery unverified",
+        "observed_sha256": "27bc35972afa1fadd71fa4f58026d8e965bd39541ff5c85009ea76b834a4f522"
+      },
+      "transformation": null
+    },
+    "pins": {
+      "schema_version": "1.0",
+      "source": {
+        "coordinate": {
+          "source_id": "source-C",
+          "relative_path": "original.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5"
+      },
+      "derivative": {
+        "coordinate": {
+          "source_id": "derived-C",
+          "relative_path": "derivative.txt",
+          "version": "v1",
+          "start_line": 1,
+          "end_line": 1
+        },
+        "expected_span_sha256": "27bc35972afa1fadd71fa4f58026d8e965bd39541ff5c85009ea76b834a4f522"
+      }
+    }
+  }
+]

@@ -38,6 +38,23 @@ py -3 source-return/tests/run_frozen_cases.py
 
 These are synthetic local trials, not production, Tower, authentication, or semantic qualification. No automated recruitment or integration is implied.
 
+## Third specimen — Provenance Trace PROTO v0.1
+
+[Provenance Trace](provenance-trace/README.md) binds a supplied Source Return span and an addressed derivative against separately supplied coordinate and span pins, then attempts one declared, bounded literal operation. It keeps endpoint binding, replay, history, semantic meaning and authority distinct.
+
+[Qualification record](provenance-trace/TEST_STATUS.md) · [Native Windows result](provenance-trace/results/windows_run.json) · [Paired observations](provenance-trace/results/paired_composition.json)
+
+Linux and native Windows 11: 30/30 frozen cases passed on each; four separate paired observations with unchanged Preservation Check and Source Return also matched expected outcomes. An exactly reproduced negation reversal can still be semantically unfaithful; identical bytes at a wrong occurrence fail coordinate binding. Neither replay nor a supplied record handle establishes historical attribution or authority.
+
+From the repository root:
+
+```powershell
+py -3 provenance-trace/provenance_trace.py --packet provenance-trace/fixtures/example_packet.json --pins provenance-trace/fixtures/example_pins.json
+py -3 provenance-trace/tests/run_frozen_cases.py
+```
+
+These are bounded synthetic local tests, not a historical provenance registry or a semantic verifier. No automatic integration or production qualification.
+
 ## License
 
 GPL-3.0-only. See [LICENSE](LICENSE). This license covers the software and accompanying lab materials in this repository. The separate GRB architectural repositories retain their respective licenses.

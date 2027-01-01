@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "coordinate": {
+      "source_id": "source-C",
+      "relative_path": "original.txt",
+      "version": "v1",
+      "start_line": 1,
+      "end_line": 1
+    },
+    "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8"
+  },
+  "derivative": {
+    "coordinate": {
+      "source_id": "derived-C",
+      "relative_path": "derivative.txt",
+      "version": "v1",
+      "start_line": 1,
+      "end_line": 1
+    },
+    "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b"
+  }
+}

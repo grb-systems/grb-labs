@@ -1,0 +1,2869 @@
+{
+  "standing": "synthetic deterministic replay and negative-contour qualification only",
+  "python": "3.14.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "expected_sha256": "5d2ec34382ec9436b38c7131573c68a367ce4c715d6c98de9b9a384c6797f05e",
+  "implementation_sha256": "9655cda31b88fb276405170b9f5ef83aa3140d89f9f664b284ef5dea3a524b33",
+  "totals": {
+    "passed": 30,
+    "failed": 0
+  },
+  "results": [
+    {
+      "case": "PT01",
+      "description": "Bound negation reversal with exact literal replay (semantic reversal remains a human observation)",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "reproduced",
+        "exit_code": 0
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "reproduced",
+        "exit_code": 0
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "reproduced",
+          "record_handle_as_supplied": "transformation-log:1",
+          "operation_kind": "literal_replace",
+          "interval": {
+            "start_byte": 10,
+            "end_byte_exclusive": 27
+          },
+          "reproduced_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+          "derivative_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+          "exact_bytes_match": true
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT02",
+      "description": "Same endpoint bytes and pins; remove transformation record only",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "none_supplied",
+        "reproduction": "unresolved",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "none_supplied",
+        "reproduction": "unresolved",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "none_supplied",
+          "binding_status": "not_examined",
+          "reproduction_status": "unresolved"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT03",
+      "description": "Correct source coordinate; exact copy",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "reproduced",
+        "exit_code": 0
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "reproduced",
+        "exit_code": 0
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "reproduced",
+          "record_handle_as_supplied": "transformation-log:1",
+          "operation_kind": "copy",
+          "reproduced_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "derivative_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "exact_bytes_match": true
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT04",
+      "description": "Same exact body bytes at wrong source coordinate; pins and transform unchanged",
+      "status": "passed",
+      "expected": {
+        "source": "coordinate_mismatch",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "coordinate_mismatch",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-B",
+              "relative_path": "other.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": false,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "coordinate_mismatch",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "not_examined",
+          "reproduction_status": "not_attempted",
+          "record_handle_as_supplied": "transformation-log:1"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT05",
+      "description": "Declared endpoints, no historical handle, no operation",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "declaration_only",
+        "reproduction": "declared_only",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "declaration_only",
+        "reproduction": "declared_only",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "declaration_only",
+          "binding_status": "bound",
+          "reproduction_status": "declared_only"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT06",
+      "description": "Supplied record handle without operation",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "documented_not_reproduced",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "documented_not_reproduced",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "documented_not_reproduced",
+          "record_handle_as_supplied": "transformation-log:1"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT07",
+      "description": "Unsupported external transformation; record handle supplied",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "unsupported",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "unsupported",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "unsupported",
+          "record_handle_as_supplied": "transformation-log:1",
+          "operation_kind": "external"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT08",
+      "description": "Declared copy contradicted by nonidentical derivative",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "contradicted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "contradicted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "contradicted",
+          "record_handle_as_supplied": "transformation-log:1",
+          "operation_kind": "copy",
+          "reproduced_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+          "derivative_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+          "exact_bytes_match": false
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT09",
+      "description": "Native Source Return non-recovery receipt",
+      "status": "passed",
+      "expected": {
+        "source": "unresolved",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "unresolved",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "status": "unresolved",
+            "source_return_status": "source_unavailable"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "not_examined",
+          "reproduction_status": "not_attempted",
+          "record_handle_as_supplied": "transformation-log:1"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT10",
+      "description": "Derivative not supplied",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "unresolved",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "unresolved",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "status": "unresolved",
+            "detail": "addressed derivative absent"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "not_examined",
+          "reproduction_status": "not_attempted",
+          "record_handle_as_supplied": "transformation-log:1"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT11",
+      "description": "Tamper with source receipt span body only",
+      "status": "passed",
+      "expected": {
+        "source": "receipt_inconsistent",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "receipt_inconsistent",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "status": "receipt_inconsistent",
+            "detail": "Supplied source receipt is not a consistent supported span receipt."
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "not_examined",
+          "reproduction_status": "not_attempted",
+          "record_handle_as_supplied": "transformation-log:1"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT12",
+      "description": "Tamper with derivative text only",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "receipt_inconsistent",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "receipt_inconsistent",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "status": "receipt_inconsistent",
+            "detail": "Supplied addressed derivative is inconsistent."
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "not_examined",
+          "reproduction_status": "not_attempted",
+          "record_handle_as_supplied": "transformation-log:1"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT13",
+      "description": "Mismatch independently supplied source pin",
+      "status": "passed",
+      "expected": {
+        "source": "fingerprint_mismatch",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "fingerprint_mismatch",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "coordinate_match": true,
+            "fingerprint_match": false,
+            "byte_count": 37,
+            "status": "fingerprint_mismatch",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "not_examined",
+          "reproduction_status": "not_attempted",
+          "record_handle_as_supplied": "transformation-log:1"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT14",
+      "description": "Mismatch independently supplied derivative pin",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "fingerprint_mismatch",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "fingerprint_mismatch",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "coordinate_match": true,
+            "fingerprint_match": false,
+            "byte_count": 31,
+            "status": "fingerprint_mismatch"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "not_examined",
+          "reproduction_status": "not_attempted",
+          "record_handle_as_supplied": "transformation-log:1"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT15",
+      "description": "Same correct source receipt, wrong coordinate in declared link",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "mismatch",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "mismatch",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "mismatch",
+          "reproduction_status": "not_attempted",
+          "record_handle_as_supplied": "transformation-log:1"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT16",
+      "description": "Correct bound endpoints, derivative pin in link differs",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "mismatch",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "mismatch",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "mismatch",
+          "reproduction_status": "not_attempted",
+          "record_handle_as_supplied": "transformation-log:1"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT17",
+      "description": "Literal old text contradicts selected byte interval",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "contradicted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "contradicted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "contradicted",
+          "record_handle_as_supplied": "transformation-log:1",
+          "operation_kind": "literal_replace",
+          "interval": {
+            "start_byte": 10,
+            "end_byte_exclusive": 27
+          },
+          "detail": "literal old bytes do not match addressed span"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT18",
+      "description": "Literal replay produces wrong derivative",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "contradicted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "contradicted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "contradicted",
+          "record_handle_as_supplied": "transformation-log:1",
+          "operation_kind": "literal_replace",
+          "interval": {
+            "start_byte": 10,
+            "end_byte_exclusive": 27
+          },
+          "reproduced_span_sha256": "c3714ff86c3f57e2277d8b1e325f9286a394e9d0e8def1e138b86c7d47279d76",
+          "derivative_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+          "exact_bytes_match": false
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT19",
+      "description": "Out-of-range byte interval",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "invalid",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "invalid",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "invalid",
+          "record_handle_as_supplied": "transformation-log:1",
+          "operation_kind": "literal_replace"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT20",
+      "description": "Boolean is not an integer offset",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "invalid",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "invalid",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "invalid",
+          "record_handle_as_supplied": "transformation-log:1",
+          "operation_kind": "literal_replace"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT21",
+      "description": "Operation supplied, no historical record handle; replay still reproducible",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "declaration_only",
+        "reproduction": "reproduced",
+        "exit_code": 0
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "declaration_only",
+        "reproduction": "reproduced",
+        "exit_code": 0
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "declaration_only",
+          "binding_status": "bound",
+          "reproduction_status": "reproduced",
+          "operation_kind": "literal_replace",
+          "interval": {
+            "start_byte": 10,
+            "end_byte_exclusive": 27
+          },
+          "reproduced_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+          "derivative_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+          "exact_bytes_match": true
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT22",
+      "description": "Derivative coordinate mismatch (same bytes)",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "coordinate_mismatch",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "coordinate_mismatch",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-D",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": false,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "coordinate_mismatch"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "not_examined",
+          "reproduction_status": "not_attempted",
+          "record_handle_as_supplied": "transformation-log:1"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT23",
+      "description": "Contradictory source receipt coordinates",
+      "status": "passed",
+      "expected": {
+        "source": "receipt_inconsistent",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "receipt_inconsistent",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "status": "receipt_inconsistent",
+            "detail": "Supplied source receipt is not a consistent supported span receipt."
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "not_examined",
+          "reproduction_status": "not_attempted",
+          "record_handle_as_supplied": "transformation-log:1"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT24",
+      "description": "Disallow unqualified authority assertion in trace operation",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "invalid",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "invalid",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "expected_span_sha256": "811a15bd6d2a640b6a5113234fd3e149f0ac8ebcd5e7155ffe9e31142936b7e8",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "expected_span_sha256": "5a2525be82a31c827e3424544de7a89ae6a365d2ce5acb393848dc800f77b79b",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 31,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "invalid",
+          "record_handle_as_supplied": "transformation-log:1",
+          "operation_kind": "literal_replace"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT25",
+      "description": "Missing source expected pin; invalid independent expectation",
+      "status": "passed",
+      "expected": {
+        "source": "not_examined",
+        "derivative": "not_examined",
+        "link": "not_examined",
+        "record": "not_examined",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "not_examined",
+        "derivative": "not_examined",
+        "link": "not_examined",
+        "record": "not_examined",
+        "reproduction": "not_attempted",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "input_invalid",
+        "endpoint_binding": {
+          "source": {
+            "status": "not_examined"
+          },
+          "derivative": {
+            "status": "not_examined"
+          }
+        },
+        "transformation": {
+          "record_standing": "not_examined",
+          "binding_status": "not_examined",
+          "reproduction_status": "not_attempted"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT26",
+      "description": "Source and derivative exact CRLF copy",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "reproduced",
+        "exit_code": 0
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "reproduced",
+        "exit_code": 0
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87",
+            "expected_span_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 11,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87",
+            "expected_span_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 11,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "reproduced",
+          "record_handle_as_supplied": "transformation-log:1",
+          "operation_kind": "copy",
+          "reproduced_span_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87",
+          "derivative_span_sha256": "ea6b4db8aea002ab123aa1bf7cc15708e3f9f7255119f7e75bb39286cf326b87",
+          "exact_bytes_match": true
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT27",
+      "description": "Invalid UTF-8 byte boundary (split multibyte character)",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "invalid",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "invalid",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+            "expected_span_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 3,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+            "expected_span_sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 1,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "invalid",
+          "record_handle_as_supplied": "transformation-log:1",
+          "operation_kind": "literal_replace"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT28",
+      "description": "Exact multibyte literal edit",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "reproduced",
+        "exit_code": 0
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "reproduced",
+        "exit_code": 0
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+            "expected_span_sha256": "75ffd91e9de1dcdd5f349e17f877dd3ea559667e1bdbf4c8f3560ca0b81a0b02",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 3,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "e347c4a1a96bd93119402182e6e910e5ec55d2de6c756e3e75ba729db59f2d58",
+            "expected_span_sha256": "e347c4a1a96bd93119402182e6e910e5ec55d2de6c756e3e75ba729db59f2d58",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 3,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "reproduced",
+          "record_handle_as_supplied": "transformation-log:1",
+          "operation_kind": "literal_replace",
+          "interval": {
+            "start_byte": 0,
+            "end_byte_exclusive": 2
+          },
+          "reproduced_span_sha256": "e347c4a1a96bd93119402182e6e910e5ec55d2de6c756e3e75ba729db59f2d58",
+          "derivative_span_sha256": "e347c4a1a96bd93119402182e6e910e5ec55d2de6c756e3e75ba729db59f2d58",
+          "exact_bytes_match": true
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT29",
+      "description": "D177-shaped synthetic amendment replay, not the original D177 history",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "reproduced",
+        "exit_code": 0
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "bound",
+        "record": "record_handle_supplied_unresolved",
+        "reproduction": "reproduced",
+        "exit_code": 0
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+            "expected_span_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 16,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "27bc35972afa1fadd71fa4f58026d8e965bd39541ff5c85009ea76b834a4f522",
+            "expected_span_sha256": "27bc35972afa1fadd71fa4f58026d8e965bd39541ff5c85009ea76b834a4f522",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "record_handle_supplied_unresolved",
+          "binding_status": "bound",
+          "reproduction_status": "reproduced",
+          "record_handle_as_supplied": "transformation-log:1",
+          "operation_kind": "literal_replace",
+          "interval": {
+            "start_byte": 16,
+            "end_byte_exclusive": 16
+          },
+          "reproduced_span_sha256": "27bc35972afa1fadd71fa4f58026d8e965bd39541ff5c85009ea76b834a4f522",
+          "derivative_span_sha256": "27bc35972afa1fadd71fa4f58026d8e965bd39541ff5c85009ea76b834a4f522",
+          "exact_bytes_match": true
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    },
+    {
+      "case": "PT30",
+      "description": "D177-shaped same endpoints, no transformation record",
+      "status": "passed",
+      "expected": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "none_supplied",
+        "reproduction": "unresolved",
+        "exit_code": 2
+      },
+      "actual": {
+        "source": "bound",
+        "derivative": "bound",
+        "link": "not_examined",
+        "record": "none_supplied",
+        "reproduction": "unresolved",
+        "exit_code": 2
+      },
+      "checks": {
+        "expected_dispositions": true,
+        "no_input_mutation_or_new_files": true,
+        "historical_operation_unestablished": true,
+        "historical_attribution_unestablished": true,
+        "historical_linkage_unestablished": true,
+        "meaning_and_fidelity_unassessed": true,
+        "no_authority_or_actuation": true,
+        "no_external_access": true,
+        "no_record_handle_resolution": true,
+        "no_origin_authentication": true,
+        "success_only_on_replay": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-provenance-trace-first-cast",
+        "status": "not_reproduced",
+        "endpoint_binding": {
+          "source": {
+            "coordinate": {
+              "source_id": "source-C",
+              "relative_path": "original.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+            "expected_span_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 16,
+            "status": "bound",
+            "source_return_status": "resolved_matched_source_and_span"
+          },
+          "derivative": {
+            "coordinate": {
+              "source_id": "derived-C",
+              "relative_path": "derivative.txt",
+              "version": "v1",
+              "start_line": 1,
+              "end_line": 1
+            },
+            "observed_span_sha256": "27bc35972afa1fadd71fa4f58026d8e965bd39541ff5c85009ea76b834a4f522",
+            "expected_span_sha256": "27bc35972afa1fadd71fa4f58026d8e965bd39541ff5c85009ea76b834a4f522",
+            "coordinate_match": true,
+            "fingerprint_match": true,
+            "byte_count": 37,
+            "status": "bound"
+          }
+        },
+        "transformation": {
+          "record_standing": "none_supplied",
+          "binding_status": "not_examined",
+          "reproduction_status": "unresolved"
+        },
+        "qualification": {
+          "expected_coordinate_and_fingerprint_origin": "separately_supplied_not_independently_authenticated",
+          "source_receipt_origin": "not_authenticated",
+          "collection_identity": "not_established",
+          "historical_operation": "not_established",
+          "historical_attribution": "not_established",
+          "historical_linkage": "not_established",
+          "semantic_fidelity": "not_evaluated",
+          "meaning_and_standing": "not_evaluated",
+          "authority_granted": false,
+          "actuation": "none",
+          "external_access": false,
+          "source_mutation": false,
+          "record_handle_resolution": "not_attempted",
+          "whole_source_reverification": "not_attempted"
+        },
+        "scope": "One supplied Source Return receipt, one supplied addressed derivative, separate expected endpoint pins, one declared transformation; no discovery or historical assertion."
+      },
+      "stderr": ""
+    }
+  ]
+}

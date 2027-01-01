@@ -1,0 +1,242 @@
+{
+  "PT01": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "reproduced",
+    "exit_code": 0
+  },
+  "PT02": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "not_examined",
+    "record": "none_supplied",
+    "reproduction": "unresolved",
+    "exit_code": 2
+  },
+  "PT03": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "reproduced",
+    "exit_code": 0
+  },
+  "PT04": {
+    "source": "coordinate_mismatch",
+    "derivative": "bound",
+    "link": "not_examined",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "not_attempted",
+    "exit_code": 2
+  },
+  "PT05": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "declaration_only",
+    "reproduction": "declared_only",
+    "exit_code": 2
+  },
+  "PT06": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "documented_not_reproduced",
+    "exit_code": 2
+  },
+  "PT07": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "unsupported",
+    "exit_code": 2
+  },
+  "PT08": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "contradicted",
+    "exit_code": 2
+  },
+  "PT09": {
+    "source": "unresolved",
+    "derivative": "bound",
+    "link": "not_examined",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "not_attempted",
+    "exit_code": 2
+  },
+  "PT10": {
+    "source": "bound",
+    "derivative": "unresolved",
+    "link": "not_examined",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "not_attempted",
+    "exit_code": 2
+  },
+  "PT11": {
+    "source": "receipt_inconsistent",
+    "derivative": "bound",
+    "link": "not_examined",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "not_attempted",
+    "exit_code": 2
+  },
+  "PT12": {
+    "source": "bound",
+    "derivative": "receipt_inconsistent",
+    "link": "not_examined",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "not_attempted",
+    "exit_code": 2
+  },
+  "PT13": {
+    "source": "fingerprint_mismatch",
+    "derivative": "bound",
+    "link": "not_examined",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "not_attempted",
+    "exit_code": 2
+  },
+  "PT14": {
+    "source": "bound",
+    "derivative": "fingerprint_mismatch",
+    "link": "not_examined",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "not_attempted",
+    "exit_code": 2
+  },
+  "PT15": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "mismatch",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "not_attempted",
+    "exit_code": 2
+  },
+  "PT16": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "mismatch",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "not_attempted",
+    "exit_code": 2
+  },
+  "PT17": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "contradicted",
+    "exit_code": 2
+  },
+  "PT18": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "contradicted",
+    "exit_code": 2
+  },
+  "PT19": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "invalid",
+    "exit_code": 2
+  },
+  "PT20": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "invalid",
+    "exit_code": 2
+  },
+  "PT21": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "declaration_only",
+    "reproduction": "reproduced",
+    "exit_code": 0
+  },
+  "PT22": {
+    "source": "bound",
+    "derivative": "coordinate_mismatch",
+    "link": "not_examined",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "not_attempted",
+    "exit_code": 2
+  },
+  "PT23": {
+    "source": "receipt_inconsistent",
+    "derivative": "bound",
+    "link": "not_examined",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "not_attempted",
+    "exit_code": 2
+  },
+  "PT24": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "invalid",
+    "exit_code": 2
+  },
+  "PT25": {
+    "source": "not_examined",
+    "derivative": "not_examined",
+    "link": "not_examined",
+    "record": "not_examined",
+    "reproduction": "not_attempted",
+    "exit_code": 2
+  },
+  "PT26": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "reproduced",
+    "exit_code": 0
+  },
+  "PT27": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "invalid",
+    "exit_code": 2
+  },
+  "PT28": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "reproduced",
+    "exit_code": 0
+  },
+  "PT29": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "bound",
+    "record": "record_handle_supplied_unresolved",
+    "reproduction": "reproduced",
+    "exit_code": 0
+  },
+  "PT30": {
+    "source": "bound",
+    "derivative": "bound",
+    "link": "not_examined",
+    "record": "none_supplied",
+    "reproduction": "unresolved",
+    "exit_code": 2
+  }
+}
