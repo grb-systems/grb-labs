@@ -1,0 +1,204 @@
+{
+  "standing": "unblinded same-author relational ledger comparison; no human effort measured, not independent adoption or software superiority",
+  "ledger_fields_examined": [
+    "audit_id",
+    "as_of",
+    "input_as_supplied",
+    "denominator_qualification",
+    "record_bindings",
+    "occurrence_findings",
+    "summary",
+    "issues"
+  ],
+  "arrangements": 31,
+  "ledger_matches": 31,
+  "candidate_exact_matches": 31,
+  "observations": [
+    {
+      "audit_id": "SCA01/flag_only",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA01/flag_and_pass",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA02/A_examined",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA02/B_examined",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA03/one",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA03/duplicated",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA04/correct",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA04/mismatch",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA05/distinct",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA06/skip",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA06/missing",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA07/flagged",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA07/pass_side",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA08/unrecovered",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA09/contested",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA10/outside",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA11/projection",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA12/empty",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA13/excerpt",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA13/full",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA14/agreement",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA14/no_record",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA15/one",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA15/three",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA16/independent",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA16/derived",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA16/unspecified",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA17/earlier",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA17/subsequent_unavailable",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA18/distinct",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    },
+    {
+      "audit_id": "SCA18/ambiguous",
+      "ledger_matches_frozen_reconciliation": true,
+      "ledger_mismatch_fields": [],
+      "candidate_exact_match": true
+    }
+  ]
+}

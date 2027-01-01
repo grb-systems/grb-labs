@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "cases": [
+    {
+      "case_id": "SCA01",
+      "specimen": "Same recovered material, different examination records",
+      "arrangements": 2
+    },
+    {
+      "case_id": "SCA02",
+      "specimen": "Same count, different occurrence identities",
+      "arrangements": 2
+    },
+    {
+      "case_id": "SCA03",
+      "specimen": "Duplicate receipt for one occurrence",
+      "arrangements": 2
+    },
+    {
+      "case_id": "SCA04",
+      "specimen": "Record bound to wrong occurrence",
+      "arrangements": 2
+    },
+    {
+      "case_id": "SCA05",
+      "specimen": "Distinct occurrences with identical content",
+      "arrangements": 1
+    },
+    {
+      "case_id": "SCA06",
+      "specimen": "Explicit skip versus missing record",
+      "arrangements": 2
+    },
+    {
+      "case_id": "SCA07",
+      "specimen": "Flag-only versus pass-side coverage",
+      "arrangements": 2
+    },
+    {
+      "case_id": "SCA08",
+      "specimen": "Attempted recovery fails; no negative evidence",
+      "arrangements": 1
+    },
+    {
+      "case_id": "SCA09",
+      "specimen": "Conflicting examination records",
+      "arrangements": 1
+    },
+    {
+      "case_id": "SCA10",
+      "specimen": "Out-of-inventory observation",
+      "arrangements": 1
+    },
+    {
+      "case_id": "SCA11",
+      "specimen": "Complete accounting of bounded projection",
+      "arrangements": 1
+    },
+    {
+      "case_id": "SCA12",
+      "specimen": "Empty declared inventory",
+      "arrangements": 1
+    },
+    {
+      "case_id": "SCA13",
+      "specimen": "Excerpt versus reported full examination",
+      "arrangements": 2
+    },
+    {
+      "case_id": "SCA14",
+      "specimen": "Recorded agreement versus no record",
+      "arrangements": 2
+    },
+    {
+      "case_id": "SCA15",
+      "specimen": "Repeated distinct examinations of one occurrence",
+      "arrangements": 2
+    },
+    {
+      "case_id": "SCA16",
+      "specimen": "Denominator derivation and circularity",
+      "arrangements": 3
+    },
+    {
+      "case_id": "SCA17",
+      "specimen": "Historical examination, subsequent non-recovery",
+      "arrangements": 2
+    },
+    {
+      "case_id": "SCA18",
+      "specimen": "Duplicate inventory coordinate; denominator ambiguous",
+      "arrangements": 2
+    }
+  ]
+}

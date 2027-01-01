@@ -108,6 +108,23 @@ py -3 selective-decision-requalification/tests/run_supplemental.py --output sdr_
 
 A prior privately preserved ASAR capability-sensitive workbench was reproduced and separately characterized; it is not a runtime dependency or part of the release. A competent manual checklist may suffice; no measured resource savings, production qualification, external authentication, authority, monitoring or remediation is established.
 
+## Seventh specimen — Source Coverage Audit PROTO v0.1
+
+[Source Coverage Audit](source-coverage-audit/README.md) reconciles an explicitly supplied inventory of exact occurrences with supplied recovery and examination records. It preserves denominator qualification, binding, independent recovery/examination/depth/disposition/stratum/time findings, and occurrence versus event counts. No source discovery, semantic review, authenticity verification, automatic recruitment or authority.
+
+[Qualification record](source-coverage-audit/TEST_STATUS.md) · [Native Windows result](source-coverage-audit/results/windows_run.json) · [Frozen contract](source-coverage-audit/frozen/CONTRACT.md) · [Ledger comparison](source-coverage-audit/results/ledger_comparison.json)
+
+Linux and native Windows 11: 31/31 arrangements across 18 named frozen cases, exact full receipts. The initial 30/31 run is retained: the duplicate record was correctly distinguished but its issue label differed; the executable was corrected, not the expected receipt. The extracted archive and public harness Linux reruns passed 31/31. The competent ordinary relational ledger also matched all 31 reconciliations; no superiority or human-time savings established.
+
+From the repository root:
+
+```powershell
+py -3 source-coverage-audit/source_coverage_audit.py review --input source-coverage-audit/example_input.json
+py -3 source-coverage-audit/tests/run_frozen_cases.py --output sca_frozen_run.json
+```
+
+Examination-derived and ambiguous denominator standings remain differentiated. Reported full examination is not competence; source universe completeness is not established. Real-source and production qualification remain outstanding.
+
 ## License
 
 GPL-3.0-only. See [LICENSE](LICENSE). This license covers the software and accompanying lab materials in this repository. The separate GRB architectural repositories retain their respective licenses.

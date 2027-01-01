@@ -1,0 +1,2405 @@
+{
+  "schema_version": "1.0",
+  "standing": "frozen pre-implementation synthetic inputs only",
+  "cases": [
+    {
+      "case_id": "SCA01",
+      "specimen": "Same recovered material, different examination records",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA01/flag_only",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "flagged",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "B",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-B",
+                  "relative_path": "B.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "pass_side",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "C",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-C",
+                  "relative_path": "C.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "D",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-D",
+                  "relative_path": "D.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "E",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-E",
+                  "relative_path": "E.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "F",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-F",
+                  "relative_path": "F.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "rB",
+              "occurrence_id": "B",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-B",
+                "relative_path": "B.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "rC",
+              "occurrence_id": "C",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-C",
+                "relative_path": "C.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "rE",
+              "occurrence_id": "E",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-E",
+                "relative_path": "E.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "unavailable"
+            },
+            {
+              "record_id": "rD",
+              "occurrence_id": "D",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-D",
+                "relative_path": "D.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "not_attempted"
+            },
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "discrepancy"
+            },
+            {
+              "record_id": "xD",
+              "occurrence_id": "D",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-D",
+                "relative_path": "D.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "explicitly_skipped",
+              "depth": "not_applicable",
+              "disposition": "not_applicable"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA01/flag_and_pass",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "flagged",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "B",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-B",
+                  "relative_path": "B.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "pass_side",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "C",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-C",
+                  "relative_path": "C.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "D",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-D",
+                  "relative_path": "D.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "E",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-E",
+                  "relative_path": "E.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "F",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-F",
+                  "relative_path": "F.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "rB",
+              "occurrence_id": "B",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-B",
+                "relative_path": "B.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "rC",
+              "occurrence_id": "C",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-C",
+                "relative_path": "C.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "rE",
+              "occurrence_id": "E",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-E",
+                "relative_path": "E.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "unavailable"
+            },
+            {
+              "record_id": "rD",
+              "occurrence_id": "D",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-D",
+                "relative_path": "D.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "not_attempted"
+            },
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "discrepancy"
+            },
+            {
+              "record_id": "xD",
+              "occurrence_id": "D",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-D",
+                "relative_path": "D.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "explicitly_skipped",
+              "depth": "not_applicable",
+              "disposition": "not_applicable"
+            },
+            {
+              "record_id": "xB",
+              "occurrence_id": "B",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-B",
+                "relative_path": "B.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA02",
+      "specimen": "Same count, different occurrence identities",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA02/A_examined",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "B",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-B",
+                  "relative_path": "B.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "rB",
+              "occurrence_id": "B",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-B",
+                "relative_path": "B.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "x1",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA02/B_examined",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "B",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-B",
+                  "relative_path": "B.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "rB",
+              "occurrence_id": "B",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-B",
+                "relative_path": "B.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "x1",
+              "occurrence_id": "B",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-B",
+                "relative_path": "B.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA03",
+      "specimen": "Duplicate receipt for one occurrence",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA03/one",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA03/duplicated",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            },
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA04",
+      "specimen": "Record bound to wrong occurrence",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA04/correct",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "B",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-B",
+                  "relative_path": "B.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA04/mismatch",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "B",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-B",
+                  "relative_path": "B.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-B",
+                "relative_path": "B.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA05",
+      "specimen": "Distinct occurrences with identical content",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA05/distinct",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": "64b0964405cdb313cefd3d784845b4ee77439d3117b67161af08777a8257127f"
+              },
+              {
+                "occurrence_id": "B",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-B",
+                  "relative_path": "B.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": "64b0964405cdb313cefd3d784845b4ee77439d3117b67161af08777a8257127f"
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "rB",
+              "occurrence_id": "B",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-B",
+                "relative_path": "B.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            },
+            {
+              "record_id": "xB",
+              "occurrence_id": "B",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-B",
+                "relative_path": "B.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA06",
+      "specimen": "Explicit skip versus missing record",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA06/skip",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "explicitly_skipped",
+              "depth": "not_applicable",
+              "disposition": "not_applicable"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA06/missing",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA07",
+      "specimen": "Flag-only versus pass-side coverage",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA07/flagged",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "flagged",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "B",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-B",
+                  "relative_path": "B.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "pass_side",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "discrepancy"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA07/pass_side",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "flagged",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "B",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-B",
+                  "relative_path": "B.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "pass_side",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "xB",
+              "occurrence_id": "B",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-B",
+                "relative_path": "B.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA08",
+      "specimen": "Attempted recovery fails; no negative evidence",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA08/unrecovered",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "unavailable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA09",
+      "specimen": "Conflicting examination records",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA09/contested",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "x1",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            },
+            {
+              "record_id": "x2",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "explicitly_skipped",
+              "depth": "not_applicable",
+              "disposition": "not_applicable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA10",
+      "specimen": "Out-of-inventory observation",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA10/outside",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            },
+            {
+              "record_id": "xZ",
+              "occurrence_id": "Z",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-Z",
+                "relative_path": "Z.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA11",
+      "specimen": "Complete accounting of bounded projection",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA11/projection",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "only two visible messages; unselected native branches excluded",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "complete_for_declared_projection_as_supplied",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "B",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-B",
+                  "relative_path": "B.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            },
+            {
+              "record_id": "xB",
+              "occurrence_id": "B",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-B",
+                "relative_path": "B.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "abstained"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA12",
+      "specimen": "Empty declared inventory",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA12/empty",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": []
+          },
+          "records": []
+        }
+      ]
+    },
+    {
+      "case_id": "SCA13",
+      "specimen": "Excerpt versus reported full examination",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA13/excerpt",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "excerpt",
+              "disposition": "agreement"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA13/full",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA14",
+      "specimen": "Recorded agreement versus no record",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA14/agreement",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA14/no_record",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "rA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA15",
+      "specimen": "Repeated distinct examinations of one occurrence",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA15/one",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "x1",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "skim",
+              "disposition": "agreement"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA15/three",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "x1",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "skim",
+              "disposition": "agreement"
+            },
+            {
+              "record_id": "x2",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e2",
+              "examination": "recorded",
+              "depth": "excerpt",
+              "disposition": "agreement"
+            },
+            {
+              "record_id": "x3",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T12:00:00Z",
+              "kind": "examination",
+              "event_id": "e3",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA16",
+      "specimen": "Denominator derivation and circularity",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA16/independent",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "inventory declared before examination",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA16/derived",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "examination_derived",
+            "derivation_basis_as_supplied": "inventory formed from recorded examinations",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA16/unspecified",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "unspecified",
+            "derivation_basis_as_supplied": null,
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA17",
+      "specimen": "Historical examination, subsequent non-recovery",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA17/earlier",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "r1",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "x1",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA17/subsequent_unavailable",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "r1",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T10:00:00Z",
+              "kind": "recovery",
+              "recovery": "recovered"
+            },
+            {
+              "record_id": "x1",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            },
+            {
+              "record_id": "r2",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T12:00:00Z",
+              "kind": "recovery",
+              "recovery": "unavailable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "SCA18",
+      "specimen": "Duplicate inventory coordinate; denominator ambiguous",
+      "arrangements": [
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA18/distinct",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "B",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-B",
+                  "relative_path": "B.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        },
+        {
+          "schema_version": "1.0",
+          "audit_id": "SCA18/ambiguous",
+          "as_of": "2027-01-01T20:42:00Z",
+          "inventory": {
+            "inventory_id": "register-01",
+            "unit": "exact_occurrence",
+            "scope": "caller-declared visible projection of synthetic-capture-01",
+            "derivation_as_supplied": "independently_supplied",
+            "derivation_basis_as_supplied": "declared register synthetic-capture-01 / version 1",
+            "completeness_as_supplied": "unspecified",
+            "items": [
+              {
+                "occurrence_id": "A",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              },
+              {
+                "occurrence_id": "B",
+                "coordinate": {
+                  "collection": "synthetic-capture-01",
+                  "source_id": "file-A",
+                  "relative_path": "A.txt",
+                  "version_label": "v1",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                "stratum": "unspecified",
+                "content_sha256_as_supplied": null
+              }
+            ]
+          },
+          "records": [
+            {
+              "record_id": "xA",
+              "occurrence_id": "A",
+              "coordinate": {
+                "collection": "synthetic-capture-01",
+                "source_id": "file-A",
+                "relative_path": "A.txt",
+                "version_label": "v1",
+                "start_line": 1,
+                "end_line": 1
+              },
+              "observed_at": "2026-12-31T11:00:00Z",
+              "kind": "examination",
+              "event_id": "e1",
+              "examination": "recorded",
+              "depth": "full",
+              "disposition": "agreement"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
