@@ -1,0 +1,1176 @@
+[
+  {
+    "case_id": "SDR01",
+    "receipt_expected": true,
+    "identity": "bound_same_revision_supersession",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "affected",
+        "reason": "material_reliance",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [
+      "D1"
+    ],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR02",
+    "receipt_expected": true,
+    "identity": "bound_reused_revision_different_fingerprint",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O2",
+    "current_occurrence_id_as_supplied": "O3",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "unresolved",
+        "impact": "unresolved",
+        "reason": "dependency_unresolved",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": []
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [
+      "D1"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR03",
+    "receipt_expected": true,
+    "identity": "bound_reused_revision_matching_earlier_fingerprint",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O2",
+    "current_occurrence_id_as_supplied": "O3",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "unresolved",
+        "impact": "unresolved",
+        "reason": "dependency_unresolved",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": []
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [
+      "D1"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR04",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "affected",
+        "reason": "material_reliance",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [
+      "D1"
+    ],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR05",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "non_use_as_supplied",
+        "impact": "unaffected",
+        "reason": "supported_non_use",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [
+      "D1"
+    ],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR06",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "unresolved",
+        "impact": "unresolved",
+        "reason": "dependency_unresolved",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": []
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [
+      "D1"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR07",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "unresolved",
+        "impact": "unresolved",
+        "reason": "dependency_unresolved",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": []
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [
+      "D1"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR08",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "conflict_as_supplied",
+        "impact": "unresolved",
+        "reason": "dependency_conflict",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1",
+          "DP2"
+        ]
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [
+      "D1"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR09",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "unchanged_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "unaffected",
+        "reason": "supported_unchanged_relation",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [
+      "D1"
+    ],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR10",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "affected",
+        "reason": "material_reliance",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      },
+      {
+        "decision_id": "D2",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "affected",
+        "reason": "material_reliance",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [
+      "D1",
+      "D2"
+    ],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR11",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "affected",
+        "reason": "material_reliance",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      },
+      {
+        "decision_id": "D2",
+        "scope": "out_of_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "unaffected",
+        "reason": "scope_excluded_as_supplied",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [
+      "D1"
+    ],
+    "unaffected_decisions": [
+      "D2"
+    ],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR12",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "affected",
+        "reason": "material_reliance",
+        "consequence_standing": "effect_established_as_supplied",
+        "consequence_examination": "consequential_history_requires_examination",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [
+      "D1"
+    ],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR13",
+    "receipt_expected": true,
+    "identity": "bound_reused_revision_different_fingerprint",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O2",
+    "current_occurrence_id_as_supplied": "O3",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "affected",
+        "reason": "material_reliance",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [
+      "D1"
+    ],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR14",
+    "receipt_expected": true,
+    "identity": "bound_reused_revision_matching_earlier_fingerprint",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O2",
+    "current_occurrence_id_as_supplied": "O3",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "affected",
+        "reason": "material_reliance",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [
+      "D1"
+    ],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR15",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "unresolved",
+        "impact": "unresolved",
+        "reason": "dependency_unresolved",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": []
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [
+      "D1"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR16",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "unresolved",
+        "impact": "unresolved",
+        "reason": "dependency_unresolved",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": []
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [
+      "D1"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR17",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "unresolved",
+        "dependency": "used_as_supplied",
+        "impact": "unresolved",
+        "reason": "scope_unresolved",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [
+      "D1"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR18",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "unresolved",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "unresolved",
+        "reason": "materiality_unresolved",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [
+      "D1"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR19",
+    "receipt_expected": true,
+    "identity": "unresolved",
+    "historical_prior_status": "unresolved",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "unresolved",
+    "materiality": "unresolved",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "unresolved",
+        "dependency": "unresolved",
+        "impact": "unresolved",
+        "reason": "correction_identity_unresolved",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": []
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [
+      "D1"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR20",
+    "receipt_expected": true,
+    "identity": "unresolved",
+    "historical_prior_status": "unresolved",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "unresolved",
+    "materiality": "unresolved",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "unresolved",
+        "dependency": "unresolved",
+        "impact": "unresolved",
+        "reason": "correction_identity_unresolved",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": []
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [
+      "D1"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR21",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "affected",
+        "reason": "material_reliance",
+        "consequence_standing": "attempt_recorded_effect_unverified",
+        "consequence_examination": "consequential_history_requires_examination",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [
+      "D1"
+    ],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR22",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "affected",
+        "reason": "material_reliance",
+        "consequence_standing": "unresolved",
+        "consequence_examination": "consequence_standing_unresolved",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [
+      "D1"
+    ],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR23",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "unresolved",
+        "impact": "unresolved",
+        "reason": "dependency_unresolved",
+        "consequence_standing": "effect_established_as_supplied",
+        "consequence_examination": "consequential_link_unresolved",
+        "matched_dependency_ids": []
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [
+      "D1"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR24",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "affected",
+        "reason": "material_reliance",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      },
+      {
+        "decision_id": "D2",
+        "scope": "in_scope_as_supplied",
+        "dependency": "non_use_as_supplied",
+        "impact": "unaffected",
+        "reason": "supported_non_use",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      },
+      {
+        "decision_id": "D3",
+        "scope": "in_scope_as_supplied",
+        "dependency": "unresolved",
+        "impact": "unresolved",
+        "reason": "dependency_unresolved",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": []
+      },
+      {
+        "decision_id": "D4",
+        "scope": "in_scope_as_supplied",
+        "dependency": "conflict_as_supplied",
+        "impact": "unresolved",
+        "reason": "dependency_conflict",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1",
+          "DP2"
+        ]
+      },
+      {
+        "decision_id": "D5",
+        "scope": "out_of_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "unaffected",
+        "reason": "scope_excluded_as_supplied",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [
+      "D1"
+    ],
+    "unaffected_decisions": [
+      "D2",
+      "D5"
+    ],
+    "unresolved_decisions": [
+      "D3",
+      "D4"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR25",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "same_as_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "affected",
+        "reason": "material_reliance",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [
+      "D1"
+    ],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR26",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "used_as_supplied",
+        "impact": "affected",
+        "reason": "material_reliance",
+        "consequence_standing": "unresolved",
+        "consequence_examination": "consequence_standing_unresolved",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [
+      "D1"
+    ],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR27",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "scope": "in_scope_as_supplied",
+        "dependency": "conflict_unexamined",
+        "impact": "unresolved",
+        "reason": "dependency_counterclaim_unexamined",
+        "consequence_standing": "not_performed_as_supplied",
+        "consequence_examination": "not_indicated_by_this_review",
+        "matched_dependency_ids": [
+          "DP1"
+        ]
+      }
+    ],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [
+      "D1"
+    ],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR28",
+    "receipt_expected": true,
+    "identity": "bound_distinct_revision",
+    "historical_prior_status": "superseded_as_supplied",
+    "prior_occurrence_id_as_supplied": "O1",
+    "current_occurrence_id_as_supplied": "O2",
+    "content_comparison": "different_from_prior_as_supplied",
+    "materiality": "changed_as_supplied",
+    "decisions": [],
+    "affected_decisions": [],
+    "unaffected_decisions": [],
+    "unresolved_decisions": [],
+    "limits": {
+      "authority_granted": false,
+      "historical_truth_authenticated": false,
+      "dependency_discovered": false,
+      "materiality_independently_established": false,
+      "external_verification_performed": false,
+      "automatic_reopening_recruited": false,
+      "remediation_authorized": false,
+      "actuation": "none",
+      "monitoring_started": false
+    }
+  },
+  {
+    "case_id": "SDR29",
+    "receipt_expected": false,
+    "invocations_expected": 0,
+    "continuation_recruited_expected": false
+  }
+]

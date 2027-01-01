@@ -1,0 +1,22 @@
+test_baseline_common_guard (test_decision02.Tests.test_baseline_common_guard) ... ok
+test_expiry (test_decision02.Tests.test_expiry) ... ok
+test_failed_check (test_decision02.Tests.test_failed_check) ... ok
+test_missing_check (test_decision02.Tests.test_missing_check) ... ok
+test_new_revision (test_decision02.Tests.test_new_revision) ... ok
+test_no_policy (test_decision02.Tests.test_no_policy) ... ok
+test_no_review (test_decision02.Tests.test_no_review) ... ok
+test_original_rationale (test_decision02.Tests.test_original_rationale) ... ok
+test_release (test_decision02.Tests.test_release) ... ok
+test_reopen (test_decision02.Tests.test_reopen) ... ok
+test_review_only (test_decision02.Tests.test_review_only) ... ok
+test_single_use (test_decision02.Tests.test_single_use) ... ok
+test_stale_observation (test_decision02.Tests.test_stale_observation) ... ok
+test_unknown (test_decision02.Tests.test_unknown) ... ok
+test_unrelated_version (test_decision02.Tests.test_unrelated_version) ... ok
+test_wrong_actor (test_decision02.Tests.test_wrong_actor) ... ok
+test_wrong_scope (test_decision02.Tests.test_wrong_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.020s
+
+OK

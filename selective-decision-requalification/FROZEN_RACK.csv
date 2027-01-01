@@ -1,0 +1,30 @@
+Case,Specimen,Identity,Materiality,Affected,Unaffected,Unresolved,Receipt expected
+SDR01,"Same-revision supersession; distinct occurrences, same display label.",bound_same_revision_supersession,changed_as_supplied,D1,,,True
+SDR02,Reused revision label with different content; dependency still addresses older O1.,bound_reused_revision_different_fingerprint,changed_as_supplied,,,D1,True
+SDR03,"Genuine rollback to identical older fingerprint, but original occurrence remains historical.",bound_reused_revision_matching_earlier_fingerprint,changed_as_supplied,,,D1,True
+SDR04,"Material reliance established in supplied evidence, exact prior occurrence.",bound_distinct_revision,changed_as_supplied,D1,,,True
+SDR05,Qualified non-use established; same correction and decision conditions.,bound_distinct_revision,changed_as_supplied,,D1,,True
+SDR06,Dependency explicitly unknown.,bound_distinct_revision,changed_as_supplied,,,D1,True
+SDR07,Unsupported non-use assertion.,bound_distinct_revision,changed_as_supplied,,,D1,True
+SDR08,Conflicting supported use and non-use records.,bound_distinct_revision,changed_as_supplied,,,D1,True
+SDR09,"Cosmetic revision documented as relationally unchanged, not inferred from edit magnitude.",bound_distinct_revision,unchanged_as_supplied,,D1,,True
+SDR10,Relation-changing correction: multiple materially dependent decisions.,bound_distinct_revision,changed_as_supplied,D1;D2,,,True
+SDR11,"Correction scoped to one undertaking; other decision otherwise identical, both used prior relation.",bound_distinct_revision,changed_as_supplied,D1,D2,,True
+SDR12,Consequential work already performed as supplied; examine consequence without remediation.,bound_distinct_revision,changed_as_supplied,D1,,,True
+SDR13,"Reused revision label, dependency explicitly bound to the actual immediate prior occurrence.",bound_reused_revision_different_fingerprint,changed_as_supplied,D1,,,True
+SDR14,Genuine rollback: current content fingerprint matches O1 but reliance on O2 remains materially affected.,bound_reused_revision_matching_earlier_fingerprint,changed_as_supplied,D1,,,True
+SDR15,"No dependency records, not established non-use.",bound_distinct_revision,changed_as_supplied,,,D1,True
+SDR16,"Supported use record points to another relation or occurrence, not the reviewed correction.",bound_distinct_revision,changed_as_supplied,,,D1,True
+SDR17,Scope coverage incomplete and undertaking not listed.,bound_distinct_revision,changed_as_supplied,,,D1,True
+SDR18,Materiality assertion without supporting basis; no inferred cosmetic status.,bound_distinct_revision,unresolved,,,D1,True
+SDR19,Correction identity unresolved: successor does not supersede prior.,unresolved,unresolved,,,D1,True
+SDR20,Duplicate occurrence ID with different content.,unresolved,unresolved,,,D1,True
+SDR21,Attempt recorded; effect unverified; consequential history examination distinct.,bound_distinct_revision,changed_as_supplied,D1,,,True
+SDR22,Effect unexamined; do not treat as not performed.,bound_distinct_revision,changed_as_supplied,D1,,,True
+SDR23,Unknown dependency with established consequence as supplied.,bound_distinct_revision,changed_as_supplied,,,D1,True
+SDR24,"Mixed five-locality specimen: used, qualified non-use, unknown, conflicting, scoped out.",bound_distinct_revision,changed_as_supplied,D1,D2;D5,D3;D4,True
+SDR25,"Relation-change at same content fingerprint, distinct source coordinate: no inferred materiality.",bound_distinct_revision,changed_as_supplied,D1,,,True
+SDR26,Missing consequence basis; do not infer completed/not performed.,bound_distinct_revision,changed_as_supplied,D1,,,True
+SDR27,Conflicting assertion unsupported: qualifying use plus unexamined non-use remains disputed.,bound_distinct_revision,changed_as_supplied,,,D1,True
+SDR28,"Explicitly empty decision inventory: no decision identified, no automatic search.",bound_distinct_revision,changed_as_supplied,,,,True
+SDR29,Valid available packet; no review invocation. Harness-only control.,not invoked,not invoked,,,,False

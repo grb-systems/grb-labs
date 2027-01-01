@@ -90,6 +90,24 @@ py -3 portable-scope-review/tests/run_supplemental.py --output psr_supplemental_
 
 No live gate, automatic execution, real-source qualification or measured human savings. PG Workbench B remains unrecruited.
 
+## Sixth specimen — Selective Decision Requalification PROTO v0.1
+
+[Selective Decision Requalification](selective-decision-requalification/README.md) examines one explicitly supplied correction against an ordered occurrence chain and an explicit decision-local dependency inventory. It distinguishes revision labels, supplied content fingerprints, distinct occurrence identities, materiality, scope, dependence and consequential history. It reports affected, unaffected relative to the correction, and unresolved decisions without automatically reopening work.
+
+[Qualification record](selective-decision-requalification/TEST_STATUS.md) · [Native Windows result](selective-decision-requalification/results/windows_run.json) · [Supplemental result](selective-decision-requalification/results/windows_supplemental.json) · [Public specification](selective-decision-requalification/PUBLIC_SPEC.md)
+
+Linux and native Windows 11: 29/29 frozen observations (28 explicit reviews, one no-invocation harness control), 12/12 supplemental checks. Same-revision supersession and label reuse do not revive older observations. SDR24 identifies D1 affected, D2/D5 unaffected on supplied evidence, D3/D4 unresolved. Consequential history does not confer remediation authority.
+
+From the repository root:
+
+```powershell
+py -3 selective-decision-requalification/selective_decision_requalification.py review --input selective-decision-requalification/fixtures/example_review.json
+py -3 selective-decision-requalification/tests/run_frozen_cases.py --output sdr_frozen_run.json
+py -3 selective-decision-requalification/tests/run_supplemental.py --output sdr_supplemental_run.json
+```
+
+A prior privately preserved ASAR capability-sensitive workbench was reproduced and separately characterized; it is not a runtime dependency or part of the release. A competent manual checklist may suffice; no measured resource savings, production qualification, external authentication, authority, monitoring or remediation is established.
+
 ## License
 
 GPL-3.0-only. See [LICENSE](LICENSE). This license covers the software and accompanying lab materials in this repository. The separate GRB architectural repositories retain their respective licenses.

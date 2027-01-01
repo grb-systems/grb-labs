@@ -1,0 +1,10 @@
+# Initial qualification
+- Frozen pre-cast hashes verified before and after runs.
+- Linux: 28/28 explicit reviews; one no-invocation harness observation; 29/29 total, zero failures.
+- Linux supplementary: 12/12, separately recorded; no candidate fixture changes.
+- SDR01–03 distinguish same revision supersession, reused labels and genuine rollback while preserving old occurrences. SDR04–08 use, non-use, unknown, unsupported assertion, conflict. SDR09–12 relation materiality, narrow scope, supplied consequential history. SDR24 verifies mixed group disposition. SDR29 harness no invocation, no receipt. No effect or authorization.
+- Old Decision02 evidence copied unchanged from original Boundary Walk; 17 prior observed tests and nine-case comparison reproduced; three prior observed additive probes. No new runtime coupling.
+- Same-reviewer manual crosswalk not independent empirical performance evidence; full-capability checklist may be sufficient. No real-source, human reserve, production, enforcement or monitoring standing. Native Windows 11 build 26300 / AMD64 Python 3.14.8: 28/28 explicit receipts exactly match Linux and frozen expected values; one non-invocation observation; 12/12 supplemental equivalent returns. All three retained fingerprints and input records match. Zero failures or skips.
+- Extracted first ZIP: all packaged SHA-256 hashes verified; 29/29 original and 12/12 supplemental passed again. Retained extracted rerun reports included in final archive; implementation and original fixture bytes unchanged.
+
+Public record note: Windows reports are normalized JSON from user-returned reports. Only the local temporary pathname in supplemental S06 stderr was redacted; error category, receipt, return code and findings remain unchanged. Private original reports, source artifacts and pre-cast source examination are separately retained. The public frozen manifest covers unchanged synthetic fixtures, expected findings and public evidence records. PUBLIC_SPEC.md is a public design excerpt, not the private frozen original.

@@ -1,0 +1,2289 @@
+[
+  {
+    "case_id": "SDR01",
+    "description": "Same-revision supersession; distinct occurrences, same display label.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v1",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR02",
+    "description": "Reused revision label with different content; dependency still addresses older O1.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v2",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v3",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        },
+        {
+          "occurrence_id": "O3",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O3",
+          "revision_label": "v2",
+          "content_sha256": "df8835b058f7a1917dd0c5b6af661a840b9377bdbfbef88690907477493888b1",
+          "supersedes": "O2"
+        }
+      ],
+      "current_occurrence_id": "O3",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O2",
+        "replacement_occurrence_id": "O3",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O2",
+          "replacement_occurrence_id": "O3",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR03",
+    "description": "Genuine rollback to identical older fingerprint, but original occurrence remains historical.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v2",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v3",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        },
+        {
+          "occurrence_id": "O3",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O3",
+          "revision_label": "v2",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": "O2"
+        }
+      ],
+      "current_occurrence_id": "O3",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O2",
+        "replacement_occurrence_id": "O3",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O2",
+          "replacement_occurrence_id": "O3",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR04",
+    "description": "Material reliance established in supplied evidence, exact prior occurrence.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR05",
+    "description": "Qualified non-use established; same correction and decision conditions.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "non_use",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR06",
+    "description": "Dependency explicitly unknown.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "unknown",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR07",
+    "description": "Unsupported non-use assertion.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "non_use",
+              "basis_ref": null,
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR08",
+    "description": "Conflicting supported use and non-use records.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            },
+            {
+              "record_id": "DP2",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "non_use",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR09",
+    "description": "Cosmetic revision documented as relationally unchanged, not inferred from edit magnitude.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "unchanged",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR10",
+    "description": "Relation-changing correction: multiple materially dependent decisions.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        },
+        {
+          "decision_id": "D2",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D2",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D2",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR11",
+    "description": "Correction scoped to one undertaking; other decision otherwise identical, both used prior relation.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        },
+        {
+          "decision_id": "D2",
+          "undertaking_id": "U2",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D2",
+              "undertaking_id": "U2",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D2",
+            "undertaking_id": "U2",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR12",
+    "description": "Consequential work already performed as supplied; examine consequence without remediation.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "effect_established_as_supplied",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR13",
+    "description": "Reused revision label, dependency explicitly bound to the actual immediate prior occurrence.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v2",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v3",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        },
+        {
+          "occurrence_id": "O3",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O3",
+          "revision_label": "v2",
+          "content_sha256": "df8835b058f7a1917dd0c5b6af661a840b9377bdbfbef88690907477493888b1",
+          "supersedes": "O2"
+        }
+      ],
+      "current_occurrence_id": "O3",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O2",
+        "replacement_occurrence_id": "O3",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O2",
+          "replacement_occurrence_id": "O3",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O2",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR14",
+    "description": "Genuine rollback: current content fingerprint matches O1 but reliance on O2 remains materially affected.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v2",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v3",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        },
+        {
+          "occurrence_id": "O3",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O3",
+          "revision_label": "v2",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": "O2"
+        }
+      ],
+      "current_occurrence_id": "O3",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O2",
+        "replacement_occurrence_id": "O3",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O2",
+          "replacement_occurrence_id": "O3",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O2",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR15",
+    "description": "No dependency records, not established non-use.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR16",
+    "description": "Supported use record points to another relation or occurrence, not the reviewed correction.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R2",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR17",
+    "description": "Scope coverage incomplete and undertaking not listed.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "incomplete_as_declared",
+          "undertaking_ids": [
+            "U2"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR18",
+    "description": "Materiality assertion without supporting basis; no inferred cosmetic status.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "unchanged",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": null
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR19",
+    "description": "Correction identity unresolved: successor does not supersede prior.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": null
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR20",
+    "description": "Duplicate occurrence ID with different content.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR21",
+    "description": "Attempt recorded; effect unverified; consequential history examination distinct.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "attempt_recorded_effect_unverified",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR22",
+    "description": "Effect unexamined; do not treat as not performed.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "unexamined",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR23",
+    "description": "Unknown dependency with established consequence as supplied.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "unknown",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "effect_established_as_supplied",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR24",
+    "description": "Mixed five-locality specimen: used, qualified non-use, unknown, conflicting, scoped out.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        },
+        {
+          "decision_id": "D2",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D2",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "non_use",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D2",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        },
+        {
+          "decision_id": "D3",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D3",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "unknown",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D3",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        },
+        {
+          "decision_id": "D4",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D4",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            },
+            {
+              "record_id": "DP2",
+              "decision_id": "D4",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "non_use",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D4",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        },
+        {
+          "decision_id": "D5",
+          "undertaking_id": "U2",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D5",
+              "undertaking_id": "U2",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D5",
+            "undertaking_id": "U2",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR25",
+    "description": "Relation-change at same content fingerprint, distinct source coordinate: no inferred materiality.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR26",
+    "description": "Missing consequence basis; do not infer completed/not performed.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": null,
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR27",
+    "description": "Conflicting assertion unsupported: qualifying use plus unexamined non-use remains disputed.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            },
+            {
+              "record_id": "DP2",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "non_use",
+              "basis_ref": null,
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "SDR28",
+    "description": "Explicitly empty decision inventory: no decision identified, no automatic search.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": []
+    }
+  },
+  {
+    "case_id": "SDR29",
+    "description": "Valid available packet; no review invocation. Harness-only control.",
+    "invocation": "none",
+    "input": {
+      "schema_version": "0.1",
+      "occurrences": [
+        {
+          "occurrence_id": "O1",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O1",
+          "revision_label": "v1",
+          "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+          "supersedes": null
+        },
+        {
+          "occurrence_id": "O2",
+          "relation_id": "R1",
+          "source_coordinate": "synthetic-ledger:O2",
+          "revision_label": "v2",
+          "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+          "supersedes": "O1"
+        }
+      ],
+      "current_occurrence_id": "O2",
+      "correction": {
+        "relation_id": "R1",
+        "prior_occurrence_id": "O1",
+        "replacement_occurrence_id": "O2",
+        "basis_ref": "synthetic:correction-record",
+        "scope": {
+          "coverage": "complete_as_declared",
+          "undertaking_ids": [
+            "U1"
+          ]
+        },
+        "materiality_record": {
+          "prior_occurrence_id": "O1",
+          "replacement_occurrence_id": "O2",
+          "relation_id": "R1",
+          "standing": "changed",
+          "basis_standing": "supported_as_supplied",
+          "basis_ref": "synthetic:relation-delta"
+        }
+      },
+      "decisions": [
+        {
+          "decision_id": "D1",
+          "undertaking_id": "U1",
+          "historical_finding": "Prior decision recorded; historical standing retained.",
+          "dependency_records": [
+            {
+              "record_id": "DP1",
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "relation_id": "R1",
+              "occurrence_id": "O1",
+              "standing": "used",
+              "basis_ref": "synthetic:dependency-record",
+              "basis_standing": "supported_as_supplied"
+            }
+          ],
+          "consequence_record": {
+            "decision_id": "D1",
+            "undertaking_id": "U1",
+            "standing": "not_performed",
+            "basis_ref": "synthetic:consequence-record",
+            "basis_standing": "supported_as_supplied"
+          }
+        }
+      ]
+    }
+  }
+]

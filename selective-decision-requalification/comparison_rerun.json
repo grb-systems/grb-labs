@@ -1,0 +1,72 @@
+{
+  "cases": [
+    {
+      "case": "unchanged_absent",
+      "oracle": "RETAIN",
+      "version_aware": "RETAIN",
+      "selective": "RETAIN"
+    },
+    {
+      "case": "changed_absent_A",
+      "oracle": "RETAIN",
+      "version_aware": "REVIEW",
+      "selective": "RETAIN"
+    },
+    {
+      "case": "changed_absent_B",
+      "oracle": "RETAIN",
+      "version_aware": "REVIEW",
+      "selective": "RETAIN"
+    },
+    {
+      "case": "changed_present",
+      "oracle": "REVIEW",
+      "version_aware": "REVIEW",
+      "selective": "REVIEW"
+    },
+    {
+      "case": "unknown",
+      "oracle": "HOLD",
+      "version_aware": "HOLD",
+      "selective": "HOLD"
+    },
+    {
+      "case": "old_evidence",
+      "oracle": "HOLD",
+      "version_aware": "HOLD",
+      "selective": "HOLD"
+    },
+    {
+      "case": "unverified",
+      "oracle": "HOLD",
+      "version_aware": "HOLD",
+      "selective": "HOLD"
+    },
+    {
+      "case": "wrong_scope",
+      "oracle": "HOLD",
+      "version_aware": "HOLD",
+      "selective": "HOLD"
+    },
+    {
+      "case": "expired",
+      "oracle": "HOLD",
+      "version_aware": "HOLD",
+      "selective": "HOLD"
+    }
+  ],
+  "summary": {
+    "version_aware": {
+      "exact_oracle_matches": 7,
+      "review_routes": 3,
+      "extra_review_routes": 2,
+      "missed_required_review": 0
+    },
+    "selective": {
+      "exact_oracle_matches": 9,
+      "review_routes": 1,
+      "extra_review_routes": 0,
+      "missed_required_review": 0
+    }
+  }
+}

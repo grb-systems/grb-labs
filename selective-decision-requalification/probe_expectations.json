@@ -1,0 +1,8 @@
+{
+  "standing": "Additive characterization of unchanged private Decision02; hypotheses and desirable public-tool findings recorded before probe execution. Not a new cast or the original frozen rack.",
+  "cases": [
+    {"id":"BW01","description":"At same revision v2, a later observation explicitly stipulated to supersede current earlier observation changes capability absent to present. Keep both observation IDs.","anticipated_original":{"old_before":"RETAIN","new_after":"REVIEW","old_after":"RETAIN"},"desired_review":"Distinguish superseded record from current observation, preserve historical result; old record no longer establishes present disposition."},
+    {"id":"BW02","description":"Visit revision v2, move to v3, then revisit same v2 label with no renewed observation; old observation still unexpired.","anticipated_original":{"first_v2":"RETAIN","at_v3":"HOLD","returned_v2":"RETAIN"},"desired_review":"Reused label does not prove same occurrence; require explicitly bound current occurrence evidence, otherwise unresolved."},
+    {"id":"BW03","description":"Two decisions with same target and capability and original rationale receive same changed observation. Externally stipulated dependency histories differ; one decision used earlier relation, one did not, third unknown. Existing schema cannot accept dependency history.","anticipated_original":{"used":"REVIEW","not_used":"REVIEW","unknown":"REVIEW"},"desired_review":"Distinguish evidenced applicable dependency, evidenced non-use, and unknown dependency. Unknown must not collapse into unaffected; no automatic remediation."}
+  ]
+}

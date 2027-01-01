@@ -1,0 +1,36 @@
+{
+  "standing": "Observed original code; no new tool, no actuation, no live data; three additive in-memory probes, not qualification of candidate",
+  "decision02_sha256": "ece3b451424bdda3bff2bbd2b768600ef531673178be8d99e7258c529645214c",
+  "observations": [
+    {
+      "id": "BW01",
+      "observed_original": {
+        "old_before": "RETAIN",
+        "new_after": "REVIEW",
+        "old_after": "RETAIN"
+      },
+      "notes": "Supersession is an external stipulation, not represented by Decision02 fields. Caller chooses observation ID.",
+      "matches_characterization_hypothesis": true
+    },
+    {
+      "id": "BW02",
+      "observed_original": {
+        "first_v2": "RETAIN",
+        "at_v3": "HOLD",
+        "returned_v2": "RETAIN"
+      },
+      "notes": "Old unexpired observation accepted when revision label returns; no distinct generation in current_revision schema.",
+      "matches_characterization_hypothesis": true
+    },
+    {
+      "id": "BW03",
+      "observed_original": {
+        "used": "REVIEW",
+        "not_used": "REVIEW",
+        "unknown": "REVIEW"
+      },
+      "notes": "Use histories stipulated outside schema; no dependency link can be supplied. All three are the same capability question to Decision02, not independent dependency diagnoses.",
+      "matches_characterization_hypothesis": true
+    }
+  ]
+}

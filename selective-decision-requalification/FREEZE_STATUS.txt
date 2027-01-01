@@ -1,0 +1,5 @@
+Frozen before implementation 2027-01-01.
+29 observations: 28 explicitly requested reviews, one non-invocation harness control.
+Unique IDs, coverage and named pairs checked; fixture and expectation data static only.
+No new tool or candidate cases run.
+Original ASAR Decision02 workbench retained unchanged; reproduced original results and three prior additive probe records copied byte-for-byte.

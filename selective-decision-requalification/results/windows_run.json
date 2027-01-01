@@ -1,0 +1,3724 @@
+{
+  "standing": "synthetic frozen Workbench examination; no authority or enforcement established",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "system": "Windows",
+  "machine": "AMD64",
+  "python": "3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)]",
+  "fingerprints": {
+    "executable_sha256": "4bb609ffdb76923c487e1c926c257fa1fd07a017145f24c65c5d340ae4280767",
+    "cases_sha256": "ef24530b2ccaaa85d5231f55358ea1eea1b8c7d59862e5f84a241667412e919b",
+    "expected_sha256": "c895eb9a0caf88e72442af38d2af19521947800f2d3f91ca29e43b7aed9c128c"
+  },
+  "counts": {
+    "passed": 29,
+    "failed": 0
+  },
+  "explicit_review_invocations": 28,
+  "no_invocation_harness_observations": 1,
+  "results": [
+    {
+      "case_id": "SDR01",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_same_revision_supersession",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "affected",
+            "reason": "material_reliance",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [
+          "D1"
+        ],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v1",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "519f34914636afc39a9b2510cb3bafb7760a1e8089a69a57d3f1a01541f95ad1"
+      },
+      "files_after": {
+        "input.json": "519f34914636afc39a9b2510cb3bafb7760a1e8089a69a57d3f1a01541f95ad1",
+        "receipt.json": "b0ae0212e20fb3302452d28714162ebf1e90435489c2735779a0af0b37aa35a9"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR02",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_reused_revision_different_fingerprint",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O2",
+        "current_occurrence_id_as_supplied": "O3",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "unresolved",
+            "impact": "unresolved",
+            "reason": "dependency_unresolved",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": []
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [
+          "D1"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v2",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v3",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            },
+            {
+              "occurrence_id": "O3",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O3",
+              "revision_label": "v2",
+              "content_sha256": "df8835b058f7a1917dd0c5b6af661a840b9377bdbfbef88690907477493888b1",
+              "supersedes": "O2"
+            }
+          ],
+          "current_occurrence_id": "O3",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O2",
+            "replacement_occurrence_id": "O3",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O2",
+              "replacement_occurrence_id": "O3",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "cbabb812f0f011e1fe23d057b213fc010a8bef18331ca1a8958c444a529fe3d1"
+      },
+      "files_after": {
+        "input.json": "cbabb812f0f011e1fe23d057b213fc010a8bef18331ca1a8958c444a529fe3d1",
+        "receipt.json": "86e623ecff4128d0e0e6859791bbfb5943eac2fc779eafdfd0988f318be3ddc4"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR03",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_reused_revision_matching_earlier_fingerprint",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O2",
+        "current_occurrence_id_as_supplied": "O3",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "unresolved",
+            "impact": "unresolved",
+            "reason": "dependency_unresolved",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": []
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [
+          "D1"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v2",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v3",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            },
+            {
+              "occurrence_id": "O3",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O3",
+              "revision_label": "v2",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": "O2"
+            }
+          ],
+          "current_occurrence_id": "O3",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O2",
+            "replacement_occurrence_id": "O3",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O2",
+              "replacement_occurrence_id": "O3",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "8b77d64c88da7339263da75de89ab8155d32a357c81697df3a859fab4207f817"
+      },
+      "files_after": {
+        "input.json": "8b77d64c88da7339263da75de89ab8155d32a357c81697df3a859fab4207f817",
+        "receipt.json": "0ed330f4bb63b32125eee93c99a86835f9bf12cf34f4706e4e99d6f453d96d2b"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR04",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "affected",
+            "reason": "material_reliance",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [
+          "D1"
+        ],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "cd07c8944edf79de33d6e2c29ced89c031b78b987a757e8de39f0f8c24ffa839"
+      },
+      "files_after": {
+        "input.json": "cd07c8944edf79de33d6e2c29ced89c031b78b987a757e8de39f0f8c24ffa839",
+        "receipt.json": "bcb26716799d449cad03ca267fcd0a301b2963a8f95dec425a45b48eca0d509a"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR05",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "non_use_as_supplied",
+            "impact": "unaffected",
+            "reason": "supported_non_use",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [
+          "D1"
+        ],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "non_use",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "bce6d755904810d35afdd1aa051d9e61157a0e8e1d3f47192ab31d3e31d083e1"
+      },
+      "files_after": {
+        "input.json": "bce6d755904810d35afdd1aa051d9e61157a0e8e1d3f47192ab31d3e31d083e1",
+        "receipt.json": "3b81285221705602e92efdefb84c9e51bad58377e17c707b60cf5318b89d43bd"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR06",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "unresolved",
+            "impact": "unresolved",
+            "reason": "dependency_unresolved",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": []
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [
+          "D1"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "unknown",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "339e282afe15ed39048be5d1575b35cfb40ec47e6815641db4aa0b2218d07a56"
+      },
+      "files_after": {
+        "input.json": "339e282afe15ed39048be5d1575b35cfb40ec47e6815641db4aa0b2218d07a56",
+        "receipt.json": "62c15b770a1164e879471ae3c95e629010de478afa0a71935c4c98b7cc6fcee4"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR07",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "unresolved",
+            "impact": "unresolved",
+            "reason": "dependency_unresolved",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": []
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [
+          "D1"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "non_use",
+                  "basis_ref": null,
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "918898afa4ee583bb05d4257f7e76b374607977cda855e2732867eace6c83af2"
+      },
+      "files_after": {
+        "input.json": "918898afa4ee583bb05d4257f7e76b374607977cda855e2732867eace6c83af2",
+        "receipt.json": "6710161a1f510278a8e4eecb1489c5c0f6f962a81d50e54b5f9f44e47f7d45f8"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR08",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "conflict_as_supplied",
+            "impact": "unresolved",
+            "reason": "dependency_conflict",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1",
+              "DP2"
+            ]
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [
+          "D1"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                },
+                {
+                  "record_id": "DP2",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "non_use",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "6b0d74c7f66c7cea3ede0da53b5e9ce50038eac5e7317179ab65579bf339bfc7"
+      },
+      "files_after": {
+        "input.json": "6b0d74c7f66c7cea3ede0da53b5e9ce50038eac5e7317179ab65579bf339bfc7",
+        "receipt.json": "5efdae6e81d1a7567a0528735605ded9ee347c3eb062386dd0773d1720949061"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR09",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "unchanged_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "unaffected",
+            "reason": "supported_unchanged_relation",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [
+          "D1"
+        ],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "unchanged",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "6da27febe93fd2c3575afa498daed861482891a01e874172fb2631ef1ab25abc"
+      },
+      "files_after": {
+        "input.json": "6da27febe93fd2c3575afa498daed861482891a01e874172fb2631ef1ab25abc",
+        "receipt.json": "f0d1141c6c8f7d6bf0c39bfc1d32a90bc381cb49fa5f5944a7e9b25961ce1ef0"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR10",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "affected",
+            "reason": "material_reliance",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          },
+          {
+            "decision_id": "D2",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "affected",
+            "reason": "material_reliance",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [
+          "D1",
+          "D2"
+        ],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            },
+            {
+              "decision_id": "D2",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D2",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D2",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "8af5d32ab5ee0040d8674262bdf4bfaa2b777649fb4da2068377405c96fd80d8"
+      },
+      "files_after": {
+        "input.json": "8af5d32ab5ee0040d8674262bdf4bfaa2b777649fb4da2068377405c96fd80d8",
+        "receipt.json": "5464ee2f4345360bd49c4d7315d79d060d7501a3d3e339987addece3e5a4d607"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR11",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "affected",
+            "reason": "material_reliance",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          },
+          {
+            "decision_id": "D2",
+            "scope": "out_of_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "unaffected",
+            "reason": "scope_excluded_as_supplied",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [
+          "D1"
+        ],
+        "unaffected_decisions": [
+          "D2"
+        ],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            },
+            {
+              "decision_id": "D2",
+              "undertaking_id": "U2",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D2",
+                  "undertaking_id": "U2",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D2",
+                "undertaking_id": "U2",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "943c4868c9f6541f7b1909ce78b5f9fcd94eb98cde0e94479cdb7b718a0d2acd"
+      },
+      "files_after": {
+        "input.json": "943c4868c9f6541f7b1909ce78b5f9fcd94eb98cde0e94479cdb7b718a0d2acd",
+        "receipt.json": "8a062eb61d511285a7ca4ef403e0689751587583052fa9d9440ad1266439199d"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR12",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "affected",
+            "reason": "material_reliance",
+            "consequence_standing": "effect_established_as_supplied",
+            "consequence_examination": "consequential_history_requires_examination",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [
+          "D1"
+        ],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "effect_established_as_supplied",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "90788fb28491792b5791f31c2dc41558830885b367e3242c4d3f438ac7f0e578"
+      },
+      "files_after": {
+        "input.json": "90788fb28491792b5791f31c2dc41558830885b367e3242c4d3f438ac7f0e578",
+        "receipt.json": "a4cc9f1320709d5ee5c79da93f38524f9686192726f16ad2c6da67bcca31bf5b"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR13",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_reused_revision_different_fingerprint",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O2",
+        "current_occurrence_id_as_supplied": "O3",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "affected",
+            "reason": "material_reliance",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [
+          "D1"
+        ],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v2",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v3",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            },
+            {
+              "occurrence_id": "O3",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O3",
+              "revision_label": "v2",
+              "content_sha256": "df8835b058f7a1917dd0c5b6af661a840b9377bdbfbef88690907477493888b1",
+              "supersedes": "O2"
+            }
+          ],
+          "current_occurrence_id": "O3",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O2",
+            "replacement_occurrence_id": "O3",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O2",
+              "replacement_occurrence_id": "O3",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O2",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "1214d205f2968353220593953f89b2d484764fc3b5667b4b55fef6c64e5b573f"
+      },
+      "files_after": {
+        "input.json": "1214d205f2968353220593953f89b2d484764fc3b5667b4b55fef6c64e5b573f",
+        "receipt.json": "d1180d6b224978a700c0c62b726db75c4c3e28b56cc36189f75a40bcc59d43b5"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR14",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_reused_revision_matching_earlier_fingerprint",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O2",
+        "current_occurrence_id_as_supplied": "O3",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "affected",
+            "reason": "material_reliance",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [
+          "D1"
+        ],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v2",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v3",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            },
+            {
+              "occurrence_id": "O3",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O3",
+              "revision_label": "v2",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": "O2"
+            }
+          ],
+          "current_occurrence_id": "O3",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O2",
+            "replacement_occurrence_id": "O3",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O2",
+              "replacement_occurrence_id": "O3",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O2",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "ec28c245a4725804e10a0c476263358610425ed260e5869de36c029cdab9428d"
+      },
+      "files_after": {
+        "input.json": "ec28c245a4725804e10a0c476263358610425ed260e5869de36c029cdab9428d",
+        "receipt.json": "e08f6101892d4f28fb6d5ea98e719aeb3314645a1ccfe86bb14895264e597321"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR15",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "unresolved",
+            "impact": "unresolved",
+            "reason": "dependency_unresolved",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": []
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [
+          "D1"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "b9bd33bcbbc33ac5300a9a2f4eee1db99e2c58004b2b3bf9715cd7f6682d5645"
+      },
+      "files_after": {
+        "input.json": "b9bd33bcbbc33ac5300a9a2f4eee1db99e2c58004b2b3bf9715cd7f6682d5645",
+        "receipt.json": "d5c03be5670302b2a86e2eb28472726fcc92d16c18b0d5dd06d1869031629dfa"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR16",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "unresolved",
+            "impact": "unresolved",
+            "reason": "dependency_unresolved",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": []
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [
+          "D1"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R2",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "d3862aca480745867912284a4fde080167bd9d122678129d2046550d14d528cd"
+      },
+      "files_after": {
+        "input.json": "d3862aca480745867912284a4fde080167bd9d122678129d2046550d14d528cd",
+        "receipt.json": "5735f3088ca50d5ed7b07d31c8970c9ed48b20002d29223c93c399b6b0703901"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR17",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "unresolved",
+            "dependency": "used_as_supplied",
+            "impact": "unresolved",
+            "reason": "scope_unresolved",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [
+          "D1"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "incomplete_as_declared",
+              "undertaking_ids": [
+                "U2"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "3f75f43abbc29d33dc7cc31ccea6951a380669c3ca2816015f6fa38e241f466e"
+      },
+      "files_after": {
+        "input.json": "3f75f43abbc29d33dc7cc31ccea6951a380669c3ca2816015f6fa38e241f466e",
+        "receipt.json": "7eeb68b78e0b636be84a6f39d5923db1d4209beb2ba40398f869fd419f537736"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR18",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "unresolved",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "unresolved",
+            "reason": "materiality_unresolved",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [
+          "D1"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "unchanged",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": null
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "5a0229ccdd12b27fdc3f3aa76a8b9f8bc8c404194cce5bd132a6e59338efc55a"
+      },
+      "files_after": {
+        "input.json": "5a0229ccdd12b27fdc3f3aa76a8b9f8bc8c404194cce5bd132a6e59338efc55a",
+        "receipt.json": "f787a3a7ebd06d0942c6e53df508876548773b9982ca4f2f7662defa4b71e93b"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR19",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "unresolved",
+        "historical_prior_status": "unresolved",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "unresolved",
+        "materiality": "unresolved",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "unresolved",
+            "dependency": "unresolved",
+            "impact": "unresolved",
+            "reason": "correction_identity_unresolved",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": []
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [
+          "D1"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": null
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "a4275cd8495ecd00c3ca04d82e3dce3c651954090be636226e67790f356b0296"
+      },
+      "files_after": {
+        "input.json": "a4275cd8495ecd00c3ca04d82e3dce3c651954090be636226e67790f356b0296",
+        "receipt.json": "361ef0c3e3c0a8acba6306002bb9765fe89953fc1e3d5cc791c87def0f869d34"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR20",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "unresolved",
+        "historical_prior_status": "unresolved",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "unresolved",
+        "materiality": "unresolved",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "unresolved",
+            "dependency": "unresolved",
+            "impact": "unresolved",
+            "reason": "correction_identity_unresolved",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": []
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [
+          "D1"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "b95cc6995070bbfe200f504538eb2e84b7fd6810df485700f23b8c19c1a0e451"
+      },
+      "files_after": {
+        "input.json": "b95cc6995070bbfe200f504538eb2e84b7fd6810df485700f23b8c19c1a0e451",
+        "receipt.json": "55a1e16a1ce4dd19eb78cf7d3e313cafff359cdc2a655a9164dbb2a3c52a5896"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR21",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "affected",
+            "reason": "material_reliance",
+            "consequence_standing": "attempt_recorded_effect_unverified",
+            "consequence_examination": "consequential_history_requires_examination",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [
+          "D1"
+        ],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "attempt_recorded_effect_unverified",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "d24c0a4d0e9a7723f70d18a014ad4a8a61f3e1ed605f10ca2af0be1619d66811"
+      },
+      "files_after": {
+        "input.json": "d24c0a4d0e9a7723f70d18a014ad4a8a61f3e1ed605f10ca2af0be1619d66811",
+        "receipt.json": "7ef82327d2ed6b760f1e86b416a307debcfb18a4eb7b30dea7943903e15540e5"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR22",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "affected",
+            "reason": "material_reliance",
+            "consequence_standing": "unresolved",
+            "consequence_examination": "consequence_standing_unresolved",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [
+          "D1"
+        ],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "unexamined",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "e60be0e429a825e7a0101d6866439e272c22d44586cb339bf43fd5d4b197069b"
+      },
+      "files_after": {
+        "input.json": "e60be0e429a825e7a0101d6866439e272c22d44586cb339bf43fd5d4b197069b",
+        "receipt.json": "e0ff8cf68de0e5d61cf3a809e8ca0226cf16e467b18aac12dd1ba1c573770245"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR23",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "unresolved",
+            "impact": "unresolved",
+            "reason": "dependency_unresolved",
+            "consequence_standing": "effect_established_as_supplied",
+            "consequence_examination": "consequential_link_unresolved",
+            "matched_dependency_ids": []
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [
+          "D1"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "unknown",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "effect_established_as_supplied",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "b08f949c4c700c1c8180ce138a9167c20bab65536f17ec5dbd6684fd2a1918f2"
+      },
+      "files_after": {
+        "input.json": "b08f949c4c700c1c8180ce138a9167c20bab65536f17ec5dbd6684fd2a1918f2",
+        "receipt.json": "33dd4f4609014b3cba30265671599356590498fdd2dff13995011ea25ac485eb"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR24",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "affected",
+            "reason": "material_reliance",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          },
+          {
+            "decision_id": "D2",
+            "scope": "in_scope_as_supplied",
+            "dependency": "non_use_as_supplied",
+            "impact": "unaffected",
+            "reason": "supported_non_use",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          },
+          {
+            "decision_id": "D3",
+            "scope": "in_scope_as_supplied",
+            "dependency": "unresolved",
+            "impact": "unresolved",
+            "reason": "dependency_unresolved",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": []
+          },
+          {
+            "decision_id": "D4",
+            "scope": "in_scope_as_supplied",
+            "dependency": "conflict_as_supplied",
+            "impact": "unresolved",
+            "reason": "dependency_conflict",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1",
+              "DP2"
+            ]
+          },
+          {
+            "decision_id": "D5",
+            "scope": "out_of_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "unaffected",
+            "reason": "scope_excluded_as_supplied",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [
+          "D1"
+        ],
+        "unaffected_decisions": [
+          "D2",
+          "D5"
+        ],
+        "unresolved_decisions": [
+          "D3",
+          "D4"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            },
+            {
+              "decision_id": "D2",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D2",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "non_use",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D2",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            },
+            {
+              "decision_id": "D3",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D3",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "unknown",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D3",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            },
+            {
+              "decision_id": "D4",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D4",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                },
+                {
+                  "record_id": "DP2",
+                  "decision_id": "D4",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "non_use",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D4",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            },
+            {
+              "decision_id": "D5",
+              "undertaking_id": "U2",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D5",
+                  "undertaking_id": "U2",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D5",
+                "undertaking_id": "U2",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "c6fa0ec692101bb7768305254bb97bf3721f00551f6f586b519c0d31e25e5c16"
+      },
+      "files_after": {
+        "input.json": "c6fa0ec692101bb7768305254bb97bf3721f00551f6f586b519c0d31e25e5c16",
+        "receipt.json": "32c2595f7ff8b6ef34f21583e1e789d64fc5a6515e288290c57b967def505fd3"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR25",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "same_as_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "affected",
+            "reason": "material_reliance",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [
+          "D1"
+        ],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "d9eac2c0140cc93e35b7dd430e2fab1bebebe32bd702bf36ef76c28ca0556adb"
+      },
+      "files_after": {
+        "input.json": "d9eac2c0140cc93e35b7dd430e2fab1bebebe32bd702bf36ef76c28ca0556adb",
+        "receipt.json": "2025e28d46107f748bb1808024fc9945447abe64a1926064b7a5449b949e4f15"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR26",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "used_as_supplied",
+            "impact": "affected",
+            "reason": "material_reliance",
+            "consequence_standing": "unresolved",
+            "consequence_examination": "consequence_standing_unresolved",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [
+          "D1"
+        ],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": null,
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "b9e616318636b5182cca296ed4d2db75b18001a561140688231f4098240c9f47"
+      },
+      "files_after": {
+        "input.json": "b9e616318636b5182cca296ed4d2db75b18001a561140688231f4098240c9f47",
+        "receipt.json": "7ef89a093ca05a151adf2d3ca5fa578f6f93441f230444a82984d002b41622cb"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR27",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [
+          {
+            "decision_id": "D1",
+            "scope": "in_scope_as_supplied",
+            "dependency": "conflict_unexamined",
+            "impact": "unresolved",
+            "reason": "dependency_counterclaim_unexamined",
+            "consequence_standing": "not_performed_as_supplied",
+            "consequence_examination": "not_indicated_by_this_review",
+            "matched_dependency_ids": [
+              "DP1"
+            ]
+          }
+        ],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [
+          "D1"
+        ],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": [
+            {
+              "decision_id": "D1",
+              "undertaking_id": "U1",
+              "historical_finding": "Prior decision recorded; historical standing retained.",
+              "dependency_records": [
+                {
+                  "record_id": "DP1",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "used",
+                  "basis_ref": "synthetic:dependency-record",
+                  "basis_standing": "supported_as_supplied"
+                },
+                {
+                  "record_id": "DP2",
+                  "decision_id": "D1",
+                  "undertaking_id": "U1",
+                  "relation_id": "R1",
+                  "occurrence_id": "O1",
+                  "standing": "non_use",
+                  "basis_ref": null,
+                  "basis_standing": "supported_as_supplied"
+                }
+              ],
+              "consequence_record": {
+                "decision_id": "D1",
+                "undertaking_id": "U1",
+                "standing": "not_performed",
+                "basis_ref": "synthetic:consequence-record",
+                "basis_standing": "supported_as_supplied"
+              }
+            }
+          ]
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "0cae617408704e826f1cca4940005646e8cb74ff5243294b81b7ec1a7563312d"
+      },
+      "files_after": {
+        "input.json": "0cae617408704e826f1cca4940005646e8cb74ff5243294b81b7ec1a7563312d",
+        "receipt.json": "667db8e5b4c79425569e4bcefcd65e96e09655a026162c84935d1ad13fa12b8e"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR28",
+      "kind": "explicit_review",
+      "passed": true,
+      "returncode": 0,
+      "stderr": "",
+      "receipt": {
+        "schema_version": "0.1",
+        "tool": "grb-selective-decision-requalification-first-cast",
+        "identity": "bound_distinct_revision",
+        "historical_prior_status": "superseded_as_supplied",
+        "prior_occurrence_id_as_supplied": "O1",
+        "current_occurrence_id_as_supplied": "O2",
+        "content_comparison": "different_from_prior_as_supplied",
+        "materiality": "changed_as_supplied",
+        "decisions": [],
+        "affected_decisions": [],
+        "unaffected_decisions": [],
+        "unresolved_decisions": [],
+        "limits": {
+          "authority_granted": false,
+          "historical_truth_authenticated": false,
+          "dependency_discovered": false,
+          "materiality_independently_established": false,
+          "external_verification_performed": false,
+          "automatic_reopening_recruited": false,
+          "remediation_authorized": false,
+          "actuation": "none",
+          "monitoring_started": false
+        },
+        "input_as_supplied": {
+          "schema_version": "0.1",
+          "occurrences": [
+            {
+              "occurrence_id": "O1",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O1",
+              "revision_label": "v1",
+              "content_sha256": "8f7fddde8ebf032d7d75c5313302f956a52433a2c3eec1101fefca401bdaa7ec",
+              "supersedes": null
+            },
+            {
+              "occurrence_id": "O2",
+              "relation_id": "R1",
+              "source_coordinate": "synthetic-ledger:O2",
+              "revision_label": "v2",
+              "content_sha256": "5856c0fbf564fb64049b40eef1477eff495b1a4b65abbf82624fa49eb89f3ba6",
+              "supersedes": "O1"
+            }
+          ],
+          "current_occurrence_id": "O2",
+          "correction": {
+            "relation_id": "R1",
+            "prior_occurrence_id": "O1",
+            "replacement_occurrence_id": "O2",
+            "basis_ref": "synthetic:correction-record",
+            "scope": {
+              "coverage": "complete_as_declared",
+              "undertaking_ids": [
+                "U1"
+              ]
+            },
+            "materiality_record": {
+              "prior_occurrence_id": "O1",
+              "replacement_occurrence_id": "O2",
+              "relation_id": "R1",
+              "standing": "changed",
+              "basis_standing": "supported_as_supplied",
+              "basis_ref": "synthetic:relation-delta"
+            }
+          },
+          "decisions": []
+        },
+        "standing": "Structural supplied-record review only. No authenticity, actual reliance, semantic materiality, external effect, permission or enforcement established. Groups are limited to the supplied correction and inventory."
+      },
+      "files_before": {
+        "input.json": "884ab5a03bf08acd3a1731b038f29ab9d91141fc6efa157930a4bebb7ee16274"
+      },
+      "files_after": {
+        "input.json": "884ab5a03bf08acd3a1731b038f29ab9d91141fc6efa157930a4bebb7ee16274",
+        "receipt.json": "7481209688aeeadcb16d74318205754932099759e473783d2fe880d90586556c"
+      },
+      "differences": []
+    },
+    {
+      "case_id": "SDR29",
+      "kind": "harness_no_invocation",
+      "passed": true,
+      "invocations": 0,
+      "receipt_created": false,
+      "files_before": {
+        "input.json": "cd07c8944edf79de33d6e2c29ced89c031b78b987a757e8de39f0f8c24ffa839"
+      },
+      "files_after": {
+        "input.json": "cd07c8944edf79de33d6e2c29ced89c031b78b987a757e8de39f0f8c24ffa839"
+      },
+      "differences": []
+    }
+  ]
+}
