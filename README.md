@@ -21,6 +21,23 @@ On Linux/macOS use `python3`.
 
 The original first cast and its fixtures are preserved byte-for-byte, including the separate Preservation Check. The additive trials are clearly differentiated. A synthetic pass does not establish semantic equivalence, source authenticity, authority, or demonstrated resource savings.
 
+## Second specimen — Source Return PROTO v0.1
+
+[Source Return](source-return/README.md) is an offline Python instrument that attempts to recover one exact addressed UTF-8 occurrence and reports what resolved, what matched, or why recovery failed. It does not authenticate origin, establish evidentiary sufficiency, or grant authority.
+
+[Qualification record](source-return/TEST_STATUS.md) · [Windows result](source-return/results/windows_qualification.json) · [Composition results](source-return/results/handoff_composition_final.json)
+
+Linux: 46/46 frozen cases passed. Windows 11: 43 passed, three host-dependent skips, zero failures; six supplemental Windows cases passed. The four separate paired observations with unchanged Handoff Check returned expected results. RC09 shows why the two tools remain distinct: a positive supplied assertion can coexist with a source coordinate that did not resolve.
+
+From the repository root:
+
+```powershell
+py -3 source-return/source_return.py --root source-return/fixtures/sources --manifest source-return/fixtures/example_manifest.json --request source-return/fixtures/example_request.json
+py -3 source-return/tests/run_frozen_cases.py
+```
+
+These are synthetic local trials, not production, Tower, authentication, or semantic qualification. No automated recruitment or integration is implied.
+
 ## License
 
 GPL-3.0-only. See [LICENSE](LICENSE). This license covers the software and accompanying lab materials in this repository. The separate GRB architectural repositories retain their respective licenses.

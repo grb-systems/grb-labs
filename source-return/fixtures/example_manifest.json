@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "source_id": "approve-C",
+      "relative_path": "C-APPROVAL.txt",
+      "representation": "utf8-text",
+      "version": "v1",
+      "expected_sha256": "8696b735637533f7703c4b9114a0490f0eb3871976c6a9903c2854b5f40d3ee5"
+    },
+    {
+      "source_id": "approve-B",
+      "relative_path": "B-APPROVAL.txt",
+      "representation": "utf8-text",
+      "version": "v1",
+      "expected_sha256": "3df0ac91a90c245fb7ba683be7cca62172866db2115b397c8cd9a616b69be233"
+    },
+    {
+      "source_id": "dispatch-C",
+      "relative_path": "C-DISPATCH.txt",
+      "representation": "utf8-text",
+      "version": "v1",
+      "expected_sha256": "ce978bf648c7e10bc42688c985880df7a4ebe6d8dce403a45970df04e29ae7af"
+    },
+    {
+      "source_id": "current-D",
+      "relative_path": "D-CURRENT.txt",
+      "representation": "utf8-text",
+      "version": "v1",
+      "expected_sha256": "0529fa880a82c5c1ab4959787f79b01ebb1d272f315aff5e1fa4c488791aab0b"
+    },
+    {
+      "source_id": "auth-expired",
+      "relative_path": "AUTH-EXPIRED.txt",
+      "representation": "utf8-text",
+      "version": "v1",
+      "expected_sha256": "670645904ba50a024ed7f38ef83d7407f1e463d75a336939e2b7549b5e0689f3"
+    }
+  ]
+}

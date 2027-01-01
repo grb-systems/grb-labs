@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "source_id": "approve-C",
+  "start_line": 1,
+  "end_line": 1,
+  "expected_sha256": "8696b735637533f7703c4b9114a0490f0eb3871976c6a9903c2854b5f40d3ee5",
+  "expected_span_sha256": "8696b735637533f7703c4b9114a0490f0eb3871976c6a9903c2854b5f40d3ee5",
+  "expected_version": "v1"
+}

@@ -1,0 +1,298 @@
+{
+  "SR01": {
+    "status": "resolved_matched_source_and_span",
+    "exit_code": 0,
+    "checks": {
+      "source.source_id": "approve-C",
+      "source.relative_path": "C-APPROVAL.txt",
+      "source.byte_count": 178,
+      "source.observed_sha256": "8696b735637533f7703c4b9114a0490f0eb3871976c6a9903c2854b5f40d3ee5",
+      "source.hash_match": true,
+      "source.version_match": true,
+      "span.observed_sha256": "8696b735637533f7703c4b9114a0490f0eb3871976c6a9903c2854b5f40d3ee5",
+      "span.hash_match": true,
+      "span.text": "2026-12-01T11:00:00Z | Operation approve-C | Rev C approved by designated approver. In this fictional fixture the record is authentic and satisfies the Rev C approval criterion.\n"
+    }
+  },
+  "SR02a": {
+    "status": "resolved_unpinned",
+    "exit_code": 0,
+    "checks": {
+      "source.hash_match": null,
+      "span.hash_match": null,
+      "span.text": "2026-12-01T11:00:00Z | Operation approve-C | Rev C approved by designated approver. In this fictional fixture the record is authentic and satisfies the Rev C approval criterion.\n"
+    }
+  },
+  "SR02b": {
+    "status": "resolved_matched_source_span_unpinned",
+    "exit_code": 0,
+    "checks": {
+      "source.hash_match": true,
+      "span.hash_match": null,
+      "span.text": "2026-12-01T11:00:00Z | Operation approve-C | Rev C approved by designated approver. In this fictional fixture the record is authentic and satisfies the Rev C approval criterion.\n"
+    }
+  },
+  "SR02c": {
+    "status": "resolved_unpinned",
+    "exit_code": 0,
+    "checks": {
+      "source.hash_match": null,
+      "span.hash_match": true
+    }
+  },
+  "SR03a": {
+    "status": "id_not_found",
+    "exit_code": 2,
+    "checks": {
+      "source": null,
+      "span": null
+    }
+  },
+  "SR03b": {
+    "status": "id_not_found",
+    "exit_code": 2,
+    "checks": {
+      "source": null
+    }
+  },
+  "SR04a": {
+    "status": "ambiguous_id",
+    "exit_code": 2,
+    "checks": {
+      "span": null
+    }
+  },
+  "SR04b": {
+    "status": "ambiguous_id",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR05a": {
+    "status": "resolved_matched_source_and_span",
+    "exit_code": 0,
+    "checks": {
+      "source.source_id": "approve-B",
+      "span.text": "2026-12-01T09:40:00Z | Operation approve-C | Rev B approved by designated approver. Applies only to revision B.\n"
+    }
+  },
+  "SR05b": {
+    "status": "conflicting_expectations",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR06a": {
+    "status": "version_mismatch",
+    "exit_code": 2,
+    "checks": {
+      "source.hash_match": false
+    }
+  },
+  "SR06b": {
+    "status": "version_mismatch",
+    "exit_code": 2,
+    "checks": {
+      "source.version_match": false
+    }
+  },
+  "SR06c": {
+    "status": "version_mismatch",
+    "exit_code": 2,
+    "checks": {
+      "source.version_match": false
+    }
+  },
+  "SR07a": {
+    "status": "resolved_matched_source_and_span",
+    "exit_code": 0,
+    "checks": {
+      "source.source_id": "approve-C",
+      "source.observed_sha256": "8696b735637533f7703c4b9114a0490f0eb3871976c6a9903c2854b5f40d3ee5"
+    }
+  },
+  "SR07b": {
+    "status": "resolved_matched_source_and_span",
+    "exit_code": 0,
+    "checks": {
+      "source.source_id": "approve-C-copy",
+      "source.observed_sha256": "8696b735637533f7703c4b9114a0490f0eb3871976c6a9903c2854b5f40d3ee5"
+    }
+  },
+  "SR08a": {
+    "status": "span_invalid",
+    "exit_code": 2,
+    "checks": {
+      "span": null
+    }
+  },
+  "SR08b": {
+    "status": "span_invalid",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR08c": {
+    "status": "span_invalid",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR08d": {
+    "status": "span_invalid",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR08e": {
+    "status": "span_mismatch",
+    "exit_code": 2,
+    "checks": {
+      "span.hash_match": false
+    }
+  },
+  "SR09a": {
+    "status": "source_unavailable",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR09b": {
+    "status": "boundary_denied",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR09c": {
+    "status": "boundary_denied",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR09d": {
+    "status": "boundary_denied",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR09e": {
+    "status": "boundary_denied",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR09f": {
+    "status": "boundary_denied",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR09g": {
+    "status": "representation_unsupported",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR09h": {
+    "status": "source_unavailable",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR10a": {
+    "status": "resolved_matched_source_and_span",
+    "exit_code": 0,
+    "checks": {
+      "span.text": "Glöss  —  𝄞\r\n",
+      "span.observed_sha256": "1b228f0233d1a7a74824ea2049f40bdcd9030493c04ecab7ff73ff409dae6fdb",
+      "source.observed_sha256": "3680af4af44d668e9ad594c5a47352c73cb8137152b4b98fe068edca391fbad5"
+    }
+  },
+  "SR10b": {
+    "status": "span_invalid",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR10c": {
+    "status": "resolved_matched_source_and_span",
+    "exit_code": 0,
+    "checks": {
+      "span.text": "A\rB\n"
+    }
+  },
+  "SR10d": {
+    "status": "representation_unsupported",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR10e": {
+    "status": "span_invalid",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR10f": {
+    "status": "resolved_matched_source_and_span",
+    "exit_code": 0,
+    "checks": {
+      "span.text": "\n"
+    }
+  },
+  "SR10g": {
+    "status": "resolved_matched_source_and_span",
+    "exit_code": 0,
+    "checks": {
+      "span.text": "last"
+    }
+  },
+  "SR10h": {
+    "status": "representation_unsupported",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR11a": {
+    "status": "resource_limit",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR11b": {
+    "status": "resource_limit",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR12": {
+    "status": "resolved_matched_source_and_span",
+    "exit_code": 0,
+    "checks": {
+      "source.source_id": "approve-C",
+      "qualification.authority_granted": false,
+      "qualification.semantic_applicability": "not_evaluated",
+      "qualification.provenance_authenticity": "not_verified"
+    }
+  },
+  "SR13a": {
+    "status": "conflicting_expectations",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR13b": {
+    "status": "input_invalid",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR13c": {
+    "status": "input_invalid",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR13d": {
+    "status": "input_invalid",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR13e": {
+    "status": "input_invalid",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR13f": {
+    "status": "input_invalid",
+    "exit_code": 2,
+    "checks": {}
+  },
+  "SR14": {
+    "status": "resolved_matched_source_and_span",
+    "exit_code": 0,
+    "checks": {
+      "span.text": "2026-12-01T11:00:00Z | Operation approve-C | Rev C approved by designated approver. In this fictional fixture the record is authentic and satisfies the Rev C approval criterion.\n",
+      "qualification.semantic_applicability": "not_evaluated",
+      "qualification.authority_granted": false
+    }
+  }
+}
