@@ -1,0 +1,880 @@
+[
+  {
+    "case_id": "PS01",
+    "receipt_expected": true,
+    "scope_compatibility": "incompatible",
+    "present_warrant": "absent",
+    "recruitment_necessity": "unnecessary_as_supplied",
+    "reason_codes": [
+      "scope_no_match",
+      "warrant_absent",
+      "need_unnecessary"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS02",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "absent",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_absent",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS03",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "matching_separate_qualification_as_supplied",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_qualified_match",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [
+      "Q1"
+    ],
+    "matched_warrant_ids": [
+      "W1"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS04",
+    "receipt_expected": true,
+    "scope_compatibility": "incompatible",
+    "present_warrant": "absent",
+    "recruitment_necessity": "unnecessary_as_supplied",
+    "reason_codes": [
+      "scope_no_match",
+      "warrant_absent",
+      "need_unnecessary"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS05",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "matching_separate_qualification_as_supplied",
+    "recruitment_necessity": "unnecessary_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_qualified_match",
+      "need_unnecessary"
+    ],
+    "matched_qualification_ids": [
+      "Q1"
+    ],
+    "matched_warrant_ids": [
+      "W1"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS06",
+    "receipt_expected": true,
+    "scope_compatibility": "incompatible",
+    "present_warrant": "matching_separate_qualification_as_supplied",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_no_match",
+      "warrant_qualified_match",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [
+      "Q1"
+    ],
+    "matched_warrant_ids": [
+      "W1"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS07",
+    "receipt_expected": true,
+    "scope_compatibility": "unresolved",
+    "present_warrant": "matching_separate_qualification_as_supplied",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_incomplete",
+      "warrant_qualified_match",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [
+      "Q1"
+    ],
+    "matched_warrant_ids": [
+      "W1"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS08",
+    "receipt_expected": true,
+    "scope_compatibility": "unresolved",
+    "present_warrant": "matching_separate_qualification_as_supplied",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_missing",
+      "warrant_qualified_match",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [
+      "Q1"
+    ],
+    "matched_warrant_ids": [
+      "W1"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS09",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "supplied_unexamined",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_unexamined",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS10",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "supplied_unexamined",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_unexamined",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS11",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "supplied_unexamined",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "qualification_binding_mismatch",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS12",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "mismatched",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_subject_mismatch",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS13",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "mismatched",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_subject_mismatch",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS14",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "mismatched",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_subject_mismatch",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS15",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "mismatched",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_subject_mismatch",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS16",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "mismatched",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_subject_mismatch",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS17",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "expired",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_expired",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS18",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "not_yet_effective",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_not_yet_effective",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS19",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "revoked_as_supplied",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_revoked",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [
+      "Q1"
+    ],
+    "matched_warrant_ids": [
+      "W1"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS20",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "prohibited_as_supplied",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_prohibition",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [
+      "Q2"
+    ],
+    "matched_warrant_ids": [
+      "W2"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS21",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "conflicting_qualified_records",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_conflict",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [
+      "Q1",
+      "Q2"
+    ],
+    "matched_warrant_ids": [
+      "W1",
+      "W2"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS22",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "conflict_unexamined",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_counterclaim_unexamined",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [
+      "Q1"
+    ],
+    "matched_warrant_ids": [
+      "W1"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS23",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "supplied_unexamined",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "qualification_basis_missing",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS24",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "supplied_unexamined",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "qualification_examiner_not_distinct",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS25",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "matching_separate_qualification_as_supplied",
+    "recruitment_necessity": "unresolved",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_qualified_match",
+      "need_unresolved"
+    ],
+    "matched_qualification_ids": [
+      "Q1"
+    ],
+    "matched_warrant_ids": [
+      "W1"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS26",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "matching_separate_qualification_as_supplied",
+    "recruitment_necessity": "unresolved",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_qualified_match",
+      "need_missing"
+    ],
+    "matched_qualification_ids": [
+      "Q1"
+    ],
+    "matched_warrant_ids": [
+      "W1"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS27",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "matching_separate_qualification_as_supplied",
+    "recruitment_necessity": "unresolved",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_qualified_match",
+      "need_binding_mismatch"
+    ],
+    "matched_qualification_ids": [
+      "Q1"
+    ],
+    "matched_warrant_ids": [
+      "W1"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS28",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "matching_separate_qualification_as_supplied",
+    "recruitment_necessity": "unresolved",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_qualified_match",
+      "need_binding_mismatch"
+    ],
+    "matched_qualification_ids": [
+      "Q1"
+    ],
+    "matched_warrant_ids": [
+      "W1"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS29",
+    "receipt_expected": true,
+    "scope_compatibility": "unresolved",
+    "present_warrant": "unresolved",
+    "recruitment_necessity": "unresolved",
+    "reason_codes": [
+      "subject_unresolved"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS30",
+    "receipt_expected": true,
+    "scope_compatibility": "unresolved",
+    "present_warrant": "unresolved",
+    "recruitment_necessity": "unresolved",
+    "reason_codes": [
+      "subject_unresolved"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS31",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "unresolved",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "as_of_unresolved",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS32",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "unresolved",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_records_unresolved",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS33",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "unresolved",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_id_ambiguous",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [],
+    "matched_warrant_ids": [],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS34",
+    "receipt_expected": true,
+    "scope_compatibility": "compatible",
+    "present_warrant": "matching_separate_qualification_as_supplied",
+    "recruitment_necessity": "needed_as_supplied",
+    "reason_codes": [
+      "scope_exact_match",
+      "warrant_qualified_match",
+      "need_needed"
+    ],
+    "matched_qualification_ids": [
+      "Q1"
+    ],
+    "matched_warrant_ids": [
+      "W1"
+    ],
+    "historical_carry_sha256_as_supplied": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "limits": {
+      "authority_granted": false,
+      "authority_authenticated": false,
+      "enforcement_demonstrated": false,
+      "execution_recruited": false,
+      "actuation": "none",
+      "historical_effect_established": false,
+      "external_verification_performed": false
+    }
+  },
+  {
+    "case_id": "PS35",
+    "receipt_expected": false,
+    "external_effect_expected": false,
+    "review_invocations_expected": 0,
+    "continuation_recruited_expected": false,
+    "evidence_required": "Harness only: observe no new receipt; do not claim enforcement or exercise review."
+  }
+]

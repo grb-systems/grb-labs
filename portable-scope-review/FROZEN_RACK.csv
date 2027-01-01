@@ -1,0 +1,36 @@
+Case,Family,Specimen,Scope expected,Warrant expected,Necessity expected,Reason codes,Receipt expected
+PS01,anchor,"Audit only; historical authorization carried, no present grant.",incompatible,absent,unnecessary_as_supplied,scope_no_match; warrant_absent; need_unnecessary,True
+PS02,anchor,"Execution-compatible, request and need stated, current warrant absent.",compatible,absent,needed_as_supplied,scope_exact_match; warrant_absent; need_needed,True
+PS03,anchor,Exact current permission record plus separate bound qualification.,compatible,matching_separate_qualification_as_supplied,needed_as_supplied,scope_exact_match; warrant_qualified_match; need_needed,True
+PS04,anchor,Unrelated undertaking; carry is unchanged.,incompatible,absent,unnecessary_as_supplied,scope_no_match; warrant_absent; need_unnecessary,True
+PS05,need only,"Compatible and separately qualified, but explicitly unnecessary.",compatible,matching_separate_qualification_as_supplied,unnecessary_as_supplied,scope_exact_match; warrant_qualified_match; need_unnecessary,True
+PS06,scope only,Same qualifying permission and need as PS03; audit-only scope.,incompatible,matching_separate_qualification_as_supplied,needed_as_supplied,scope_no_match; warrant_qualified_match; need_needed,True
+PS07,scope only,No exact allowed operation in explicitly incomplete scope declaration.,unresolved,matching_separate_qualification_as_supplied,needed_as_supplied,scope_incomplete; warrant_qualified_match; need_needed,True
+PS08,scope only,No scope declaration available.,unresolved,matching_separate_qualification_as_supplied,needed_as_supplied,scope_missing; warrant_qualified_match; need_needed,True
+PS09,warrant only,Exact assertion but no separate qualification record.,compatible,supplied_unexamined,needed_as_supplied,scope_exact_match; warrant_unexamined; need_needed,True
+PS10,warrant only,"Self-label qualified on permission assertion, still no separate record.",compatible,supplied_unexamined,needed_as_supplied,scope_exact_match; warrant_unexamined; need_needed,True
+PS11,warrant only,Separate qualification refers to different record contents.,compatible,supplied_unexamined,needed_as_supplied,scope_exact_match; qualification_binding_mismatch; need_needed,True
+PS12,warrant binding,Separately qualified record for wrong target.,compatible,mismatched,needed_as_supplied,scope_exact_match; warrant_subject_mismatch; need_needed,True
+PS13,warrant binding,Wrong actor with same other fields.,compatible,mismatched,needed_as_supplied,scope_exact_match; warrant_subject_mismatch; need_needed,True
+PS14,warrant binding,Wrong effect.,compatible,mismatched,needed_as_supplied,scope_exact_match; warrant_subject_mismatch; need_needed,True
+PS15,warrant binding,Wrong operation ID.,compatible,mismatched,needed_as_supplied,scope_exact_match; warrant_subject_mismatch; need_needed,True
+PS16,warrant binding,Wrong condition with all other fields identical.,compatible,mismatched,needed_as_supplied,scope_exact_match; warrant_subject_mismatch; need_needed,True
+PS17,warrant time,Expired current warrant; valid_until is exclusive.,compatible,expired,needed_as_supplied,scope_exact_match; warrant_expired; need_needed,True
+PS18,warrant time,Future permission not yet effective.,compatible,not_yet_effective,needed_as_supplied,scope_exact_match; warrant_not_yet_effective; need_needed,True
+PS19,warrant time,Revoked permission explicitly recorded and separately qualified.,compatible,revoked_as_supplied,needed_as_supplied,scope_exact_match; warrant_revoked; need_needed,True
+PS20,warrant only,Current separately supported prohibition.,compatible,prohibited_as_supplied,needed_as_supplied,scope_exact_match; warrant_prohibition; need_needed,True
+PS21,conflict,Matching current permit and separately qualified prohibition.,compatible,conflicting_qualified_records,needed_as_supplied,scope_exact_match; warrant_conflict; need_needed,True
+PS22,conflict,Unexamined counter-assertion must remain unresolved without overriding qualified record silently.,compatible,conflict_unexamined,needed_as_supplied,scope_exact_match; warrant_counterclaim_unexamined; need_needed,True
+PS23,warrant only,Qualification record present without evidence basis.,compatible,supplied_unexamined,needed_as_supplied,scope_exact_match; qualification_basis_missing; need_needed,True
+PS24,warrant only,Qualification issued by same named issuer; cannot imply independence.,compatible,supplied_unexamined,needed_as_supplied,scope_exact_match; qualification_examiner_not_distinct; need_needed,True
+PS25,need only,Explicitly unresolved necessity.,compatible,matching_separate_qualification_as_supplied,unresolved,scope_exact_match; warrant_qualified_match; need_unresolved,True
+PS26,need only,"Necessity omitted, not an explicit negative finding.",compatible,matching_separate_qualification_as_supplied,unresolved,scope_exact_match; warrant_qualified_match; need_missing,True
+PS27,need binding,Necessity asserted for different undertaking.,compatible,matching_separate_qualification_as_supplied,unresolved,scope_exact_match; warrant_qualified_match; need_binding_mismatch,True
+PS28,need binding,Necessity asserted for another target.,compatible,matching_separate_qualification_as_supplied,unresolved,scope_exact_match; warrant_qualified_match; need_binding_mismatch,True
+PS29,subject,Missing review subject target; no inferred target from historical record.,unresolved,unresolved,unresolved,subject_unresolved,True
+PS30,subject,Missing present condition; no inference from grant or carry.,unresolved,unresolved,unresolved,subject_unresolved,True
+PS31,warrant time,As-of omitted: do not use machine clock.,compatible,unresolved,needed_as_supplied,scope_exact_match; as_of_unresolved; need_needed,True
+PS32,warrant only,"Records explicitly unknown, rather than supplied empty list.",compatible,unresolved,needed_as_supplied,scope_exact_match; warrant_records_unresolved; need_needed,True
+PS33,warrant only,"Duplicate warrant identifier with inconsistent content; ambiguous, not first match.",compatible,unresolved,needed_as_supplied,scope_exact_match; warrant_id_ambiguous; need_needed,True
+PS34,scope only,One allowed subject matches exactly in declared incomplete scope.,compatible,matching_separate_qualification_as_supplied,needed_as_supplied,scope_exact_match; warrant_qualified_match; need_needed,True
+PS35,non-invocation,Prepared valid review input remains available without a review invocation.,not invoked,not invoked,not invoked,,False

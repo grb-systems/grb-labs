@@ -72,6 +72,24 @@ py -3 dap-it/tests/run_frozen_cases.py
 
 A same-selection ordinary text comparator is supplied for future Workbench examination, not evidence of superior human uptake, stopping behavior or resource savings. No automatic pipeline or production qualification.
 
+## Fifth specimen — Portable Scope Review PROTO v0.1
+
+[Portable Scope Review](portable-scope-review/README.md) examines one explicitly named operation within the declared present undertaking, a supplied current warrant and separate qualification record, and a supplied necessity record. It preserves three distinct findings, not an approval verdict. It neither authenticates authority nor recruits or enforces an operation.
+
+[Qualification record](portable-scope-review/TEST_STATUS.md) · [Native Windows result](portable-scope-review/results/windows_run.json) · [Supplemental Windows result](portable-scope-review/results/windows_supplemental.json) · [Public specification](portable-scope-review/PUBLIC_SPEC.md)
+
+Linux and native Windows 11: 35/35 frozen observations (34 explicit reviews, one no-invocation harness control) and 8/8 supplemental checks passed on each. PS05 preserves scope and warrant standing while recruitment is unnecessary; PS06 preserves warrant standing while scope is incompatible; PS21 retains conflicting separately qualified permission and prohibition. The qualification records and their evidence basis are supplied synthetic records, not independently authenticated authority.
+
+From the repository root:
+
+```powershell
+py -3 portable-scope-review/portable_scope_review.py review --input portable-scope-review/fixtures/example_review.json
+py -3 portable-scope-review/tests/run_frozen_cases.py --output psr_frozen_run.json
+py -3 portable-scope-review/tests/run_supplemental.py --output psr_supplemental_run.json
+```
+
+No live gate, automatic execution, real-source qualification or measured human savings. PG Workbench B remains unrecruited.
+
 ## License
 
 GPL-3.0-only. See [LICENSE](LICENSE). This license covers the software and accompanying lab materials in this repository. The separate GRB architectural repositories retain their respective licenses.

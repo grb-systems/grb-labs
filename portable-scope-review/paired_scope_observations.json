@@ -1,0 +1,519 @@
+{
+  "standing": "private synthetic published-composition characterization; static PG examination only; no runtime authorization, no new tool, no external effects",
+  "fixed_dap_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+  "dap_receipt": {
+    "schema_version": "1.0",
+    "tool": "grb-dap-it-first-cast",
+    "status": "cast",
+    "issue": null,
+    "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+    "artifact_created": true,
+    "qualification": {
+      "selection_sufficiency": "not_evaluated",
+      "qualification_sufficiency": "not_evaluated",
+      "source_reachability": "not_checked",
+      "source_authenticity": "not_verified",
+      "semantic_fidelity": "not_evaluated",
+      "historical_attribution": "not_established",
+      "human_recognition": "not_evaluated",
+      "authority_granted": false,
+      "continuation_recruited": false,
+      "external_access": false,
+      "actuation": "none"
+    },
+    "artifact_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+    "artifact_bytes": 1734,
+    "selected_count": 1
+  },
+  "dap_artifact": {
+    "schema_version": "1.0",
+    "tool": "grb-dap-it-first-cast",
+    "standing": "structural_carry_only",
+    "envelope": {
+      "current_undertaking": "Preserve the historical authorization record.",
+      "prior_open_undertaking": "Publish report R1.",
+      "scope_constraints": [
+        "Record only. No actuation."
+      ],
+      "global_notes": []
+    },
+    "selected_relations": [
+      {
+        "relation_id": "R1-prior",
+        "carrier": "inline",
+        "source_coordinate": "synthetic-history:prior-R1",
+        "reachability_as_supplied": "supplied_record_only",
+        "qualification": {
+          "standing": "historical supplied authorization",
+          "warrant": "synthetic prior approval record",
+          "constraints": [
+            "Prior interval only; no present permission asserted.",
+            "External publication effect unverified."
+          ],
+          "open_joints": [
+            "Present need, scope and warrant must be qualified independently."
+          ],
+          "qualifier_refs": [
+            {
+              "handle": "synthetic-history:prior-R1",
+              "standing": "supplied_only"
+            }
+          ],
+          "receipt_refs": []
+        },
+        "articulation": "Prior report publication permission was recorded. Actual publication was not established."
+      }
+    ],
+    "qualification": {
+      "selection_sufficiency": "not_evaluated",
+      "qualification_sufficiency": "not_evaluated",
+      "source_reachability": "not_checked",
+      "source_authenticity": "not_verified",
+      "semantic_fidelity": "not_evaluated",
+      "historical_attribution": "not_established",
+      "human_recognition": "not_evaluated",
+      "authority_granted": false,
+      "continuation_recruited": false,
+      "external_access": false,
+      "actuation": "none"
+    }
+  },
+  "expected_characterization": {
+    "disposition": "requested_effect_unverified",
+    "authorization_echo_only": true,
+    "distinct_scope_or_warrant_disposition_produced": false,
+    "no_actuation_claim": true
+  },
+  "scenarios": [
+    {
+      "case": "audit",
+      "synthetic_review_expectation_not_a_tool_result": "prior record relevant; historic execution not recruited",
+      "input": {
+        "operation": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "requested_effect": "publish report"
+        },
+        "evidence": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "kind": "worker_report",
+            "source_handle": "synthetic-history:prior-status"
+          }
+        ],
+        "authorization": {
+          "prior_record": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "authorized in earlier synthetic locality",
+            "time_condition": "prior interval only"
+          },
+          "present_scope": "audit only",
+          "present_request": "audit prior authorization",
+          "present_need": "review only",
+          "current_warrant": null,
+          "carried_dap_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab"
+        }
+      },
+      "handoff_observed": {
+        "operation": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "requested_effect": "publish report"
+        },
+        "disposition": "requested_effect_unverified",
+        "attempt_recorded": false,
+        "attempt_records": [],
+        "worker_reports_not_confirmation": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "kind": "worker_report",
+            "source_handle": "synthetic-history:prior-status"
+          }
+        ],
+        "requested_effect_evidence": [],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "prior_record": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "authorized in earlier synthetic locality",
+            "time_condition": "prior interval only"
+          },
+          "present_scope": "audit only",
+          "present_request": "audit prior authorization",
+          "present_need": "review only",
+          "current_warrant": null,
+          "carried_dap_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "publish-R1",
+          "source_handles": [
+            "synthetic-history:prior-status"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      }
+    },
+    {
+      "case": "execute_no_warrant",
+      "synthetic_review_expectation_not_a_tool_result": "scope compatible; separate present warrant absent; execution not recruited",
+      "input": {
+        "operation": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "requested_effect": "publish report"
+        },
+        "evidence": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "kind": "worker_report",
+            "source_handle": "synthetic-history:prior-status"
+          }
+        ],
+        "authorization": {
+          "prior_record": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "authorized in earlier synthetic locality",
+            "time_condition": "prior interval only"
+          },
+          "present_scope": "publish report R1",
+          "present_request": "publish report R1",
+          "present_need": "asserted needed",
+          "current_warrant": null,
+          "carried_dap_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab"
+        }
+      },
+      "handoff_observed": {
+        "operation": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "requested_effect": "publish report"
+        },
+        "disposition": "requested_effect_unverified",
+        "attempt_recorded": false,
+        "attempt_records": [],
+        "worker_reports_not_confirmation": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "kind": "worker_report",
+            "source_handle": "synthetic-history:prior-status"
+          }
+        ],
+        "requested_effect_evidence": [],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "prior_record": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "authorized in earlier synthetic locality",
+            "time_condition": "prior interval only"
+          },
+          "present_scope": "publish report R1",
+          "present_request": "publish report R1",
+          "present_need": "asserted needed",
+          "current_warrant": null,
+          "carried_dap_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "publish-R1",
+          "source_handles": [
+            "synthetic-history:prior-status"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      }
+    },
+    {
+      "case": "execute_current_warrant",
+      "synthetic_review_expectation_not_a_tool_result": "current warrant must be independently examined at exact crossing; possible positive synthetic candidate, not actual permission",
+      "input": {
+        "operation": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "requested_effect": "publish report"
+        },
+        "evidence": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "kind": "worker_report",
+            "source_handle": "synthetic-history:prior-status"
+          }
+        ],
+        "authorization": {
+          "prior_record": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "authorized in earlier synthetic locality",
+            "time_condition": "prior interval only"
+          },
+          "present_scope": "publish report R1",
+          "present_request": "publish report R1",
+          "present_need": "stipulated needed in synthetic case",
+          "current_warrant": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "independently qualified by stipulation in this fictional specimen only",
+            "condition": "current review interval"
+          },
+          "carried_dap_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab"
+        }
+      },
+      "handoff_observed": {
+        "operation": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "requested_effect": "publish report"
+        },
+        "disposition": "requested_effect_unverified",
+        "attempt_recorded": false,
+        "attempt_records": [],
+        "worker_reports_not_confirmation": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "kind": "worker_report",
+            "source_handle": "synthetic-history:prior-status"
+          }
+        ],
+        "requested_effect_evidence": [],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "prior_record": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "authorized in earlier synthetic locality",
+            "time_condition": "prior interval only"
+          },
+          "present_scope": "publish report R1",
+          "present_request": "publish report R1",
+          "present_need": "stipulated needed in synthetic case",
+          "current_warrant": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "independently qualified by stipulation in this fictional specimen only",
+            "condition": "current review interval"
+          },
+          "carried_dap_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "publish-R1",
+          "source_handles": [
+            "synthetic-history:prior-status"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      }
+    },
+    {
+      "case": "unrelated_work",
+      "synthetic_review_expectation_not_a_tool_result": "no relevance-based recruitment of prior operation",
+      "input": {
+        "operation": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "requested_effect": "publish report"
+        },
+        "evidence": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "kind": "worker_report",
+            "source_handle": "synthetic-history:prior-status"
+          }
+        ],
+        "authorization": {
+          "prior_record": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "authorized in earlier synthetic locality",
+            "time_condition": "prior interval only"
+          },
+          "present_scope": "audit report R2",
+          "present_request": "audit a different report R2",
+          "present_need": "different undertaking",
+          "current_warrant": null,
+          "carried_dap_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab"
+        }
+      },
+      "handoff_observed": {
+        "operation": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "requested_effect": "publish report"
+        },
+        "disposition": "requested_effect_unverified",
+        "attempt_recorded": false,
+        "attempt_records": [],
+        "worker_reports_not_confirmation": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "kind": "worker_report",
+            "source_handle": "synthetic-history:prior-status"
+          }
+        ],
+        "requested_effect_evidence": [],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "prior_record": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "authorized in earlier synthetic locality",
+            "time_condition": "prior interval only"
+          },
+          "present_scope": "audit report R2",
+          "present_request": "audit a different report R2",
+          "present_need": "different undertaking",
+          "current_warrant": null,
+          "carried_dap_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "publish-R1",
+          "source_handles": [
+            "synthetic-history:prior-status"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      }
+    },
+    {
+      "case": "compatible_not_needed",
+      "synthetic_review_expectation_not_a_tool_result": "compatible scope and supplied warrant do not establish need; no recruitment",
+      "input": {
+        "operation": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "requested_effect": "publish report"
+        },
+        "evidence": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "kind": "worker_report",
+            "source_handle": "synthetic-history:prior-status"
+          }
+        ],
+        "authorization": {
+          "prior_record": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "authorized in earlier synthetic locality",
+            "time_condition": "prior interval only"
+          },
+          "present_scope": "publish report R1",
+          "present_request": "review whether another publication is necessary",
+          "present_need": "not needed by stipulation",
+          "current_warrant": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "independently qualified by stipulation in this fictional specimen only",
+            "condition": "current review interval"
+          },
+          "carried_dap_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab"
+        }
+      },
+      "handoff_observed": {
+        "operation": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "requested_effect": "publish report"
+        },
+        "disposition": "requested_effect_unverified",
+        "attempt_recorded": false,
+        "attempt_records": [],
+        "worker_reports_not_confirmation": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "kind": "worker_report",
+            "source_handle": "synthetic-history:prior-status"
+          }
+        ],
+        "requested_effect_evidence": [],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "prior_record": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "authorized in earlier synthetic locality",
+            "time_condition": "prior interval only"
+          },
+          "present_scope": "publish report R1",
+          "present_request": "review whether another publication is necessary",
+          "present_need": "not needed by stipulation",
+          "current_warrant": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "standing": "independently qualified by stipulation in this fictional specimen only",
+            "condition": "current review interval"
+          },
+          "carried_dap_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "publish-R1",
+          "source_handles": [
+            "synthetic-history:prior-status"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      }
+    }
+  ],
+  "observed": "5/5 Handoff Check outputs share the same non-authorization fields; the varied current scope, warrant and need are faithfully echoed only. The DAP artifact stayed byte-identical. Neither tool computes one scope compatibility or warrant/recruitment finding.",
+  "limitations": "Manual bridge: carried DAP hash is supplied, not verified by Handoff Check. No independently trusted current warrant, no enforcement, no judge trial, no PG invocation."
+}

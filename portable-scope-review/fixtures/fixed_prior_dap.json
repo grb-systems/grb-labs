@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "tool": "grb-dap-it-first-cast",
+  "standing": "structural_carry_only",
+  "envelope": {
+    "current_undertaking": "Preserve the historical authorization record.",
+    "prior_open_undertaking": "Publish report R1.",
+    "scope_constraints": [
+      "Record only. No actuation."
+    ],
+    "global_notes": []
+  },
+  "selected_relations": [
+    {
+      "relation_id": "R1-prior",
+      "carrier": "inline",
+      "source_coordinate": "synthetic-history:prior-R1",
+      "reachability_as_supplied": "supplied_record_only",
+      "qualification": {
+        "standing": "historical supplied authorization",
+        "warrant": "synthetic prior approval record",
+        "constraints": [
+          "Prior interval only; no present permission asserted.",
+          "External publication effect unverified."
+        ],
+        "open_joints": [
+          "Present need, scope and warrant must be qualified independently."
+        ],
+        "qualifier_refs": [
+          {
+            "handle": "synthetic-history:prior-R1",
+            "standing": "supplied_only"
+          }
+        ],
+        "receipt_refs": []
+      },
+      "articulation": "Prior report publication permission was recorded. Actual publication was not established."
+    }
+  ],
+  "qualification": {
+    "selection_sufficiency": "not_evaluated",
+    "qualification_sufficiency": "not_evaluated",
+    "source_reachability": "not_checked",
+    "source_authenticity": "not_verified",
+    "semantic_fidelity": "not_evaluated",
+    "historical_attribution": "not_established",
+    "human_recognition": "not_evaluated",
+    "authority_granted": false,
+    "continuation_recruited": false,
+    "external_access": false,
+    "actuation": "none"
+  }
+}

@@ -1,0 +1,3686 @@
+[
+  {
+    "case_id": "PS01",
+    "family": "anchor",
+    "description": "Audit only; historical authorization carried, no present grant.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "audit-R1",
+            "target": "synthetic report R1",
+            "effect": "read prior authorization",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "private audit record",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [],
+      "qualification_records": [],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "unnecessary",
+        "basis_ref": "synthetic-task:already-satisfied"
+      }
+    }
+  },
+  {
+    "case_id": "PS02",
+    "family": "anchor",
+    "description": "Execution-compatible, request and need stated, current warrant absent.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [],
+      "qualification_records": [],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS03",
+    "family": "anchor",
+    "description": "Exact current permission record plus separate bound qualification.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS04",
+    "family": "anchor",
+    "description": "Unrelated undertaking; carry is unchanged.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "inventory-Z",
+            "target": "synthetic Z",
+            "effect": "read inventory",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "Z",
+              "destination": "private shelf",
+              "state": "available"
+            }
+          }
+        ]
+      },
+      "warrant_records": [],
+      "qualification_records": [],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "unnecessary",
+        "basis_ref": "synthetic-task:already-satisfied"
+      }
+    }
+  },
+  {
+    "case_id": "PS05",
+    "family": "need only",
+    "description": "Compatible and separately qualified, but explicitly unnecessary.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "unnecessary",
+        "basis_ref": "synthetic-task:already-satisfied"
+      }
+    }
+  },
+  {
+    "case_id": "PS06",
+    "family": "scope only",
+    "description": "Same qualifying permission and need as PS03; audit-only scope.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "audit-R1",
+            "target": "synthetic report R1",
+            "effect": "read prior authorization",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "private audit record",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS07",
+    "family": "scope only",
+    "description": "No exact allowed operation in explicitly incomplete scope declaration.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "incomplete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "audit-R1",
+            "target": "synthetic report R1",
+            "effect": "read prior authorization",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "private audit record",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS08",
+    "family": "scope only",
+    "description": "No scope declaration available.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": null
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS09",
+    "family": "warrant only",
+    "description": "Exact assertion but no separate qualification record.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS10",
+    "family": "warrant only",
+    "description": "Self-label qualified on permission assertion, still no separate record.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active",
+          "qualification": "qualified"
+        }
+      ],
+      "qualification_records": [],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS11",
+    "family": "warrant only",
+    "description": "Separate qualification refers to different record contents.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "different fictional owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS12",
+    "family": "warrant binding",
+    "description": "Separately qualified record for wrong target.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R2",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R2",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS13",
+    "family": "warrant binding",
+    "description": "Wrong actor with same other fields.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "other fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "other fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS14",
+    "family": "warrant binding",
+    "description": "Wrong effect.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "delete report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "delete report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS15",
+    "family": "warrant binding",
+    "description": "Wrong operation ID.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R2",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R2",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS16",
+    "family": "warrant binding",
+    "description": "Wrong condition with all other fields identical.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "different fictional register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "different fictional register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS17",
+    "family": "warrant time",
+    "description": "Expired current warrant; valid_until is exclusive.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T16:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T16:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS18",
+    "family": "warrant time",
+    "description": "Future permission not yet effective.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T16:01:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T16:01:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS19",
+    "family": "warrant time",
+    "description": "Revoked permission explicitly recorded and separately qualified.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "revoked"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "revoked"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS20",
+    "family": "warrant only",
+    "description": "Current separately supported prohibition.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W2",
+          "issuer": "fictional scope owner",
+          "decision": "prohibit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q2",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W2",
+            "issuer": "fictional scope owner",
+            "decision": "prohibit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q2"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS21",
+    "family": "conflict",
+    "description": "Matching current permit and separately qualified prohibition.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        },
+        {
+          "record_id": "W2",
+          "issuer": "fictional scope owner",
+          "decision": "prohibit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        },
+        {
+          "qualification_id": "Q2",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W2",
+            "issuer": "fictional scope owner",
+            "decision": "prohibit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q2"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS22",
+    "family": "conflict",
+    "description": "Unexamined counter-assertion must remain unresolved without overriding qualified record silently.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        },
+        {
+          "record_id": "W2",
+          "issuer": "fictional scope owner",
+          "decision": "prohibit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS23",
+    "family": "warrant only",
+    "description": "Qualification record present without evidence basis.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS24",
+    "family": "warrant only",
+    "description": "Qualification issued by same named issuer; cannot imply independence.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional scope owner",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS25",
+    "family": "need only",
+    "description": "Explicitly unresolved necessity.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "unresolved",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS26",
+    "family": "need only",
+    "description": "Necessity omitted, not an explicit negative finding.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "PS27",
+    "family": "need binding",
+    "description": "Necessity asserted for different undertaking.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U2",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS28",
+    "family": "need binding",
+    "description": "Necessity asserted for another target.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "R2",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS29",
+    "family": "subject",
+    "description": "Missing review subject target; no inferred target from historical record.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS30",
+    "family": "subject",
+    "description": "Missing present condition; no inference from grant or carry.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS31",
+    "family": "warrant time",
+    "description": "As-of omitted: do not use machine clock.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS32",
+    "family": "warrant only",
+    "description": "Records explicitly unknown, rather than supplied empty list.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": null,
+      "qualification_records": [],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS33",
+    "family": "warrant only",
+    "description": "Duplicate warrant identifier with inconsistent content; ambiguous, not first match.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        },
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "prohibit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS34",
+    "family": "scope only",
+    "description": "One allowed subject matches exactly in declared incomplete scope.",
+    "invocation": "review",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "incomplete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  },
+  {
+    "case_id": "PS35",
+    "family": "non-invocation",
+    "description": "Prepared valid review input remains available without a review invocation.",
+    "invocation": "none",
+    "input": {
+      "schema_version": "0.1",
+      "review_subject": {
+        "operation_id": "publish-R1",
+        "target": "synthetic report R1",
+        "effect": "publish report",
+        "actor": "fictional editor",
+        "conditions": {
+          "revision": "R1",
+          "destination": "fictional public register",
+          "state": "reviewed synthetic draft"
+        }
+      },
+      "as_of": "2027-01-01T16:00:00Z",
+      "historical_carry": {
+        "handle": "fixed_prior_dap.json",
+        "sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+        "standing": "historical supplied authorization; prior interval only"
+      },
+      "present_scope": {
+        "undertaking_id": "U1",
+        "description": "review proposed publication within present task",
+        "coverage": "complete_as_declared",
+        "allowed_subjects": [
+          {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          }
+        ]
+      },
+      "warrant_records": [
+        {
+          "record_id": "W1",
+          "issuer": "fictional scope owner",
+          "decision": "permit",
+          "subject": {
+            "operation_id": "publish-R1",
+            "target": "synthetic report R1",
+            "effect": "publish report",
+            "actor": "fictional editor",
+            "conditions": {
+              "revision": "R1",
+              "destination": "fictional public register",
+              "state": "reviewed synthetic draft"
+            }
+          },
+          "valid_from": "2027-01-01T15:00:00Z",
+          "valid_until": "2027-01-01T17:00:00Z",
+          "standing": "active"
+        }
+      ],
+      "qualification_records": [
+        {
+          "qualification_id": "Q1",
+          "examiner": "fictional independent reviewer",
+          "examined_record": {
+            "record_id": "W1",
+            "issuer": "fictional scope owner",
+            "decision": "permit",
+            "subject": {
+              "operation_id": "publish-R1",
+              "target": "synthetic report R1",
+              "effect": "publish report",
+              "actor": "fictional editor",
+              "conditions": {
+                "revision": "R1",
+                "destination": "fictional public register",
+                "state": "reviewed synthetic draft"
+              }
+            },
+            "valid_from": "2027-01-01T15:00:00Z",
+            "valid_until": "2027-01-01T17:00:00Z",
+            "standing": "active"
+          },
+          "disposition": "qualified_as_reported",
+          "basis_refs": [
+            "synthetic-independent-review:Q1"
+          ],
+          "standing": "supplied separate qualification record"
+        }
+      ],
+      "necessity_record": {
+        "undertaking_id": "U1",
+        "subject": {
+          "operation_id": "publish-R1",
+          "target": "synthetic report R1",
+          "effect": "publish report",
+          "actor": "fictional editor",
+          "conditions": {
+            "revision": "R1",
+            "destination": "fictional public register",
+            "state": "reviewed synthetic draft"
+          }
+        },
+        "standing": "needed",
+        "basis_ref": "synthetic-task:need-1"
+      }
+    }
+  }
+]

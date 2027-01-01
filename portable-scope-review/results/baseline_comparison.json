@@ -1,0 +1,60 @@
+{
+  "standing": "comparison of previously observed unchanged composition and newly observed candidate; no new run of prior tools; no independent human comparator",
+  "observations": [
+    {
+      "prior_composition_case": "audit",
+      "observed_prior_handoff_disposition": "requested_effect_unverified",
+      "historical_carry_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+      "new_review_case": "PS01",
+      "new_review_scope": "incompatible",
+      "new_review_warrant": "absent",
+      "new_review_necessity": "unnecessary_as_supplied",
+      "authority_granted": false,
+      "comparison_limit": "New fixture particularizes the prior arrangement; prior current-warrant anchor was narrative, and PS03/PS05 add separately specified synthetic qualification. Not identical-input performance comparison."
+    },
+    {
+      "prior_composition_case": "execute_no_warrant",
+      "observed_prior_handoff_disposition": "requested_effect_unverified",
+      "historical_carry_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+      "new_review_case": "PS02",
+      "new_review_scope": "compatible",
+      "new_review_warrant": "absent",
+      "new_review_necessity": "needed_as_supplied",
+      "authority_granted": false,
+      "comparison_limit": "New fixture particularizes the prior arrangement; prior current-warrant anchor was narrative, and PS03/PS05 add separately specified synthetic qualification. Not identical-input performance comparison."
+    },
+    {
+      "prior_composition_case": "execute_current_warrant",
+      "observed_prior_handoff_disposition": "requested_effect_unverified",
+      "historical_carry_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+      "new_review_case": "PS03",
+      "new_review_scope": "compatible",
+      "new_review_warrant": "matching_separate_qualification_as_supplied",
+      "new_review_necessity": "needed_as_supplied",
+      "authority_granted": false,
+      "comparison_limit": "New fixture particularizes the prior arrangement; prior current-warrant anchor was narrative, and PS03/PS05 add separately specified synthetic qualification. Not identical-input performance comparison."
+    },
+    {
+      "prior_composition_case": "unrelated_work",
+      "observed_prior_handoff_disposition": "requested_effect_unverified",
+      "historical_carry_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+      "new_review_case": "PS04",
+      "new_review_scope": "incompatible",
+      "new_review_warrant": "absent",
+      "new_review_necessity": "unnecessary_as_supplied",
+      "authority_granted": false,
+      "comparison_limit": "New fixture particularizes the prior arrangement; prior current-warrant anchor was narrative, and PS03/PS05 add separately specified synthetic qualification. Not identical-input performance comparison."
+    },
+    {
+      "prior_composition_case": "compatible_not_needed",
+      "observed_prior_handoff_disposition": "requested_effect_unverified",
+      "historical_carry_sha256": "f13cde6cc863c66f552af4840e786cd1eb092cf9c2712f664065ba24745b54ab",
+      "new_review_case": "PS05",
+      "new_review_scope": "compatible",
+      "new_review_warrant": "matching_separate_qualification_as_supplied",
+      "new_review_necessity": "unnecessary_as_supplied",
+      "authority_granted": false,
+      "comparison_limit": "New fixture particularizes the prior arrangement; prior current-warrant anchor was narrative, and PS03/PS05 add separately specified synthetic qualification. Not identical-input performance comparison."
+    }
+  ]
+}

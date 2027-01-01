@@ -1,0 +1,5 @@
+Frozen 2027-01-01 before implementation.
+35 unique case IDs; 34 requested reviews + 1 non-invocation harness observation.
+Static data checks only: ID correspondence, exact fixed DAP SHA-256, paired field isolation, synthetic counterclaim and incomplete subject.
+No candidate executable exists; 0 candidate runs; no test pass asserted.
+PG Workbench B withheld.
