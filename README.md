@@ -55,6 +55,23 @@ py -3 provenance-trace/tests/run_frozen_cases.py
 
 These are bounded synthetic local tests, not a historical provenance registry or a semantic verifier. No automatic integration or production qualification.
 
+## Fourth specimen — DAP-It PROTO v0.1
+
+[DAP-It](dap-it/README.md) is a qualified carry constructor for explicitly selected, already articulated material. It preserves supplied relation-local standing, warrant, constraints, open joints and return coordinates in either an inline or reference-only carrier. It does not automatically recruit any other tool, determine sufficient qualification or create obligations to continue.
+
+[Qualification record](dap-it/TEST_STATUS.md) · [Native Windows result](dap-it/results/windows_run.json) · [Example carry](dap-it/results/example_carry.json) · [Pre-cast specification](dap-it/PRE_CAST_SPEC.md)
+
+Linux and native Windows 11: 35/35 frozen observations matched on each, including 33 explicit Cast cases (18 new artifacts, 15 expected refusals), one bare usage case and one no-invocation control. The latter is a harness observation, not execution by the tool. The global-only relocation, unresolved/missing, reference/inline and unfinished-articulation contrasts remained differentiated.
+
+From the repository root using Python:
+
+```powershell
+py -3 dap-it/dap_it.py cast --inventory dap-it/fixtures/example_inventory.json --request dap-it/fixtures/example_request.json --output my_carry.json
+py -3 dap-it/tests/run_frozen_cases.py
+```
+
+A same-selection ordinary text comparator is supplied for future Workbench examination, not evidence of superior human uptake, stopping behavior or resource savings. No automatic pipeline or production qualification.
+
 ## License
 
 GPL-3.0-only. See [LICENSE](LICENSE). This license covers the software and accompanying lab materials in this repository. The separate GRB architectural repositories retain their respective licenses.

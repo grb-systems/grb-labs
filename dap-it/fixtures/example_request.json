@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "selection": [
+    {
+      "relation_id": "plan-A",
+      "carrier": "inline"
+    },
+    {
+      "relation_id": "candidate-B",
+      "carrier": "reference"
+    },
+    {
+      "relation_id": "examine-C",
+      "carrier": "inline"
+    }
+  ],
+  "envelope": {
+    "current_undertaking": "Audit the retained arrangements.",
+    "prior_open_undertaking": "Conduct Examination C.",
+    "scope_constraints": [
+      "Audit only; no follow-up authorization."
+    ],
+    "global_notes": []
+  }
+}

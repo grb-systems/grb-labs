@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "tool": "grb-dap-it-first-cast",
+  "status": "cast",
+  "issue": null,
+  "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+  "artifact_created": true,
+  "qualification": {
+    "selection_sufficiency": "not_evaluated",
+    "qualification_sufficiency": "not_evaluated",
+    "source_reachability": "not_checked",
+    "source_authenticity": "not_verified",
+    "semantic_fidelity": "not_evaluated",
+    "historical_attribution": "not_established",
+    "human_recognition": "not_evaluated",
+    "authority_granted": false,
+    "continuation_recruited": false,
+    "external_access": false,
+    "actuation": "none"
+  },
+  "artifact_sha256": "d711c4151df7830cabef19a315f4e5ed76e62e2ed2d47f3866a86afcb07f3d7c",
+  "artifact_bytes": 2451,
+  "selected_count": 3
+}

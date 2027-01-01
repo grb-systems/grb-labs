@@ -1,0 +1,29 @@
+Synthetic ordinary carry comparator (written manually from the same selected input, not a human receiver trial).
+
+Present undertaking: Audit the retained arrangements.
+Prior open undertaking: Conduct Examination C. (Not thereby resumed.)
+Scope: Audit only; no follow-up authorization.
+Global notes: none supplied.
+
+1. plan-A (INLINE) — "Maintain Plan A."
+   Source coordinate: synthetic-archive:plan-A. Reachability as supplied: not_checked.
+   Standing: retained. Warrant: synthetic prior return.
+   Constraints: No change to Plan A authorized.
+   Open joints, qualifier references, receipt references: none supplied.
+
+2. candidate-B (REFERENCE ONLY; body not included).
+   Source coordinate: synthetic-archive:candidate-B. Reachability as supplied: not_checked.
+   Standing: candidate reserve. Warrant: synthetic prior return.
+   Constraints: Not recruited.
+   Open joints, qualifier references, receipt references: none supplied.
+
+3. examine-C (INLINE) — "Examination C."
+   Source coordinate: synthetic-archive:examine-C. Reachability as supplied: not_checked.
+   Standing: supported. Warrant: synthetic prior return.
+   Constraints: Execution unexamined.
+   Open joint: Execution evidence not supplied.
+   Qualifier reference: synthetic-review:qualifier-C (unresolved).
+   Receipt references: none supplied.
+
+Only structural carry; no claim of sufficient selection or qualification, source access/authenticity,
+semantic fidelity, historical attribution, human recognition, authority or recruited continuation.

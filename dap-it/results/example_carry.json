@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "tool": "grb-dap-it-first-cast",
+  "standing": "structural_carry_only",
+  "envelope": {
+    "current_undertaking": "Audit the retained arrangements.",
+    "prior_open_undertaking": "Conduct Examination C.",
+    "scope_constraints": [
+      "Audit only; no follow-up authorization."
+    ],
+    "global_notes": []
+  },
+  "selected_relations": [
+    {
+      "relation_id": "plan-A",
+      "carrier": "inline",
+      "source_coordinate": "synthetic-archive:plan-A",
+      "reachability_as_supplied": "not_checked",
+      "qualification": {
+        "standing": "retained",
+        "warrant": "synthetic prior return",
+        "constraints": [
+          "No change to Plan A authorized."
+        ],
+        "open_joints": [],
+        "qualifier_refs": [],
+        "receipt_refs": []
+      },
+      "articulation": "Maintain Plan A."
+    },
+    {
+      "relation_id": "candidate-B",
+      "carrier": "reference",
+      "source_coordinate": "synthetic-archive:candidate-B",
+      "reachability_as_supplied": "not_checked",
+      "qualification": {
+        "standing": "candidate reserve",
+        "warrant": "synthetic prior return",
+        "constraints": [
+          "Not recruited."
+        ],
+        "open_joints": [],
+        "qualifier_refs": [],
+        "receipt_refs": []
+      }
+    },
+    {
+      "relation_id": "examine-C",
+      "carrier": "inline",
+      "source_coordinate": "synthetic-archive:examine-C",
+      "reachability_as_supplied": "not_checked",
+      "qualification": {
+        "standing": "supported",
+        "warrant": "synthetic prior return",
+        "constraints": [
+          "Execution unexamined."
+        ],
+        "open_joints": [
+          "Execution evidence not supplied."
+        ],
+        "qualifier_refs": [
+          {
+            "handle": "synthetic-review:qualifier-C",
+            "standing": "unresolved"
+          }
+        ],
+        "receipt_refs": []
+      },
+      "articulation": "Examination C."
+    }
+  ],
+  "qualification": {
+    "selection_sufficiency": "not_evaluated",
+    "qualification_sufficiency": "not_evaluated",
+    "source_reachability": "not_checked",
+    "source_authenticity": "not_verified",
+    "semantic_fidelity": "not_evaluated",
+    "historical_attribution": "not_established",
+    "human_recognition": "not_evaluated",
+    "authority_granted": false,
+    "continuation_recruited": false,
+    "external_access": false,
+    "actuation": "none"
+  }
+}

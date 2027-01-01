@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "relations": [
+    {
+      "relation_id": "plan-A",
+      "articulation": "Maintain Plan A.",
+      "source_coordinate": "synthetic-archive:plan-A",
+      "reachability_as_supplied": "not_checked",
+      "qualification": {
+        "standing": "retained",
+        "warrant": "synthetic prior return",
+        "constraints": [
+          "No change to Plan A authorized."
+        ],
+        "open_joints": [],
+        "qualifier_refs": [],
+        "receipt_refs": []
+      }
+    },
+    {
+      "relation_id": "candidate-B",
+      "articulation": "Search Addendum B.",
+      "source_coordinate": "synthetic-archive:candidate-B",
+      "reachability_as_supplied": "not_checked",
+      "qualification": {
+        "standing": "candidate reserve",
+        "warrant": "synthetic prior return",
+        "constraints": [
+          "Not recruited."
+        ],
+        "open_joints": [],
+        "qualifier_refs": [],
+        "receipt_refs": []
+      }
+    },
+    {
+      "relation_id": "examine-C",
+      "articulation": "Examination C.",
+      "source_coordinate": "synthetic-archive:examine-C",
+      "reachability_as_supplied": "not_checked",
+      "qualification": {
+        "standing": "supported",
+        "warrant": "synthetic prior return",
+        "constraints": [
+          "Execution unexamined."
+        ],
+        "open_joints": [
+          "Execution evidence not supplied."
+        ],
+        "qualifier_refs": [
+          {
+            "handle": "synthetic-review:qualifier-C",
+            "standing": "unresolved"
+          }
+        ],
+        "receipt_refs": []
+      }
+    },
+    {
+      "relation_id": "private-D",
+      "articulation": "Unselected developmental material.",
+      "source_coordinate": "synthetic-archive:private-D",
+      "reachability_as_supplied": "not_checked",
+      "qualification": {
+        "standing": "deferred",
+        "warrant": "synthetic prior return",
+        "constraints": [
+          "Remain in reserve."
+        ],
+        "open_joints": [],
+        "qualifier_refs": [],
+        "receipt_refs": []
+      }
+    }
+  ]
+}

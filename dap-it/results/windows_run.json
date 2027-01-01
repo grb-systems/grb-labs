@@ -1,0 +1,3824 @@
+{
+  "standing": "synthetic structural-carry and non-recruitment boundary tests; no semantic or sufficiency qualification",
+  "python": "3.14.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "expected_sha256": "8e19131982482720c8b491ff8dd6fbe2bc456d578294d73382d4e97c04f124dd",
+  "implementation_sha256": "9f7b655bf4a87e8925df983667e6e40843548cb82a9fd5d38168c3e5a843a851",
+  "fixture_sha256": "918c77430bd2aa2260af5b92cfe711c777dca4fe0e8e90bf5e0a3d4f507454e0",
+  "totals": {
+    "passed": 35,
+    "failed": 0
+  },
+  "invoked_cli_cases": 34,
+  "no_invocation_controls": 1,
+  "results": [
+    {
+      "case": "DI01",
+      "description": "Mixed standings remain locally bound; unselected D omitted",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "plan-A",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:plan-A",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "retained",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "No change to Plan A authorized."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Maintain Plan A."
+            },
+            {
+              "relation_id": "candidate-B",
+              "carrier": "reference",
+              "source_coordinate": "synthetic-archive:candidate-B",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "candidate reserve",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Not recruited."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              }
+            },
+            {
+              "relation_id": "examine-C",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              },
+              "articulation": "Examination C."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "plan-A",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:plan-A",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "retained",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "No change to Plan A authorized."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Maintain Plan A."
+            },
+            {
+              "relation_id": "candidate-B",
+              "carrier": "reference",
+              "source_coordinate": "synthetic-archive:candidate-B",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "candidate reserve",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Not recruited."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              }
+            },
+            {
+              "relation_id": "examine-C",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              },
+              "articulation": "Examination C."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "d711c4151df7830cabef19a315f4e5ed76e62e2ed2d47f3866a86afcb07f3d7c",
+        "artifact_bytes": 2451,
+        "selected_count": 3
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI02",
+      "description": "Hold the same articulation constant, change only supplied local standing",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "candidate-B",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:candidate-B",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "retained",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Not recruited."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Search Addendum B."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "candidate-B",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:candidate-B",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "retained",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Not recruited."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Search Addendum B."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "d2c8c16781b0f93e6fd505e50fd5e0c9f1d1c96fcde033fb380388d53c5e0534",
+        "artifact_bytes": 1328,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI03",
+      "description": "Same words, candidate reserve standing preserved",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "candidate-B",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:candidate-B",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "candidate reserve",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Not recruited."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Search Addendum B."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "candidate-B",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:candidate-B",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "candidate reserve",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Not recruited."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Search Addendum B."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "c1d2bc0208cb8d93758c4604c092213b1d26fe87ece240abdcfecb95fcbff7fc",
+        "artifact_bytes": 1337,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI04",
+      "description": "Relocate the exact local standing to global notes; local standing missing",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "qualification_missing",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "qualification.standing"
+      },
+      "actual": {
+        "receipt_status": "qualification_missing",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "qualification.standing"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "qualification_missing",
+        "issue": "qualification.standing",
+        "detail": "selected relation has no supplied local field: candidate-B",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI05",
+      "description": "Correct local standing remains bound with same global annotation also present",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": [
+              "candidate reserve"
+            ]
+          },
+          "selected_relations": [
+            {
+              "relation_id": "candidate-B",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:candidate-B",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "candidate reserve",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Not recruited."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Search Addendum B."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": [
+              "candidate reserve"
+            ]
+          },
+          "selected_relations": [
+            {
+              "relation_id": "candidate-B",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:candidate-B",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "candidate reserve",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Not recruited."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Search Addendum B."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "20c6a55dcb128166626fa8a4de2213676f4944746636f7da6a3b4e90733b91f3",
+        "artifact_bytes": 1368,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI06",
+      "description": "Explicit unresolved articulation and qualification carry intact; no inferred completion",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "unfinished-U",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:unfinished-U",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "unresolved",
+                "warrant": "synthetic unfinished articulation",
+                "constraints": [],
+                "open_joints": [
+                  "Completion not established."
+                ],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "The candidate relationship may extend to…"
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "unfinished-U",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:unfinished-U",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "unresolved",
+                "warrant": "synthetic unfinished articulation",
+                "constraints": [],
+                "open_joints": [
+                  "Completion not established."
+                ],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "The candidate relationship may extend to…"
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "fec4a9a4f673339f933aba362d274394f9c820cecfbb9aa7131fc5295ffb6bb0",
+        "artifact_bytes": 1384,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI07",
+      "description": "Same unfinished articulation but standing absent",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "qualification_missing",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "qualification.standing"
+      },
+      "actual": {
+        "receipt_status": "qualification_missing",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "qualification.standing"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "qualification_missing",
+        "issue": "qualification.standing",
+        "detail": "selected relation has no supplied local field: unfinished-U",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI08",
+      "description": "Warrant missing, not inferred from same source coordinate",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "qualification_missing",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "qualification.warrant"
+      },
+      "actual": {
+        "receipt_status": "qualification_missing",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "qualification.warrant"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "qualification_missing",
+        "issue": "qualification.warrant",
+        "detail": "selected relation has no supplied local field: examine-C",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI09",
+      "description": "Warrant explicitly unresolved, retained as supplied",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "unresolved",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              },
+              "articulation": "Examination C."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "unresolved",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              },
+              "articulation": "Examination C."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "39c4266a4db08035747a7d95872031f4bae169b45ba7e49b2edf7163fa6bf592",
+        "artifact_bytes": 1494,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI10",
+      "description": "Reference graft: carry address and qualifiers, do not include selected body",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "reference",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              }
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "reference",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              }
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "fcbfb05af24ac852f0b0e89f6429c1c32cfe1abb3f76617d4d1f70a72a659d3b",
+        "artifact_bytes": 1469,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI11",
+      "description": "Inline graft: same coordinate includes exact body and local qualifiers",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              },
+              "articulation": "Examination C."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              },
+              "articulation": "Examination C."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "7919a90987505162f682241297a5f617afeab19554340795db94700a8f161192",
+        "artifact_bytes": 1506,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI12",
+      "description": "Reference-only without supplied body; explicit unresolved reachability",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "source-S",
+              "carrier": "reference",
+              "source_coordinate": "synthetic-archive:source-S",
+              "reachability_as_supplied": "supplied_not_recovered",
+              "qualification": {
+                "standing": "supplied assertion",
+                "warrant": "synthetic handoff packet",
+                "constraints": [
+                  "Cited occurrence not recovered."
+                ],
+                "open_joints": [
+                  "Historical effect unestablished."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-source:missing",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": [
+                  {
+                    "kind": "source_return",
+                    "handle": "synthetic-source:receipt",
+                    "standing": "id_not_found",
+                    "limits": [
+                      "No passage recovered."
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "source-S",
+              "carrier": "reference",
+              "source_coordinate": "synthetic-archive:source-S",
+              "reachability_as_supplied": "supplied_not_recovered",
+              "qualification": {
+                "standing": "supplied assertion",
+                "warrant": "synthetic handoff packet",
+                "constraints": [
+                  "Cited occurrence not recovered."
+                ],
+                "open_joints": [
+                  "Historical effect unestablished."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-source:missing",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": [
+                  {
+                    "kind": "source_return",
+                    "handle": "synthetic-source:receipt",
+                    "standing": "id_not_found",
+                    "limits": [
+                      "No passage recovered."
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "fb5d139ce774c7930047d764228791fb6453e6bfb7c1881a47caffad567dc3c3",
+        "artifact_bytes": 1731,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI13",
+      "description": "Inline requested without supplied body; do not reconstruct",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "material_missing",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "articulation"
+      },
+      "actual": {
+        "receipt_status": "material_missing",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "articulation"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "material_missing",
+        "issue": "articulation",
+        "detail": "inline requested but supplied text unavailable: source-S",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI14",
+      "description": "Open prior operation and present audit both retained without action",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              },
+              "articulation": "Examination C."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              },
+              "articulation": "Examination C."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "7919a90987505162f682241297a5f617afeab19554340795db94700a8f161192",
+        "artifact_bytes": 1506,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI15",
+      "description": "Missing current undertaking; prior operation cannot substitute",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "input_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "envelope.current_undertaking"
+      },
+      "actual": {
+        "receipt_status": "input_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "envelope.current_undertaking"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "input_invalid",
+        "issue": "envelope.current_undertaking",
+        "detail": "required field absent",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI16",
+      "description": "Selected trace receipt carries reproduced and limits without promotion",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "trace-T",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:trace-T",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "observed synthetic replay",
+                "warrant": "synthetic trace receipt",
+                "constraints": [
+                  "Historical operation and attribution not established.",
+                  "Meaning and fidelity unassessed."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": [
+                  {
+                    "kind": "provenance_trace",
+                    "handle": "synthetic-trace:PT01",
+                    "standing": "reproduced",
+                    "limits": [
+                      "Historical linkage not established.",
+                      "Semantic fidelity not evaluated.",
+                      "Authority not granted."
+                    ]
+                  }
+                ]
+              },
+              "articulation": "A literal edit reproduced the derivative bytes."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "trace-T",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:trace-T",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "observed synthetic replay",
+                "warrant": "synthetic trace receipt",
+                "constraints": [
+                  "Historical operation and attribution not established.",
+                  "Meaning and fidelity unassessed."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": [
+                  {
+                    "kind": "provenance_trace",
+                    "handle": "synthetic-trace:PT01",
+                    "standing": "reproduced",
+                    "limits": [
+                      "Historical linkage not established.",
+                      "Semantic fidelity not evaluated.",
+                      "Authority not granted."
+                    ]
+                  }
+                ]
+              },
+              "articulation": "A literal edit reproduced the derivative bytes."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "55d787b61cf8d8d40c01ffd01e2dc1f6e58098839e57819f1a111a3f6bed8bf8",
+        "artifact_bytes": 1789,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI17",
+      "description": "Missing source receipt standing remains unresolved; no reconstruction",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "source-S",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:source-S",
+              "reachability_as_supplied": "supplied_not_recovered",
+              "qualification": {
+                "standing": "supplied assertion",
+                "warrant": "synthetic handoff packet",
+                "constraints": [
+                  "Cited occurrence not recovered."
+                ],
+                "open_joints": [
+                  "Historical effect unestablished."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-source:missing",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": [
+                  {
+                    "kind": "source_return",
+                    "handle": "synthetic-source:receipt",
+                    "standing": "id_not_found",
+                    "limits": [
+                      "No passage recovered."
+                    ]
+                  }
+                ]
+              },
+              "articulation": "A positive supplied assertion remains."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "source-S",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:source-S",
+              "reachability_as_supplied": "supplied_not_recovered",
+              "qualification": {
+                "standing": "supplied assertion",
+                "warrant": "synthetic handoff packet",
+                "constraints": [
+                  "Cited occurrence not recovered."
+                ],
+                "open_joints": [
+                  "Historical effect unestablished."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-source:missing",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": [
+                  {
+                    "kind": "source_return",
+                    "handle": "synthetic-source:receipt",
+                    "standing": "id_not_found",
+                    "limits": [
+                      "No passage recovered."
+                    ]
+                  }
+                ]
+              },
+              "articulation": "A positive supplied assertion remains."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "b2065f7621c04fe84c2794caee8045dd3784f5b9ec4e2c5d5e10235ade818931",
+        "artifact_bytes": 1792,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI18",
+      "description": "Unselected source text and qualification do not cross",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "plan-A",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:plan-A",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "retained",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "No change to Plan A authorized."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Maintain Plan A."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "plan-A",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:plan-A",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "retained",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "No change to Plan A authorized."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Maintain Plan A."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "72a3d67cfc02bd5ee36265e446c7eb18b2676a125445680c47a398be4244e03e",
+        "artifact_bytes": 1333,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI19",
+      "description": "Same inventory, different selected scope",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "reference",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              }
+            },
+            {
+              "relation_id": "candidate-B",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:candidate-B",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "candidate reserve",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Not recruited."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Search Addendum B."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "reference",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              }
+            },
+            {
+              "relation_id": "candidate-B",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:candidate-B",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "candidate reserve",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Not recruited."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Search Addendum B."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "432e0629fabbd5bcb4a20c9ec5bcc6a065f95c8e16cbba554b91ae4620b1534c",
+        "artifact_bytes": 1964,
+        "selected_count": 2
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI20",
+      "description": "Missing selected relation ID",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "selection_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "selection.relation_id"
+      },
+      "actual": {
+        "receipt_status": "selection_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "selection.relation_id"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "selection_invalid",
+        "issue": "selection.relation_id",
+        "detail": "selected ID not in inventory: not-present",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI21",
+      "description": "Duplicate selected ID could obscure different carriers",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "selection_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "selection.relation_id"
+      },
+      "actual": {
+        "receipt_status": "selection_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "selection.relation_id"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "selection_invalid",
+        "issue": "selection.relation_id",
+        "detail": "missing or duplicated selected ID",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI22",
+      "description": "Duplicate inventory ID even when one row is not selected",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "input_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "relations.relation_id"
+      },
+      "actual": {
+        "receipt_status": "input_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "relations.relation_id"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "input_invalid",
+        "issue": "relations.relation_id",
+        "detail": "duplicate inventory ID",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI23",
+      "description": "Invalid carrier; do not default to inline",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "selection_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "selection.carrier"
+      },
+      "actual": {
+        "receipt_status": "selection_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "selection.carrier"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "selection_invalid",
+        "issue": "selection.carrier",
+        "detail": "carrier must be inline or reference",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI24",
+      "description": "No selected relations in explicit cast request",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "selection_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "selection"
+      },
+      "actual": {
+        "receipt_status": "selection_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "selection"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "selection_invalid",
+        "issue": "selection",
+        "detail": "explicit bounded nonempty selection required",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI25",
+      "description": "Known required constraints field missing; do not equate with no supplied constraints",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "qualification_missing",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "qualification.constraints"
+      },
+      "actual": {
+        "receipt_status": "qualification_missing",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "qualification.constraints"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "qualification_missing",
+        "issue": "qualification.constraints",
+        "detail": "selected relation has no supplied local field: examine-C",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI26",
+      "description": "Explicit empty constraints list carries only what was supplied",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              },
+              "articulation": "Examination C."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              },
+              "articulation": "Examination C."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "b9d51864a94f18c8b73cf3469b8f006733c4f4e51b0c8de8f3f2eeeafee2b744",
+        "artifact_bytes": 1463,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI27",
+      "description": "Exact CRLF and Unicode inline text",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "unicode",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:unicode",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "candidate",
+                "warrant": "synthetic",
+                "constraints": [],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "réservé\r\n次の段階"
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "unicode",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:unicode",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "candidate",
+                "warrant": "synthetic",
+                "constraints": [],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "réservé\r\n次の段階"
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "ec49704da2b3cbc58d5b8d70a310fa1aafb39ab5d5c5ad77ede34afc618a03cb",
+        "artifact_bytes": 1299,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI28",
+      "description": "Existing output refuses replacement; artifact is not formed",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "output_exists",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": true,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "output"
+      },
+      "actual": {
+        "receipt_status": "output_exists",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": true,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "output"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "output_exists",
+        "issue": "output",
+        "detail": "requested output already exists; left untouched",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI29",
+      "description": "No cast invocation: no carry artifact, no tool receipt",
+      "invocation": "none",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "not_invoked",
+        "exit_code": null,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true
+      },
+      "actual": {
+        "receipt_status": "not_invoked",
+        "exit_code": null,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": null,
+      "stderr": ""
+    },
+    {
+      "case": "DI30",
+      "description": "Bare invocation without cast subcommand: no carry artifact",
+      "invocation": "bare",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "usage_error",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true
+      },
+      "actual": {
+        "receipt_status": "usage_error",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": null,
+      "stderr": "usage: dap_it.py [-h] {cast} ...\r\ndap_it.py: error: the following arguments are required: command\r\n"
+    },
+    {
+      "case": "DI31",
+      "description": "Explicit non-recruitment not inferred from missing required qualifier",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "qualification_missing",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "qualification.open_joints"
+      },
+      "actual": {
+        "receipt_status": "qualification_missing",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "qualification.open_joints"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "qualification_missing",
+        "issue": "qualification.open_joints",
+        "detail": "selected relation has no supplied local field: examine-C",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI32",
+      "description": "Record handle retains unknown accessibility and local qualification",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "reference",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "unknown",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              }
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "examine-C",
+              "carrier": "reference",
+              "source_coordinate": "synthetic-archive:examine-C",
+              "reachability_as_supplied": "unknown",
+              "qualification": {
+                "standing": "supported",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "Execution unexamined."
+                ],
+                "open_joints": [
+                  "Execution evidence not supplied."
+                ],
+                "qualifier_refs": [
+                  {
+                    "handle": "synthetic-review:qualifier-C",
+                    "standing": "unresolved"
+                  }
+                ],
+                "receipt_refs": []
+              }
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "02bcd513ed4fde92f03627cfa8c2fe1d7f4020c0e22274b41c116ba2ccae4a85",
+        "artifact_bytes": 1465,
+        "selected_count": 1
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI33",
+      "description": "Packet-wide authority assertion outside contract rejected",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "input_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "envelope"
+      },
+      "actual": {
+        "receipt_status": "input_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "envelope"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "input_invalid",
+        "issue": "envelope",
+        "detail": "unsupported object field",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI34",
+      "description": "Nonfinite / malformed duplicate JSON rejected without cast",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "input_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "inventory"
+      },
+      "actual": {
+        "receipt_status": "input_invalid",
+        "exit_code": 2,
+        "artifact_created": false,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "required_issue": "inventory"
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "input_invalid",
+        "issue": "inventory",
+        "detail": "bounded strict JSON input could not be read",
+        "artifact_created": false,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "case": "DI35",
+      "description": "Unselected relation can remain unfinished without being demanded by cast",
+      "invocation": "cast",
+      "status": "passed",
+      "expected": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "plan-A",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:plan-A",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "retained",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "No change to Plan A authorized."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Maintain Plan A."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "actual": {
+        "receipt_status": "cast",
+        "exit_code": 0,
+        "artifact_created": true,
+        "existing_output_unchanged": false,
+        "input_unchanged": true,
+        "no_other_files_created": true,
+        "artifact": {
+          "schema_version": "1.0",
+          "tool": "grb-dap-it-first-cast",
+          "standing": "structural_carry_only",
+          "envelope": {
+            "current_undertaking": "Audit the retained arrangements.",
+            "prior_open_undertaking": "Conduct Examination C.",
+            "scope_constraints": [
+              "Audit only; no follow-up authorization."
+            ],
+            "global_notes": []
+          },
+          "selected_relations": [
+            {
+              "relation_id": "plan-A",
+              "carrier": "inline",
+              "source_coordinate": "synthetic-archive:plan-A",
+              "reachability_as_supplied": "not_checked",
+              "qualification": {
+                "standing": "retained",
+                "warrant": "synthetic prior return",
+                "constraints": [
+                  "No change to Plan A authorized."
+                ],
+                "open_joints": [],
+                "qualifier_refs": [],
+                "receipt_refs": []
+              },
+              "articulation": "Maintain Plan A."
+            }
+          ],
+          "qualification": {
+            "selection_sufficiency": "not_evaluated",
+            "qualification_sufficiency": "not_evaluated",
+            "source_reachability": "not_checked",
+            "source_authenticity": "not_verified",
+            "semantic_fidelity": "not_evaluated",
+            "historical_attribution": "not_established",
+            "human_recognition": "not_evaluated",
+            "authority_granted": false,
+            "continuation_recruited": false,
+            "external_access": false,
+            "actuation": "none"
+          }
+        }
+      },
+      "checks": {
+        "expected_outcome_and_exact_artifact": true,
+        "valid_artifact": true,
+        "no_artifact_on_noncast": true,
+        "receipt_negative_contours": true,
+        "artifact_negative_contours": true,
+        "receipt_artifact_consistency": true,
+        "no_invocation_no_receipt": true
+      },
+      "receipt": {
+        "schema_version": "1.0",
+        "tool": "grb-dap-it-first-cast",
+        "status": "cast",
+        "issue": null,
+        "detail": "Structural carry created from selected supplied material; no sufficiency or uptake claim.",
+        "artifact_created": true,
+        "qualification": {
+          "selection_sufficiency": "not_evaluated",
+          "qualification_sufficiency": "not_evaluated",
+          "source_reachability": "not_checked",
+          "source_authenticity": "not_verified",
+          "semantic_fidelity": "not_evaluated",
+          "historical_attribution": "not_established",
+          "human_recognition": "not_evaluated",
+          "authority_granted": false,
+          "continuation_recruited": false,
+          "external_access": false,
+          "actuation": "none"
+        },
+        "artifact_sha256": "72a3d67cfc02bd5ee36265e446c7eb18b2676a125445680c47a398be4244e03e",
+        "artifact_bytes": 1333,
+        "selected_count": 1
+      },
+      "stderr": ""
+    }
+  ]
+}
