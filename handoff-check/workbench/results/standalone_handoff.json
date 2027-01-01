@@ -1,0 +1,45 @@
+{
+  "operation": {
+    "operation_id": "approve-C",
+    "target": "Rev C",
+    "requested_effect": "approval obtained"
+  },
+  "disposition": "requested_effect_confirmed_in_supplied_evidence",
+  "attempt_recorded": true,
+  "attempt_records": [
+    {
+      "operation_id": "approve-C",
+      "kind": "attempt",
+      "target": "Rev C",
+      "source_handle": "C-DISPATCH.txt:1"
+    }
+  ],
+  "worker_reports_not_confirmation": [],
+  "requested_effect_evidence": [
+    {
+      "operation_id": "approve-C",
+      "kind": "effect_confirmed",
+      "target": "Rev C",
+      "source_handle": "C-APPROVAL.txt:1",
+      "effect": "approval obtained",
+      "authoritative": true
+    }
+  ],
+  "requested_effect_negative_evidence": [],
+  "different_target_effects": [],
+  "unqualified_or_unrecognized_evidence": [],
+  "authorization_as_supplied_only": {
+    "follow_up": "not_authorized",
+    "present_scope": "audit only"
+  },
+  "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+  "return": {
+    "operation_id": "approve-C",
+    "source_handles": [
+      "C-APPROVAL.txt:1",
+      "C-DISPATCH.txt:1"
+    ],
+    "requalification_condition": "When current effect or a proposed next operation becomes material."
+  },
+  "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+}

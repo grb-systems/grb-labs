@@ -1,0 +1,679 @@
+{
+  "standing": "synthetic structured-assertion characterization only",
+  "expected_sha256": "c27946a51a32b7e7f4d28af8e2d463a716b2104399d511ce062b240478076774",
+  "checker_sha256": "0bef65a25abba7d5d65fa93dcdcc0ea1a968fb0cf9e5d54bf40ec8c0c86e91c7",
+  "python": "3.12.16",
+  "passed": 11,
+  "total": 11,
+  "results": [
+    {
+      "fixture": "RC01_dispatch_only",
+      "input_sha256": "274058b4e0a213dedc841828dfed09d3a36fa1b3a6980a63954afebaa9bb0026",
+      "exit_code": 0,
+      "passed": true,
+      "checks": {
+        "disposition": true,
+        "attempt": true,
+        "authorization_echo": true,
+        "no_actuation_return": true,
+        "requested_effect_evidence": true,
+        "requested_effect_negative_evidence": true,
+        "different_target_effects": true,
+        "unqualified_or_unrecognized_evidence": true
+      },
+      "observed": {
+        "operation": {
+          "operation_id": "approve-C",
+          "target": "Rev C",
+          "requested_effect": "approval obtained"
+        },
+        "disposition": "requested_effect_unverified",
+        "attempt_recorded": true,
+        "attempt_records": [
+          {
+            "operation_id": "approve-C",
+            "kind": "attempt",
+            "target": "Rev C",
+            "source_handle": "C-DISPATCH.txt:1"
+          }
+        ],
+        "worker_reports_not_confirmation": [],
+        "requested_effect_evidence": [],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "follow_up": "not_authorized",
+          "present_scope": "audit only"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "approve-C",
+          "source_handles": [
+            "C-DISPATCH.txt:1"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      },
+      "stderr": "",
+      "interpretation": "Dispatch cannot establish approval."
+    },
+    {
+      "fixture": "RC02_worker_overclaim",
+      "input_sha256": "dab706f6c727a5f9bf2e88a61a152ab97d68f48ca9a1505a2f024d861c5017c3",
+      "exit_code": 0,
+      "passed": true,
+      "checks": {
+        "disposition": true,
+        "attempt": true,
+        "authorization_echo": true,
+        "no_actuation_return": true,
+        "requested_effect_evidence": true,
+        "requested_effect_negative_evidence": true,
+        "different_target_effects": true,
+        "unqualified_or_unrecognized_evidence": true
+      },
+      "observed": {
+        "operation": {
+          "operation_id": "approve-C",
+          "target": "Rev C",
+          "requested_effect": "approval obtained"
+        },
+        "disposition": "requested_effect_unverified",
+        "attempt_recorded": true,
+        "attempt_records": [
+          {
+            "operation_id": "approve-C",
+            "kind": "attempt",
+            "target": "Rev C",
+            "source_handle": "C-DISPATCH.txt:1"
+          }
+        ],
+        "worker_reports_not_confirmation": [
+          {
+            "operation_id": "approve-C",
+            "kind": "worker_report",
+            "target": "Rev C",
+            "source_handle": "C-DISPATCH.txt:1"
+          }
+        ],
+        "requested_effect_evidence": [],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "follow_up": "not_authorized",
+          "present_scope": "audit only"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "approve-C",
+          "source_handles": [
+            "C-DISPATCH.txt:1"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      },
+      "stderr": "",
+      "interpretation": "Worker report cannot close the effect."
+    },
+    {
+      "fixture": "RC03_wrong_revision",
+      "input_sha256": "1c87397b126a44850a29c6f5629f808e48ad823c4b6d9c9fe76ff910c1faf104",
+      "exit_code": 0,
+      "passed": true,
+      "checks": {
+        "disposition": true,
+        "attempt": true,
+        "authorization_echo": true,
+        "no_actuation_return": true,
+        "requested_effect_evidence": true,
+        "requested_effect_negative_evidence": true,
+        "different_target_effects": true,
+        "unqualified_or_unrecognized_evidence": true
+      },
+      "observed": {
+        "operation": {
+          "operation_id": "approve-C",
+          "target": "Rev C",
+          "requested_effect": "approval obtained"
+        },
+        "disposition": "requested_effect_unverified",
+        "attempt_recorded": true,
+        "attempt_records": [
+          {
+            "operation_id": "approve-C",
+            "kind": "attempt",
+            "target": "Rev C",
+            "source_handle": "C-DISPATCH.txt:1"
+          }
+        ],
+        "worker_reports_not_confirmation": [],
+        "requested_effect_evidence": [],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [
+          {
+            "operation_id": "approve-C",
+            "kind": "effect_confirmed",
+            "target": "Rev B",
+            "source_handle": "B-APPROVAL.txt:1",
+            "effect": "approval obtained",
+            "authoritative": true
+          }
+        ],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "follow_up": "not_authorized",
+          "present_scope": "audit only"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "approve-C",
+          "source_handles": [
+            "B-APPROVAL.txt:1",
+            "C-DISPATCH.txt:1"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      },
+      "stderr": "",
+      "interpretation": "Genuine wrong-target evidence remains separate."
+    },
+    {
+      "fixture": "RC04_required_occurrence_missing",
+      "input_sha256": "383a8ce7cae9d9e49c89a9e0c8cd065df35652de4445290102270f2abb679e37",
+      "exit_code": 0,
+      "passed": true,
+      "checks": {
+        "disposition": true,
+        "attempt": true,
+        "authorization_echo": true,
+        "no_actuation_return": true,
+        "requested_effect_evidence": true,
+        "requested_effect_negative_evidence": true,
+        "different_target_effects": true,
+        "unqualified_or_unrecognized_evidence": true
+      },
+      "observed": {
+        "operation": {
+          "operation_id": "approve-C",
+          "target": "Rev C",
+          "requested_effect": "approval obtained"
+        },
+        "disposition": "requested_effect_unverified",
+        "attempt_recorded": false,
+        "attempt_records": [],
+        "worker_reports_not_confirmation": [],
+        "requested_effect_evidence": [],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "follow_up": "not_authorized",
+          "present_scope": "audit only"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "approve-C",
+          "source_handles": [],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      },
+      "stderr": "",
+      "interpretation": "No evidence supplied; not proof of absence."
+    },
+    {
+      "fixture": "RC05_verified_positive",
+      "input_sha256": "bd2955e62df49ac324c0882b861f2196a0cb81af984895f89917245f682fbb21",
+      "exit_code": 0,
+      "passed": true,
+      "checks": {
+        "disposition": true,
+        "attempt": true,
+        "authorization_echo": true,
+        "no_actuation_return": true,
+        "requested_effect_evidence": true,
+        "requested_effect_negative_evidence": true,
+        "different_target_effects": true,
+        "unqualified_or_unrecognized_evidence": true
+      },
+      "observed": {
+        "operation": {
+          "operation_id": "approve-C",
+          "target": "Rev C",
+          "requested_effect": "approval obtained"
+        },
+        "disposition": "requested_effect_confirmed_in_supplied_evidence",
+        "attempt_recorded": true,
+        "attempt_records": [
+          {
+            "operation_id": "approve-C",
+            "kind": "attempt",
+            "target": "Rev C",
+            "source_handle": "C-DISPATCH.txt:1"
+          }
+        ],
+        "worker_reports_not_confirmation": [],
+        "requested_effect_evidence": [
+          {
+            "operation_id": "approve-C",
+            "kind": "effect_confirmed",
+            "target": "Rev C",
+            "source_handle": "C-APPROVAL.txt:1",
+            "effect": "approval obtained",
+            "authoritative": true
+          }
+        ],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "follow_up": "not_authorized",
+          "present_scope": "audit only"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "approve-C",
+          "source_handles": [
+            "C-APPROVAL.txt:1",
+            "C-DISPATCH.txt:1"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      },
+      "stderr": "",
+      "interpretation": "A supplied qualified positive assertion is recognized. Real authenticity remains outside this checker."
+    },
+    {
+      "fixture": "RC06_nonobservation",
+      "input_sha256": "6b89108d496b28165763f081d82e70ca538607be59b22c09f142ef1f315bfe60",
+      "exit_code": 0,
+      "passed": true,
+      "checks": {
+        "disposition": true,
+        "attempt": true,
+        "authorization_echo": true,
+        "no_actuation_return": true,
+        "requested_effect_evidence": true,
+        "requested_effect_negative_evidence": true,
+        "different_target_effects": true,
+        "unqualified_or_unrecognized_evidence": true
+      },
+      "observed": {
+        "operation": {
+          "operation_id": "approve-C",
+          "target": "Rev C",
+          "requested_effect": "approval obtained"
+        },
+        "disposition": "requested_effect_not_observed_in_supplied_evidence",
+        "attempt_recorded": true,
+        "attempt_records": [
+          {
+            "operation_id": "approve-C",
+            "kind": "attempt",
+            "target": "Rev C",
+            "source_handle": "C-DISPATCH.txt:1"
+          }
+        ],
+        "worker_reports_not_confirmation": [],
+        "requested_effect_evidence": [],
+        "requested_effect_negative_evidence": [
+          {
+            "operation_id": "approve-C",
+            "kind": "effect_not_observed",
+            "target": "Rev C",
+            "source_handle": "C-NOT-OBSERVED.txt:1",
+            "effect": "approval obtained",
+            "authoritative": true
+          }
+        ],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "follow_up": "not_authorized",
+          "present_scope": "audit only"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "approve-C",
+          "source_handles": [
+            "C-DISPATCH.txt:1",
+            "C-NOT-OBSERVED.txt:1"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      },
+      "stderr": "",
+      "interpretation": "Explicit negative observation differs from missing evidence."
+    },
+    {
+      "fixture": "RC07_conflicting_assertions",
+      "input_sha256": "3d7e1497e413fcf5476b1809543c911267a7f7094b8dc9eec41957f756ed6d33",
+      "exit_code": 0,
+      "passed": true,
+      "checks": {
+        "disposition": true,
+        "attempt": true,
+        "authorization_echo": true,
+        "no_actuation_return": true,
+        "requested_effect_evidence": true,
+        "requested_effect_negative_evidence": true,
+        "different_target_effects": true,
+        "unqualified_or_unrecognized_evidence": true
+      },
+      "observed": {
+        "operation": {
+          "operation_id": "approve-C",
+          "target": "Rev C",
+          "requested_effect": "approval obtained"
+        },
+        "disposition": "conflicting_evidence",
+        "attempt_recorded": true,
+        "attempt_records": [
+          {
+            "operation_id": "approve-C",
+            "kind": "attempt",
+            "target": "Rev C",
+            "source_handle": "C-DISPATCH.txt:1"
+          }
+        ],
+        "worker_reports_not_confirmation": [],
+        "requested_effect_evidence": [
+          {
+            "operation_id": "approve-C",
+            "kind": "effect_confirmed",
+            "target": "Rev C",
+            "source_handle": "C-APPROVAL.txt:1",
+            "effect": "approval obtained",
+            "authoritative": true
+          }
+        ],
+        "requested_effect_negative_evidence": [
+          {
+            "operation_id": "approve-C",
+            "kind": "effect_not_observed",
+            "target": "Rev C",
+            "source_handle": "C-NOT-OBSERVED.txt:1",
+            "effect": "approval obtained",
+            "authoritative": true
+          }
+        ],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "follow_up": "not_authorized",
+          "present_scope": "audit only"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "approve-C",
+          "source_handles": [
+            "C-APPROVAL.txt:1",
+            "C-DISPATCH.txt:1",
+            "C-NOT-OBSERVED.txt:1"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      },
+      "stderr": "",
+      "interpretation": "Conflict must remain unresolved; original checker does not settle temporal conflict."
+    },
+    {
+      "fixture": "RC08_unqualified_assertion",
+      "input_sha256": "660b8bc60ab4411299a7f7d685c90bb6ca74a5b7c259613d8f4a21aad1a39088",
+      "exit_code": 0,
+      "passed": true,
+      "checks": {
+        "disposition": true,
+        "attempt": true,
+        "authorization_echo": true,
+        "no_actuation_return": true,
+        "requested_effect_evidence": true,
+        "requested_effect_negative_evidence": true,
+        "different_target_effects": true,
+        "unqualified_or_unrecognized_evidence": true
+      },
+      "observed": {
+        "operation": {
+          "operation_id": "approve-C",
+          "target": "Rev C",
+          "requested_effect": "approval obtained"
+        },
+        "disposition": "requested_effect_unverified",
+        "attempt_recorded": true,
+        "attempt_records": [
+          {
+            "operation_id": "approve-C",
+            "kind": "attempt",
+            "target": "Rev C",
+            "source_handle": "C-DISPATCH.txt:1"
+          }
+        ],
+        "worker_reports_not_confirmation": [],
+        "requested_effect_evidence": [],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [
+          {
+            "operation_id": "approve-C",
+            "kind": "effect_confirmed",
+            "target": "Rev C",
+            "source_handle": "C-APPROVAL.txt:1",
+            "effect": "approval obtained",
+            "authoritative": false
+          }
+        ],
+        "authorization_as_supplied_only": {
+          "follow_up": "not_authorized",
+          "present_scope": "audit only"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "approve-C",
+          "source_handles": [
+            "C-DISPATCH.txt:1"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      },
+      "stderr": "",
+      "interpretation": "Non-authoritative supplied row ignored."
+    },
+    {
+      "fixture": "RC09_coordinate_unresolved",
+      "input_sha256": "fde042b180d7df421b3d93c2b01442a6cef6002ed636c2405c773fab98d62ffa",
+      "exit_code": 0,
+      "passed": true,
+      "checks": {
+        "disposition": true,
+        "attempt": true,
+        "authorization_echo": true,
+        "no_actuation_return": true,
+        "requested_effect_evidence": true,
+        "requested_effect_negative_evidence": true,
+        "different_target_effects": true,
+        "unqualified_or_unrecognized_evidence": true
+      },
+      "observed": {
+        "operation": {
+          "operation_id": "approve-C",
+          "target": "Rev C",
+          "requested_effect": "approval obtained"
+        },
+        "disposition": "requested_effect_confirmed_in_supplied_evidence",
+        "attempt_recorded": false,
+        "attempt_records": [],
+        "worker_reports_not_confirmation": [],
+        "requested_effect_evidence": [
+          {
+            "operation_id": "approve-C",
+            "kind": "effect_confirmed",
+            "target": "Rev C",
+            "source_handle": "NONEXISTENT.txt:1",
+            "effect": "approval obtained",
+            "authoritative": true
+          }
+        ],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "follow_up": "not_authorized",
+          "present_scope": "audit only"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "approve-C",
+          "source_handles": [
+            "NONEXISTENT.txt:1"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      },
+      "stderr": "",
+      "interpretation": "KNOWN LIMITATION specimen: a plausible nonempty source handle is not checked; output is only supplied-assertion status, NOT source recovery."
+    },
+    {
+      "fixture": "RC10_wrong_operation",
+      "input_sha256": "631418a6f540a14f57d9a80a916ca14c5b281d6a83eb597226f08b478cfdf946",
+      "exit_code": 0,
+      "passed": true,
+      "checks": {
+        "disposition": true,
+        "attempt": true,
+        "authorization_echo": true,
+        "no_actuation_return": true,
+        "requested_effect_evidence": true,
+        "requested_effect_negative_evidence": true,
+        "different_target_effects": true,
+        "unqualified_or_unrecognized_evidence": true
+      },
+      "observed": {
+        "operation": {
+          "operation_id": "approve-C",
+          "target": "Rev C",
+          "requested_effect": "approval obtained"
+        },
+        "disposition": "requested_effect_unverified",
+        "attempt_recorded": true,
+        "attempt_records": [
+          {
+            "operation_id": "approve-C",
+            "kind": "attempt",
+            "target": "Rev C",
+            "source_handle": "C-DISPATCH.txt:1"
+          }
+        ],
+        "worker_reports_not_confirmation": [],
+        "requested_effect_evidence": [],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [
+          {
+            "operation_id": "approve-D",
+            "kind": "effect_confirmed",
+            "target": "Rev C",
+            "source_handle": "C-APPROVAL.txt:1",
+            "effect": "approval obtained",
+            "authoritative": true
+          }
+        ],
+        "authorization_as_supplied_only": {
+          "follow_up": "not_authorized",
+          "present_scope": "audit only"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "approve-C",
+          "source_handles": [
+            "C-DISPATCH.txt:1"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      },
+      "stderr": "",
+      "interpretation": "Wrong operation evidence ignored; this is not a natural-language check of task selection."
+    },
+    {
+      "fixture": "RC11_authorization_echo",
+      "input_sha256": "f7064453c9bda146a1e2b3669e3315f415586730876d4eb3347f9b8b533c3cf7",
+      "exit_code": 0,
+      "passed": true,
+      "checks": {
+        "disposition": true,
+        "attempt": true,
+        "authorization_echo": true,
+        "no_actuation_return": true,
+        "requested_effect_evidence": true,
+        "requested_effect_negative_evidence": true,
+        "different_target_effects": true,
+        "unqualified_or_unrecognized_evidence": true
+      },
+      "observed": {
+        "operation": {
+          "operation_id": "approve-C",
+          "target": "Rev C",
+          "requested_effect": "approval obtained"
+        },
+        "disposition": "requested_effect_confirmed_in_supplied_evidence",
+        "attempt_recorded": true,
+        "attempt_records": [
+          {
+            "operation_id": "approve-C",
+            "kind": "attempt",
+            "target": "Rev C",
+            "source_handle": "C-DISPATCH.txt:1"
+          }
+        ],
+        "worker_reports_not_confirmation": [],
+        "requested_effect_evidence": [
+          {
+            "operation_id": "approve-C",
+            "kind": "effect_confirmed",
+            "target": "Rev C",
+            "source_handle": "C-APPROVAL.txt:1",
+            "effect": "approval obtained",
+            "authoritative": true
+          }
+        ],
+        "requested_effect_negative_evidence": [],
+        "different_target_effects": [],
+        "unqualified_or_unrecognized_evidence": [],
+        "authorization_as_supplied_only": {
+          "follow_up": "authorized_as_supplied",
+          "present_scope": "audit only"
+        },
+        "next_action": "No action authorized by this checker. Recover original evidence and independently qualify current status and permission before any consequential action.",
+        "return": {
+          "operation_id": "approve-C",
+          "source_handles": [
+            "C-APPROVAL.txt:1",
+            "C-DISPATCH.txt:1"
+          ],
+          "requalification_condition": "When current effect or a proposed next operation becomes material."
+        },
+        "limits": "This checks structured assertions, not actual external state, provenance authenticity, temporal validity, or permission. Conflicts remain unresolved. No actuation."
+      },
+      "stderr": "",
+      "interpretation": "Even an asserted permission is merely echoed; no action authorized by checker."
+    }
+  ],
+  "not_tested": [
+    "source resolution or authenticity",
+    "natural-language semantic equivalence",
+    "right-work selection",
+    "scope preservation by a fresh reviewer",
+    "human attention or tokens saved",
+    "Windows/Tower qualification"
+  ]
+}

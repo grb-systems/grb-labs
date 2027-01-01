@@ -1,0 +1,1 @@
+{"operation":{"operation_id":"send-01","requested_effect":"invoice delivered","target":"invoice A"},"evidence":[{"operation_id":"send-01","kind":"attempt","target":"invoice A","source_handle":"log:1"}],"authorization":{"resend":"not_authorized"}}

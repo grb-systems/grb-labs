@@ -1,0 +1,34 @@
+{
+  "operation": {
+    "operation_id": "review-01",
+    "requested_effect": "mark reviewed",
+    "target": "record A"
+  },
+  "evidence": [
+    {
+      "operation_id": "review-01",
+      "kind": "worker_report",
+      "target": "record A",
+      "source_handle": "worker:1"
+    },
+    {
+      "operation_id": "review-01",
+      "kind": "effect_confirmed",
+      "target": "record B",
+      "source_handle": "audit:1",
+      "authoritative": true,
+      "effect": "mark reviewed"
+    },
+    {
+      "operation_id": "review-01",
+      "kind": "effect_not_observed",
+      "target": "record A",
+      "source_handle": "audit:2",
+      "authoritative": true,
+      "effect": "mark reviewed"
+    }
+  ],
+  "authorization": {
+    "correction": "not_authorized"
+  }
+}

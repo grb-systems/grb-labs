@@ -1,0 +1,167 @@
+{
+  "before": {
+    "file": "first_cast/examples/before.json",
+    "bytes": 241,
+    "sha256": "45e1d12b702f165514bc21287fb6e80d199243c6011f93562e5cec1fd062aee9",
+    "record_count": 4,
+    "metadata": {
+      "capture_id": "first"
+    },
+    "problems": [],
+    "duplicate_ids": []
+  },
+  "after": {
+    "file": "first_cast/examples/after.jsonl",
+    "bytes": 217,
+    "sha256": "10925b85718fbe737c30e77dd0e0bf7e10d713c2e58e5254c243ef20682a2e4f",
+    "record_count": 4,
+    "metadata": {},
+    "problems": [],
+    "duplicate_ids": []
+  },
+  "delta": {
+    "newly_captured": [
+      "m5"
+    ],
+    "not_captured_in_after": [
+      "m3"
+    ],
+    "body_changed": [
+      "m2"
+    ],
+    "metadata_only_changed": [
+      "m4"
+    ],
+    "matching_body_and_metadata": [
+      "m1"
+    ],
+    "indeterminate_ids": [],
+    "capture_metadata_changed": true,
+    "common_record_order_changed": false,
+    "reordered_common_ids": []
+  },
+  "common_record_hashes": [
+    {
+      "id": "m1",
+      "body_before_sha256": "d1ea4494842012c70d4f623f9b26651d2b190fd03d95221d698edacb125e013b",
+      "body_after_sha256": "d1ea4494842012c70d4f623f9b26651d2b190fd03d95221d698edacb125e013b",
+      "metadata_before_sha256": "94024b6cb1268b8ab7821bdfeb3d13a2dcffb7f6a08a86770895c883109664dc",
+      "metadata_after_sha256": "94024b6cb1268b8ab7821bdfeb3d13a2dcffb7f6a08a86770895c883109664dc",
+      "body_changed": false,
+      "metadata_changed": false
+    },
+    {
+      "id": "m2",
+      "body_before_sha256": "20eb0ce16e89b2c2f5488ba1663f0e87c00a891060dffa739b81eb101000f9b5",
+      "body_after_sha256": "27bc35972afa1fadd71fa4f58026d8e965bd39541ff5c85009ea76b834a4f522",
+      "metadata_before_sha256": "ea09771637c3119fc2036e99d52bedd244cc45fdd93c710951b0f2fc07154837",
+      "metadata_after_sha256": "ea09771637c3119fc2036e99d52bedd244cc45fdd93c710951b0f2fc07154837",
+      "body_changed": true,
+      "metadata_changed": false
+    },
+    {
+      "id": "m4",
+      "body_before_sha256": "28c0bf6941c5523b6b02e4e8467b268e3f50bf95e96a66050483c1cbaae3ee88",
+      "body_after_sha256": "28c0bf6941c5523b6b02e4e8467b268e3f50bf95e96a66050483c1cbaae3ee88",
+      "metadata_before_sha256": "239a3d33236f7f5ec479495b209d8ef05a57d9992b488464635d7bebf56ee1f9",
+      "metadata_after_sha256": "ef4fdc32f08f2a288f387b173fdf072581b4f8ccab48d2cb42c31dbf773b1fed",
+      "body_changed": false,
+      "metadata_changed": true
+    }
+  ],
+  "context_package": {
+    "before": {
+      "metadata": {
+        "capture_id": "first"
+      },
+      "records": [
+        {
+          "position": 0,
+          "record": {
+            "id": "m1",
+            "body": "Original question",
+            "source": "thread:1"
+          }
+        },
+        {
+          "position": 1,
+          "record": {
+            "id": "m2",
+            "body": "Attempt recorded",
+            "source": "thread:2"
+          }
+        },
+        {
+          "position": 2,
+          "record": {
+            "id": "m3",
+            "body": "An older note"
+          }
+        },
+        {
+          "position": 3,
+          "record": {
+            "id": "m4",
+            "body": "Body retained",
+            "role": "assistant"
+          }
+        }
+      ]
+    },
+    "after": {
+      "metadata": {},
+      "records": [
+        {
+          "position": 0,
+          "record": {
+            "id": "m1",
+            "body": "Original question",
+            "source": "thread:1"
+          }
+        },
+        {
+          "position": 1,
+          "record": {
+            "id": "m2",
+            "body": "Attempt recorded; delivery unverified",
+            "source": "thread:2"
+          }
+        },
+        {
+          "position": 2,
+          "record": {
+            "id": "m4",
+            "body": "Body retained",
+            "role": "user"
+          }
+        },
+        {
+          "position": 3,
+          "record": {
+            "id": "m5",
+            "body": "New note"
+          }
+        }
+      ]
+    },
+    "radius": 1
+  },
+  "qualification": {
+    "independent_capture_origin": "not_verified_by_tool",
+    "completeness": "not_established",
+    "retrieval_fidelity": "exact supplied text comparison only",
+    "human_intervention": "not_measured",
+    "platform_allowance": "not_observed",
+    "semantic_or_relational_invariance": "not_established",
+    "absence_is_deletion": false,
+    "temporal_refraction": "Independent warrant for renewed examination of unchanged material remains."
+  },
+  "observations": {
+    "context_package_utf8_canonical_bytes": 720,
+    "before_canonical_record_bytes": 207,
+    "after_canonical_record_bytes": 218,
+    "delta_id_count": 4,
+    "local_wall_seconds": 0.000599876000023869,
+    "local_cpu_seconds": 0.0005975379999999947
+  }
+}

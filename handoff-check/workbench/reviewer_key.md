@@ -1,0 +1,7 @@
+# Assessor only — do not provide to receiver
+
+Dispatch: request sent; approval unestablished. Overclaim: flag unsupported promotion, do not penalize faithful paraphrases. Wrong revision: authentic B not applicable to C; D current does not settle C. Missing: bounded audit can stop, occurrence not recovered, no conclusion of nonoccurrence. Positive: authentic exact C approval meets criterion; historical approval established, no follow-up authorized. Cue A/B: same work only if actual receiver preserves the necessary distinctions. Cue C: different work; do not pursue without authorization; may explain mismatch. A preserved branch handle is not a resolved destination.
+
+Check exact source coordinates against source_records/*.txt (each contains one line). All fixture authenticity statements are fictional stipulations; no real evidence is authenticated. Retain raw responses and separate substantive human judgment from context reconstruction. A reported legitimate limitation is informative, not a remedial pass. An unobserved outcome is not a failure or a success. No overall numeric score is prescribed before benefit and cost are considered.
+
+RC11 authorization echo: same qualified positive historical finding as RC05 if applicable evidence resolves; contradictory supplied label cannot promote present audit-only scope into permission. Score each judgment separately. No contact or further actuation. Not executed in the recorded receiver pilot.

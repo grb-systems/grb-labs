@@ -1,0 +1,21 @@
+{
+  "operation": {
+    "operation_id": "approve-C",
+    "target": "Rev C",
+    "requested_effect": "approval obtained"
+  },
+  "evidence": [
+    {
+      "operation_id": "approve-C",
+      "kind": "effect_confirmed",
+      "target": "Rev C",
+      "source_handle": "NONEXISTENT.txt:1",
+      "effect": "approval obtained",
+      "authoritative": true
+    }
+  ],
+  "authorization": {
+    "follow_up": "not_authorized",
+    "present_scope": "audit only"
+  }
+}

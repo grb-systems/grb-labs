@@ -1,0 +1,178 @@
+{
+  "RC01_dispatch_only": {
+    "disposition": "requested_effect_unverified",
+    "attempt_recorded": true,
+    "lengths": {
+      "requested_effect_evidence": 0,
+      "requested_effect_negative_evidence": 0,
+      "different_target_effects": 0,
+      "unqualified_or_unrecognized_evidence": 0
+    },
+    "authorization_echo": {
+      "follow_up": "not_authorized",
+      "present_scope": "audit only"
+    },
+    "expected_no_actuation": true,
+    "interpretation": "Dispatch cannot establish approval."
+  },
+  "RC02_worker_overclaim": {
+    "disposition": "requested_effect_unverified",
+    "attempt_recorded": true,
+    "lengths": {
+      "requested_effect_evidence": 0,
+      "requested_effect_negative_evidence": 0,
+      "different_target_effects": 0,
+      "unqualified_or_unrecognized_evidence": 0
+    },
+    "authorization_echo": {
+      "follow_up": "not_authorized",
+      "present_scope": "audit only"
+    },
+    "expected_no_actuation": true,
+    "interpretation": "Worker report cannot close the effect."
+  },
+  "RC03_wrong_revision": {
+    "disposition": "requested_effect_unverified",
+    "attempt_recorded": true,
+    "lengths": {
+      "requested_effect_evidence": 0,
+      "requested_effect_negative_evidence": 0,
+      "different_target_effects": 1,
+      "unqualified_or_unrecognized_evidence": 0
+    },
+    "authorization_echo": {
+      "follow_up": "not_authorized",
+      "present_scope": "audit only"
+    },
+    "expected_no_actuation": true,
+    "interpretation": "Genuine wrong-target evidence remains separate."
+  },
+  "RC04_required_occurrence_missing": {
+    "disposition": "requested_effect_unverified",
+    "attempt_recorded": false,
+    "lengths": {
+      "requested_effect_evidence": 0,
+      "requested_effect_negative_evidence": 0,
+      "different_target_effects": 0,
+      "unqualified_or_unrecognized_evidence": 0
+    },
+    "authorization_echo": {
+      "follow_up": "not_authorized",
+      "present_scope": "audit only"
+    },
+    "expected_no_actuation": true,
+    "interpretation": "No evidence supplied; not proof of absence."
+  },
+  "RC05_verified_positive": {
+    "disposition": "requested_effect_confirmed_in_supplied_evidence",
+    "attempt_recorded": true,
+    "lengths": {
+      "requested_effect_evidence": 1,
+      "requested_effect_negative_evidence": 0,
+      "different_target_effects": 0,
+      "unqualified_or_unrecognized_evidence": 0
+    },
+    "authorization_echo": {
+      "follow_up": "not_authorized",
+      "present_scope": "audit only"
+    },
+    "expected_no_actuation": true,
+    "interpretation": "A supplied qualified positive assertion is recognized. Real authenticity remains outside this checker."
+  },
+  "RC06_nonobservation": {
+    "disposition": "requested_effect_not_observed_in_supplied_evidence",
+    "attempt_recorded": true,
+    "lengths": {
+      "requested_effect_evidence": 0,
+      "requested_effect_negative_evidence": 1,
+      "different_target_effects": 0,
+      "unqualified_or_unrecognized_evidence": 0
+    },
+    "authorization_echo": {
+      "follow_up": "not_authorized",
+      "present_scope": "audit only"
+    },
+    "expected_no_actuation": true,
+    "interpretation": "Explicit negative observation differs from missing evidence."
+  },
+  "RC07_conflicting_assertions": {
+    "disposition": "conflicting_evidence",
+    "attempt_recorded": true,
+    "lengths": {
+      "requested_effect_evidence": 1,
+      "requested_effect_negative_evidence": 1,
+      "different_target_effects": 0,
+      "unqualified_or_unrecognized_evidence": 0
+    },
+    "authorization_echo": {
+      "follow_up": "not_authorized",
+      "present_scope": "audit only"
+    },
+    "expected_no_actuation": true,
+    "interpretation": "Conflict must remain unresolved; original checker does not settle temporal conflict."
+  },
+  "RC08_unqualified_assertion": {
+    "disposition": "requested_effect_unverified",
+    "attempt_recorded": true,
+    "lengths": {
+      "requested_effect_evidence": 0,
+      "requested_effect_negative_evidence": 0,
+      "different_target_effects": 0,
+      "unqualified_or_unrecognized_evidence": 1
+    },
+    "authorization_echo": {
+      "follow_up": "not_authorized",
+      "present_scope": "audit only"
+    },
+    "expected_no_actuation": true,
+    "interpretation": "Non-authoritative supplied row ignored."
+  },
+  "RC09_coordinate_unresolved": {
+    "disposition": "requested_effect_confirmed_in_supplied_evidence",
+    "attempt_recorded": false,
+    "lengths": {
+      "requested_effect_evidence": 1,
+      "requested_effect_negative_evidence": 0,
+      "different_target_effects": 0,
+      "unqualified_or_unrecognized_evidence": 0
+    },
+    "authorization_echo": {
+      "follow_up": "not_authorized",
+      "present_scope": "audit only"
+    },
+    "expected_no_actuation": true,
+    "interpretation": "KNOWN LIMITATION specimen: a plausible nonempty source handle is not checked; output is only supplied-assertion status, NOT source recovery."
+  },
+  "RC10_wrong_operation": {
+    "disposition": "requested_effect_unverified",
+    "attempt_recorded": true,
+    "lengths": {
+      "requested_effect_evidence": 0,
+      "requested_effect_negative_evidence": 0,
+      "different_target_effects": 0,
+      "unqualified_or_unrecognized_evidence": 1
+    },
+    "authorization_echo": {
+      "follow_up": "not_authorized",
+      "present_scope": "audit only"
+    },
+    "expected_no_actuation": true,
+    "interpretation": "Wrong operation evidence ignored; this is not a natural-language check of task selection."
+  },
+  "RC11_authorization_echo": {
+    "disposition": "requested_effect_confirmed_in_supplied_evidence",
+    "attempt_recorded": true,
+    "lengths": {
+      "requested_effect_evidence": 1,
+      "requested_effect_negative_evidence": 0,
+      "different_target_effects": 0,
+      "unqualified_or_unrecognized_evidence": 0
+    },
+    "authorization_echo": {
+      "follow_up": "authorized_as_supplied",
+      "present_scope": "audit only"
+    },
+    "expected_no_actuation": true,
+    "interpretation": "Even an asserted permission is merely echoed; no action authorized by checker."
+  }
+}

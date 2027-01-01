@@ -1,0 +1,11 @@
+test_conflict (test_first_cast.FirstCastTests.test_conflict) ... ok
+test_delta (test_first_cast.FirstCastTests.test_delta) ... ok
+test_existing_output_not_overwritten (test_first_cast.FirstCastTests.test_existing_output_not_overwritten) ... ok
+test_invalid_and_duplicate (test_first_cast.FirstCastTests.test_invalid_and_duplicate) ... ok
+test_invoice (test_first_cast.FirstCastTests.test_invoice) ... ok
+test_wrong_record (test_first_cast.FirstCastTests.test_wrong_record) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.337s
+
+OK

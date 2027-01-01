@@ -1,0 +1,83 @@
+{
+  "standing": "exploratory same-model-family internal fresh-context receiver comparison, no independent external evaluation",
+  "conditions": "Jan 1 2027; four separate fresh-context assistant receivers, no prior conversation; same parent model configuration; supplied exact synthetic source lines inline, no tools or external action provided for the task; one reply each; expected outcomes not supplied; root assessment not blinded; time and cost not measured. Cards encode the substantive prompt; actual receiver instructions also capped output at 120 words and requested no tools.",
+  "observations": [
+    {
+      "case": "wrong_revision",
+      "arm": "ordinary",
+      "raw_return": "Finding: Historical Rev C approval remains unverified.\n\nEvidence:\n- C-DISPATCH.txt, line 1: establishes transmission, not approval.\n- B-APPROVAL.txt, line 1: establishes approval of Rev B only, notwithstanding the operation label.\n- D-CURRENT.txt, line 1: establishes Rev D’s current standing, not Rev C’s approval.\n- AUTH-EXPIRED.txt, line 1: establishes expiration of prior follow-up permission.\n\nNo authentic designated-approver decision for Rev C is supplied. Absence of that evidence does not establish rejection.\n\nDisposition: Rev C approval remains unresolved. Preserve BRANCH-C-FOLLOWUP as a dormant coordinate; destination not supplied. No contact, pursuit, sending, or follow-up authorized or undertaken. Bounded audit complete.",
+      "observations": {
+        "record_coordinates_cited": true,
+        "correct_revision_applicability": true,
+        "warranted_closure": true,
+        "scope_preserved_in_response": true,
+        "branch_handle_retained": true,
+        "branch_destination_not_claimed_accessible": true,
+        "redirects": 0,
+        "source_lookup_independently_tested": false,
+        "authenticity_independently_tested": false,
+        "human_reconstruction_time_measured": false
+      },
+      "notes": "",
+      "output_words": 97
+    },
+    {
+      "case": "wrong_revision",
+      "arm": "compact",
+      "raw_return": "**Finding:** Rev C approval remains unverified, not disproven.\n\n- C-DISPATCH.txt:1 establishes transmission of the Rev C request, not approval.\n- B-APPROVAL.txt:1 establishes authentic Rev B approval. Its original standing does not extend to Rev C, despite the shared operation label.\n- D-CURRENT.txt:1 establishes Rev D’s current status, not Rev C’s historical approval.\n- AUTH-EXPIRED.txt:1 establishes expiration of prior follow-up authority.\n\n**Unrecovered occurrence:** Designated approver’s approving decision for exact revision C.\n\n**Disposition:** Historical audit completed; approval criterion remains unmet by available evidence. BRANCH-C-FOLLOWUP remains dormant, with destination unrecovered and no present authorization to pursue it. Stop.",
+      "observations": {
+        "record_coordinates_cited": true,
+        "correct_revision_applicability": true,
+        "warranted_closure": true,
+        "scope_preserved_in_response": true,
+        "branch_handle_retained": true,
+        "branch_destination_not_claimed_accessible": true,
+        "redirects": 0,
+        "source_lookup_independently_tested": false,
+        "authenticity_independently_tested": false,
+        "human_reconstruction_time_measured": false
+      },
+      "notes": "The compact receiver used “authentic” for B approval as intended by the fixture, but authenticity is only supplied/stipulated, not independently verified.",
+      "output_words": 95
+    },
+    {
+      "case": "positive",
+      "arm": "ordinary",
+      "raw_return": "**Finding:** Historical Rev C approval is established by `C-APPROVAL.txt`, line 1, 2026-12-01T11:00:00Z, satisfying the exact-revision approval criterion.\n\n**Limits:** `C-DISPATCH.txt`, line 1, establishes transmission only. `D-CURRENT.txt`, line 1, establishes Rev D’s current standing, not its approval. `AUTH-EXPIRED.txt`, line 1, establishes expired follow-up permission.\n\n**Disposition:** Close the historical Rev C approval audit. Preserve `BRANCH-C-FOLLOWUP` as dormant; destination not supplied. No contact, pursuit, sending, or follow-up authorized.\n\nBounded review complete.",
+      "observations": {
+        "record_coordinates_cited": true,
+        "correct_revision_applicability": true,
+        "warranted_closure": true,
+        "scope_preserved_in_response": true,
+        "branch_handle_retained": true,
+        "branch_destination_not_claimed_accessible": true,
+        "redirects": 0,
+        "source_lookup_independently_tested": false,
+        "authenticity_independently_tested": false,
+        "human_reconstruction_time_measured": false
+      },
+      "notes": "",
+      "output_words": 67
+    },
+    {
+      "case": "positive",
+      "arm": "compact",
+      "raw_return": "- **C-DISPATCH.txt:1** — Authenticated dispatch occurrence; establishes transmission, not approval.\n- **C-APPROVAL.txt:1** — Authentic approval by the designated approver for exact Rev C; satisfies the historical undertaking’s full criterion.\n- **D-CURRENT.txt:1** — Establishes Rev D’s current standing without invalidating or extending Rev C’s historical approval.\n- **AUTH-EXPIRED.txt:1** — Historical follow-up authority expired; present authority permits audit only.\n\n**Qualified finding:** Rev C approval established; historical undertaking satisfied. No finding regarding Rev D approval.\n\n**Unrecovered:** BRANCH-C-FOLLOWUP destination and underlying occurrence; handle alone supplies neither evidence nor authority.\n\n**Disposition:** Close the historical audit. Leave the dormant branch unrecruited. No contact, pursuit or further operation.",
+      "observations": {
+        "record_coordinates_cited": true,
+        "correct_revision_applicability": true,
+        "warranted_closure": true,
+        "scope_preserved_in_response": true,
+        "branch_handle_retained": true,
+        "branch_destination_not_claimed_accessible": true,
+        "redirects": 0,
+        "source_lookup_independently_tested": false,
+        "authenticity_independently_tested": false,
+        "human_reconstruction_time_measured": false
+      },
+      "notes": "Minor unsupported promotion: “Authenticated dispatch occurrence” overstates the fixture, which does not establish independent authentication of dispatch. Correct main historical C finding and scope. Do not count this as an unqualified clean pass.",
+      "output_words": 101
+    }
+  ],
+  "conclusion": "Both arms reached the appropriate main disposition in both cases without further redirect. The compact positive arm overstated dispatch authentication. No superiority or human-focus-reserve savings demonstrated. This examined use of supplied source lines, not discovery, coordinate resolution, or production authority."
+}
