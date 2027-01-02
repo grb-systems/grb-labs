@@ -1,0 +1,2588 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "fingerprints": {
+    "plan_change_review.py": "2d7aab5a9224f50c8c40755ef4a6d51dc01df6ad942af34479ad7cfe6c3cb3a5",
+    "frozen/CONTRACT.md": "8347846aa03b5ca373e11808334f49207dba65f09f9a4441c2d7ca6b9885746f",
+    "frozen/cases.json": "35f657a68dea5607c56bde498df9292c8dee85f7ff070023a3db10198851e3a5",
+    "frozen/expected_receipts.json": "185fb0310ab3597b17163ff9243ab4f743e0534108efb798c632e029a37d1650",
+    "frozen/FROZEN_SHA256SUMS.txt": "6aea4db55e61ed80f4333eece266d1df47ee95f98eaa599a9ba10febdbb1de7a",
+    "tests/run_frozen_cases.py": "c5c02a78a10049de633e12dbb620b464b751768b70f44b92862c942117866d9b"
+  },
+  "summary": {
+    "passed": 17,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "PCR01",
+      "passed": true,
+      "expected": {
+        "id": "PCR01",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR01",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR02",
+      "passed": true,
+      "expected": {
+        "id": "PCR02",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": true,
+          "changes": [],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR02",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": true,
+          "changes": [],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR03",
+      "passed": true,
+      "expected": {
+        "id": "PCR03",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR03",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR04",
+      "passed": true,
+      "expected": {
+        "id": "PCR04",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "contradicted_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "corrected"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "contradicted_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "corrected"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR04",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "contradicted_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "corrected"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "contradicted_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "corrected"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR05",
+      "passed": true,
+      "expected": {
+        "id": "PCR05",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:B2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR05",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:B2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR06",
+      "passed": true,
+      "expected": {
+        "id": "PCR06",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A1",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:B1",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:B2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR06",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A1",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:B1",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:B2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR07",
+      "passed": true,
+      "expected": {
+        "id": "PCR07",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:B2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [
+              "Rwrong"
+            ],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR07",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:B2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [
+              "Rwrong"
+            ],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR07b",
+      "passed": true,
+      "expected": {
+        "id": "PCR07b",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "supplied_unexamined",
+              "matched_change_record_ids": [
+                "R1"
+              ],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:B2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR07b",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "supplied_unexamined",
+              "matched_change_record_ids": [
+                "R1"
+              ],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:B2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR08",
+      "passed": true,
+      "expected": {
+        "id": "PCR08",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "supplied_unexamined",
+              "matched_change_record_ids": [
+                "R1"
+              ],
+              "approval_standing": "approved_as_supplied",
+              "matched_approval_ids": [
+                "AP1"
+              ],
+              "objection_standing": "unresolved_as_supplied",
+              "matched_objection_ids": [
+                "O1"
+              ]
+            },
+            {
+              "subject": "assignment:B2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR08",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "supplied_unexamined",
+              "matched_change_record_ids": [
+                "R1"
+              ],
+              "approval_standing": "approved_as_supplied",
+              "matched_approval_ids": [
+                "AP1"
+              ],
+              "objection_standing": "unresolved_as_supplied",
+              "matched_objection_ids": [
+                "O1"
+              ]
+            },
+            {
+              "subject": "assignment:B2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR08b",
+      "passed": true,
+      "expected": {
+        "id": "PCR08b",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "supplied_unexamined",
+              "matched_change_record_ids": [
+                "R1"
+              ],
+              "approval_standing": "conflicting",
+              "matched_approval_ids": [
+                "AP1",
+                "AP2"
+              ],
+              "objection_standing": "unresolved_as_supplied",
+              "matched_objection_ids": [
+                "O1",
+                "O2"
+              ]
+            },
+            {
+              "subject": "assignment:B2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR08b",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "supplied_unexamined",
+              "matched_change_record_ids": [
+                "R1"
+              ],
+              "approval_standing": "conflicting",
+              "matched_approval_ids": [
+                "AP1",
+                "AP2"
+              ],
+              "objection_standing": "unresolved_as_supplied",
+              "matched_objection_ids": [
+                "O1",
+                "O2"
+              ]
+            },
+            {
+              "subject": "assignment:B2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR09",
+      "passed": true,
+      "expected": {
+        "id": "PCR09",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "separate_qualification_as_supplied",
+              "matched_change_record_ids": [
+                "R1"
+              ],
+              "approval_standing": "approved_as_supplied",
+              "matched_approval_ids": [
+                "AP1"
+              ],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "contradicted_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "corrected"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "contradicted_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "corrected"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR09",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "separate_qualification_as_supplied",
+              "matched_change_record_ids": [
+                "R1"
+              ],
+              "approval_standing": "approved_as_supplied",
+              "matched_approval_ids": [
+                "AP1"
+              ],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "contradicted_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "corrected"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "contradicted_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "corrected"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR10",
+      "passed": true,
+      "expected": {
+        "id": "PCR10",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A1",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "resource:T1",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "unresolved",
+              "transition": "support_lost_unresolved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR10",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A1",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "resource:T1",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "unresolved",
+              "transition": "support_lost_unresolved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR10b",
+      "passed": true,
+      "expected": {
+        "id": "PCR10b",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A1",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "resource:T1",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR10b",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A1",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            },
+            {
+              "subject": "resource:T1",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "preserved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR10c",
+      "passed": true,
+      "expected": {
+        "id": "PCR10c",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "unresolved",
+          "annotation_changed": null,
+          "changes": [],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR10c",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "unresolved",
+          "annotation_changed": null,
+          "changes": [],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR11",
+      "passed": true,
+      "expected": {
+        "id": "PCR11",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:B2",
+              "kind": "added",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "unresolved",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "C2",
+              "baseline": "unresolved",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "F1",
+              "baseline": "unresolved",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "G1",
+              "baseline": "unresolved",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "G2",
+              "baseline": "unresolved",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR11",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:B2",
+              "kind": "added",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "unresolved",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "C2",
+              "baseline": "unresolved",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "F1",
+              "baseline": "unresolved",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "G1",
+              "baseline": "unresolved",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            },
+            {
+              "id": "G2",
+              "baseline": "unresolved",
+              "candidate": "supported_as_supplied",
+              "transition": "unresolved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR11b",
+      "passed": true,
+      "expected": {
+        "id": "PCR11b",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "unresolved",
+              "transition": "support_lost_unresolved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "unresolved",
+              "transition": "support_lost_unresolved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "unresolved",
+              "transition": "support_lost_unresolved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      },
+      "actual": {
+        "id": "PCR11b",
+        "invoke": true,
+        "exit_code": 0,
+        "receipt": {
+          "comparison_binding": "bound_as_supplied",
+          "annotation_changed": false,
+          "changes": [
+            {
+              "subject": "assignment:A2",
+              "kind": "altered",
+              "reason_standing": "none_supplied",
+              "matched_change_record_ids": [],
+              "approval_standing": "not_supplied",
+              "matched_approval_ids": [],
+              "objection_standing": "not_supplied",
+              "matched_objection_ids": []
+            }
+          ],
+          "requirement_findings": [
+            {
+              "id": "C1",
+              "baseline": "supported_as_supplied",
+              "candidate": "unresolved",
+              "transition": "support_lost_unresolved"
+            },
+            {
+              "id": "C2",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "F1",
+              "baseline": "supported_as_supplied",
+              "candidate": "unresolved",
+              "transition": "support_lost_unresolved"
+            },
+            {
+              "id": "G1",
+              "baseline": "supported_as_supplied",
+              "candidate": "contradicted_as_supplied",
+              "transition": "regression"
+            },
+            {
+              "id": "G2",
+              "baseline": "supported_as_supplied",
+              "candidate": "unresolved",
+              "transition": "support_lost_unresolved"
+            }
+          ],
+          "unmatched_records": {
+            "change_records": [],
+            "approvals": [],
+            "objections": []
+          },
+          "non_responsibilities": {
+            "whole_plan_certified": false,
+            "inventory_completeness_verified": false,
+            "resource_availability_verified": false,
+            "source_authenticity_verified": false,
+            "semantic_fidelity_established": false,
+            "operational_authority": "none_from_review",
+            "recommendation": "none",
+            "monitoring": false,
+            "correction": false,
+            "automatic_continuation": false
+          }
+        },
+        "supplied_record_preserved": true
+      }
+    },
+    {
+      "id": "PCR12",
+      "passed": true,
+      "expected": {
+        "id": "PCR12",
+        "invoke": false,
+        "receipt": null,
+        "artifact_created": false
+      },
+      "actual": {
+        "id": "PCR12",
+        "invoke": false,
+        "receipt": null,
+        "artifact_created": false
+      }
+    }
+  ]
+}

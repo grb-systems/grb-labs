@@ -1,0 +1,43 @@
+{
+  "summary": {
+    "passed": 7,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "valid_stdout",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "id": "duplicate_key",
+      "passed": true,
+      "exit_code": 2
+    },
+    {
+      "id": "oversize",
+      "passed": true,
+      "exit_code": 2
+    },
+    {
+      "id": "nonfinite",
+      "passed": true,
+      "exit_code": 2
+    },
+    {
+      "id": "refuse_overwrite",
+      "passed": true,
+      "exit_code": 2
+    },
+    {
+      "id": "bare_cli",
+      "passed": true,
+      "exit_code": 2
+    },
+    {
+      "id": "negative_capacity",
+      "passed": true,
+      "exit_code": 2
+    }
+  ]
+}

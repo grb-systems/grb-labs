@@ -177,6 +177,23 @@ py -3 allocation-conflict-review/tests/run_frozen_cases.py --output acr_frozen_r
 
 Unoccupied capacity need not be uncommitted or unreserved. An expired scheduled interval need not establish actual release of release-required occupation. No entire-plan certification, actual feature verification, source authentication, authority, prioritization, automatic rearrangement or production qualification.
 
+## Eleventh specimen — Plan Change Review PROTO v0.1
+
+[Plan Change Review](plan-change-review/README.md) compares two addressed supplied plan snapshots against the same supplied requirements. It localizes changed records and distinguishes preserved, regressed, corrected and unresolved requirements; reasons, approvals and objections remain separate. No plan optimization, repair, recommendation, authority, predictive assessment or actuation.
+
+[Qualification record](plan-change-review/TEST_STATUS.md) · [Native Windows result](plan-change-review/results/windows_run.json) · [Frozen contract](plan-change-review/frozen/CONTRACT.md) · [Ledger comparison](plan-change-review/results/ledger_comparison.json)
+
+Linux and native Windows 11: 17/17 frozen observations (16 explicit reviews and one no-invocation control), exact full result entries and six fingerprints. Extracted ZIP and public Linux reruns passed 17/17. Seven separate Linux interface checks passed. A same-author unblinded ordinary SQLite ledger matched all 16 explicit cases on five dimensions; no demonstrated superiority. A capacity-compatible revision can still split previously intact groups or lose a supplied requirement. Approval does not resolve an objection.
+
+From the repository root:
+
+```powershell
+py -3 plan-change-review/plan_change_review.py review --input plan-change-review/example_input.json
+py -3 plan-change-review/tests/run_frozen_cases.py --output pcr_frozen_run.json
+```
+
+Static supplied one-unit allocations only, with no whole-plan certification, actual availability, source authentication, future consequence prediction, production qualification or automatic recruitment. All examples fictional.
+
 ## License
 
 GPL-3.0-only. See [LICENSE](LICENSE). This license covers the software and accompanying lab materials in this repository. The separate GRB architectural repositories retain their respective licenses.

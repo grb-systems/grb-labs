@@ -1,0 +1,271 @@
+{
+  "receipt": {
+    "comparison_binding": "bound_as_supplied",
+    "annotation_changed": false,
+    "changes": [
+      {
+        "subject": "assignment:A2",
+        "kind": "altered",
+        "reason_standing": "supplied_unexamined",
+        "matched_change_record_ids": [
+          "R1"
+        ],
+        "approval_standing": "approved_as_supplied",
+        "matched_approval_ids": [
+          "AP1"
+        ],
+        "objection_standing": "unresolved_as_supplied",
+        "matched_objection_ids": [
+          "O1"
+        ]
+      },
+      {
+        "subject": "assignment:B2",
+        "kind": "altered",
+        "reason_standing": "none_supplied",
+        "matched_change_record_ids": [],
+        "approval_standing": "not_supplied",
+        "matched_approval_ids": [],
+        "objection_standing": "not_supplied",
+        "matched_objection_ids": []
+      }
+    ],
+    "requirement_findings": [
+      {
+        "id": "C1",
+        "baseline": "supported_as_supplied",
+        "candidate": "supported_as_supplied",
+        "transition": "preserved"
+      },
+      {
+        "id": "C2",
+        "baseline": "supported_as_supplied",
+        "candidate": "supported_as_supplied",
+        "transition": "preserved"
+      },
+      {
+        "id": "F1",
+        "baseline": "supported_as_supplied",
+        "candidate": "supported_as_supplied",
+        "transition": "preserved"
+      },
+      {
+        "id": "G1",
+        "baseline": "supported_as_supplied",
+        "candidate": "contradicted_as_supplied",
+        "transition": "regression"
+      },
+      {
+        "id": "G2",
+        "baseline": "supported_as_supplied",
+        "candidate": "contradicted_as_supplied",
+        "transition": "regression"
+      }
+    ],
+    "unmatched_records": {
+      "change_records": [],
+      "approvals": [],
+      "objections": []
+    },
+    "non_responsibilities": {
+      "whole_plan_certified": false,
+      "inventory_completeness_verified": false,
+      "resource_availability_verified": false,
+      "source_authenticity_verified": false,
+      "semantic_fidelity_established": false,
+      "operational_authority": "none_from_review",
+      "recommendation": "none",
+      "monitoring": false,
+      "correction": false,
+      "automatic_continuation": false
+    }
+  },
+  "supplied_record": {
+    "schema_version": "1.0",
+    "baseline": {
+      "plan_id": "P",
+      "occurrence": "v1",
+      "predecessor": null,
+      "coverage": "complete_as_declared",
+      "coverage_ref": "declared-v1",
+      "annotation": "layout",
+      "resources": [
+        {
+          "id": "T1",
+          "occurrence": "T1-r1",
+          "capacity": 2,
+          "features": {
+            "quiet": true
+          },
+          "source_ref": "table-1"
+        },
+        {
+          "id": "T2",
+          "occurrence": "T2-r1",
+          "capacity": 2,
+          "features": {
+            "quiet": false
+          },
+          "source_ref": "table-2"
+        }
+      ],
+      "assignments": [
+        {
+          "person": "A1",
+          "resource_id": "T1",
+          "resource_occurrence": "T1-r1",
+          "source_ref": "seat-A1"
+        },
+        {
+          "person": "A2",
+          "resource_id": "T1",
+          "resource_occurrence": "T1-r1",
+          "source_ref": "seat-A2"
+        },
+        {
+          "person": "B1",
+          "resource_id": "T2",
+          "resource_occurrence": "T2-r1",
+          "source_ref": "seat-B1"
+        },
+        {
+          "person": "B2",
+          "resource_id": "T2",
+          "resource_occurrence": "T2-r1",
+          "source_ref": "seat-B2"
+        }
+      ]
+    },
+    "candidate": {
+      "plan_id": "P",
+      "occurrence": "v2",
+      "predecessor": "v1",
+      "coverage": "complete_as_declared",
+      "coverage_ref": "declared-v2",
+      "annotation": "layout",
+      "resources": [
+        {
+          "id": "T1",
+          "occurrence": "T1-r1",
+          "capacity": 2,
+          "features": {
+            "quiet": true
+          },
+          "source_ref": "table-1"
+        },
+        {
+          "id": "T2",
+          "occurrence": "T2-r1",
+          "capacity": 2,
+          "features": {
+            "quiet": false
+          },
+          "source_ref": "table-2"
+        }
+      ],
+      "assignments": [
+        {
+          "person": "A1",
+          "resource_id": "T1",
+          "resource_occurrence": "T1-r1",
+          "source_ref": "seat-A1"
+        },
+        {
+          "person": "A2",
+          "resource_id": "T2",
+          "resource_occurrence": "T2-r1",
+          "source_ref": "seat-A2"
+        },
+        {
+          "person": "B1",
+          "resource_id": "T2",
+          "resource_occurrence": "T2-r1",
+          "source_ref": "seat-B1"
+        },
+        {
+          "person": "B2",
+          "resource_id": "T1",
+          "resource_occurrence": "T1-r1",
+          "source_ref": "seat-B2"
+        }
+      ]
+    },
+    "requirements": [
+      {
+        "id": "C1",
+        "source_ref": "requirement-C1",
+        "kind": "capacity",
+        "resource_id": "T1",
+        "baseline_resource_occurrence": "T1-r1",
+        "candidate_resource_occurrence": "T1-r1"
+      },
+      {
+        "id": "C2",
+        "source_ref": "requirement-C2",
+        "kind": "capacity",
+        "resource_id": "T2",
+        "baseline_resource_occurrence": "T2-r1",
+        "candidate_resource_occurrence": "T2-r1"
+      },
+      {
+        "id": "F1",
+        "source_ref": "requirement-F1",
+        "kind": "feature",
+        "person": "A1",
+        "feature_key": "quiet"
+      },
+      {
+        "id": "G1",
+        "source_ref": "requirement-G1",
+        "kind": "together",
+        "people": [
+          "A1",
+          "A2"
+        ]
+      },
+      {
+        "id": "G2",
+        "source_ref": "requirement-G2",
+        "kind": "together",
+        "people": [
+          "B1",
+          "B2"
+        ]
+      }
+    ],
+    "change_records": [
+      {
+        "id": "R1",
+        "subject": "assignment:A2",
+        "baseline_occurrence": "v1",
+        "candidate_occurrence": "v2",
+        "source_ref": "record-R1",
+        "reason": "Proposed room arrangement",
+        "declarant": "observer-A",
+        "qualification": null
+      }
+    ],
+    "approvals": [
+      {
+        "id": "AP1",
+        "subject": "assignment:A2",
+        "baseline_occurrence": "v1",
+        "candidate_occurrence": "v2",
+        "source_ref": "record-AP1",
+        "decision": "approved"
+      }
+    ],
+    "objections": [
+      {
+        "id": "O1",
+        "subject": "assignment:A2",
+        "baseline_occurrence": "v1",
+        "candidate_occurrence": "v2",
+        "source_ref": "record-O1",
+        "statement": "Reported discrepancy in assigned grouping.",
+        "disposition": "unresolved",
+        "resolution_ref": null
+      }
+    ]
+  }
+}
