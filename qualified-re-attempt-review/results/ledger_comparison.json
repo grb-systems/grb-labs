@@ -1,0 +1,478 @@
+{
+  "comparison": "Same-author unblinded SQLite review of four material fields, not independent human study. Ordinary ledger may suffice; no superiority claim.",
+  "summary": {
+    "matched": 35,
+    "different": 0
+  },
+  "ledger": [
+    {
+      "id": "QRA01",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA02",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "final_noncompletion_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "prior_noncompletion_finality"
+        }
+      ]
+    },
+    {
+      "id": "QRA03",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "duplicate_protection_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ]
+    },
+    {
+      "id": "QRA04",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "duplicate_risk_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_risk"
+        }
+      ]
+    },
+    {
+      "id": "QRA05",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "unestablished",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA06",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "unestablished",
+      "repeat_condition": "duplicate_protection_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ]
+    },
+    {
+      "id": "QRA07",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "unestablished",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA08",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "executed_as_supplied",
+      "repeat_condition": "duplicate_protection_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ]
+    },
+    {
+      "id": "QRA09",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA10",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "contested",
+      "repeat_condition": "duplicate_protection_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ]
+    },
+    {
+      "id": "QRA11",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "unestablished",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA12",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA13",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "unestablished",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA14",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA15",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA16",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA17",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA18",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA19",
+      "subject_relation": "different_address",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "outside_same_address_review",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA20",
+      "subject_relation": "same_attempt_id",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "outside_same_address_review",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA21",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA22",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA23",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA24",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA25",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "contested",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        },
+        {
+          "id": "C2",
+          "kind": "duplicate_risk"
+        }
+      ]
+    },
+    {
+      "id": "QRA26",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "contested",
+      "qualified_records": [
+        {
+          "id": "C2",
+          "kind": "duplicate_risk"
+        },
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ]
+    },
+    {
+      "id": "QRA27",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unresolved_counterclaim",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ]
+    },
+    {
+      "id": "QRA28",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "duplicate_risk_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_risk"
+        }
+      ]
+    },
+    {
+      "id": "QRA29",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "both_protective_bases_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "prior_noncompletion_finality"
+        },
+        {
+          "id": "C2",
+          "kind": "duplicate_effect_protection"
+        }
+      ]
+    },
+    {
+      "id": "QRA30",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unresolved_ambiguous_records",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA31",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unresolved_ambiguous_records",
+      "qualified_records": [
+        {
+          "id": "C2",
+          "kind": "duplicate_effect_protection"
+        }
+      ]
+    },
+    {
+      "id": "QRA32",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": []
+    },
+    {
+      "id": "QRA33",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "duplicate_protection_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ]
+    },
+    {
+      "id": "QRA34",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "unestablished",
+      "repeat_condition": "duplicate_protection_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ]
+    },
+    {
+      "id": "QRA35",
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unresolved_ambiguous_records",
+      "qualified_records": []
+    }
+  ],
+  "matches": [
+    {
+      "id": "QRA01",
+      "matched": true
+    },
+    {
+      "id": "QRA02",
+      "matched": true
+    },
+    {
+      "id": "QRA03",
+      "matched": true
+    },
+    {
+      "id": "QRA04",
+      "matched": true
+    },
+    {
+      "id": "QRA05",
+      "matched": true
+    },
+    {
+      "id": "QRA06",
+      "matched": true
+    },
+    {
+      "id": "QRA07",
+      "matched": true
+    },
+    {
+      "id": "QRA08",
+      "matched": true
+    },
+    {
+      "id": "QRA09",
+      "matched": true
+    },
+    {
+      "id": "QRA10",
+      "matched": true
+    },
+    {
+      "id": "QRA11",
+      "matched": true
+    },
+    {
+      "id": "QRA12",
+      "matched": true
+    },
+    {
+      "id": "QRA13",
+      "matched": true
+    },
+    {
+      "id": "QRA14",
+      "matched": true
+    },
+    {
+      "id": "QRA15",
+      "matched": true
+    },
+    {
+      "id": "QRA16",
+      "matched": true
+    },
+    {
+      "id": "QRA17",
+      "matched": true
+    },
+    {
+      "id": "QRA18",
+      "matched": true
+    },
+    {
+      "id": "QRA19",
+      "matched": true
+    },
+    {
+      "id": "QRA20",
+      "matched": true
+    },
+    {
+      "id": "QRA21",
+      "matched": true
+    },
+    {
+      "id": "QRA22",
+      "matched": true
+    },
+    {
+      "id": "QRA23",
+      "matched": true
+    },
+    {
+      "id": "QRA24",
+      "matched": true
+    },
+    {
+      "id": "QRA25",
+      "matched": true
+    },
+    {
+      "id": "QRA26",
+      "matched": true
+    },
+    {
+      "id": "QRA27",
+      "matched": true
+    },
+    {
+      "id": "QRA28",
+      "matched": true
+    },
+    {
+      "id": "QRA29",
+      "matched": true
+    },
+    {
+      "id": "QRA30",
+      "matched": true
+    },
+    {
+      "id": "QRA31",
+      "matched": true
+    },
+    {
+      "id": "QRA32",
+      "matched": true
+    },
+    {
+      "id": "QRA33",
+      "matched": true
+    },
+    {
+      "id": "QRA34",
+      "matched": true
+    },
+    {
+      "id": "QRA35",
+      "matched": true
+    }
+  ]
+}

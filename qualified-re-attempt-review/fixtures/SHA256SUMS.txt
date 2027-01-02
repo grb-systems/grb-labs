@@ -1,0 +1,2 @@
+dff5a87610a3b752d4eaa364563d299d3bd9353462b19096b6d6d75bdbe52023  cases.json
+a14a3f0f785fcfc37ebdf6ca68e4c59f1c0b4e9ef683c38fb1f9275914a10023  expected_receipts.json

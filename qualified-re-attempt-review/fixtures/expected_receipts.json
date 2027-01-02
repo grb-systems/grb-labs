@@ -1,0 +1,711 @@
+[
+  {
+    "id": "QRA01",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA02",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "final_noncompletion_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "prior_noncompletion_finality"
+        }
+      ],
+      "excluded_records": [],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA03",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "duplicate_protection_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ],
+      "excluded_records": [],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA04",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "duplicate_risk_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_risk"
+        }
+      ],
+      "excluded_records": [],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA05",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "unestablished",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA06",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "unestablished",
+      "repeat_condition": "duplicate_protection_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ],
+      "excluded_records": [],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA07",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "unestablished",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "historical_nonexecution_unestablished"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA08",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "executed_as_supplied",
+      "repeat_condition": "duplicate_protection_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ],
+      "excluded_records": [],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA09",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "historical_nonexecution_unestablished"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA10",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "contested",
+      "repeat_condition": "duplicate_protection_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ],
+      "excluded_records": [],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA11",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "unestablished",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "historical_nonexecution_unestablished"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA12",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "settlement_reference_mismatch"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA13",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "unestablished",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "historical_nonexecution_unestablished"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA14",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "condition_expired"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA15",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "condition_not_yet_valid"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA16",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "condition_binding_mismatch"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA17",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "condition_binding_mismatch"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA18",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "condition_binding_mismatch"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA19",
+    "receipt": {
+      "subject_relation": "different_address",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "outside_same_address_review",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "outside_same_address_review"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA20",
+    "receipt": {
+      "subject_relation": "same_attempt_id",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "outside_same_address_review",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "outside_same_address_review"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA21",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "qualification_missing"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA22",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "qualification_missing"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA23",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "qualification_missing"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA24",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "qualification_missing"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA25",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "contested",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        },
+        {
+          "id": "C2",
+          "kind": "duplicate_risk"
+        }
+      ],
+      "excluded_records": [],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA26",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "contested",
+      "qualified_records": [
+        {
+          "id": "C2",
+          "kind": "duplicate_risk"
+        },
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ],
+      "excluded_records": [],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA27",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unresolved_counterclaim",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ],
+      "excluded_records": [
+        {
+          "id": "C2",
+          "reason": "qualification_missing"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA28",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "duplicate_risk_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_risk"
+        }
+      ],
+      "excluded_records": [
+        {
+          "id": "C2",
+          "reason": "qualification_missing"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA29",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "both_protective_bases_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "prior_noncompletion_finality"
+        },
+        {
+          "id": "C2",
+          "kind": "duplicate_effect_protection"
+        }
+      ],
+      "excluded_records": [],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA30",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unresolved_ambiguous_records",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "duplicate_condition_id"
+        },
+        {
+          "id": "C1",
+          "reason": "duplicate_condition_id"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA31",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unresolved_ambiguous_records",
+      "qualified_records": [
+        {
+          "id": "C2",
+          "kind": "duplicate_effect_protection"
+        }
+      ],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "duplicate_condition_id"
+        },
+        {
+          "id": "C1",
+          "reason": "duplicate_condition_id"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA32",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unestablished",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "condition_basis_missing"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA33",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "duplicate_protection_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ],
+      "excluded_records": [
+        {
+          "id": "C2",
+          "reason": "condition_expired"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA34",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "unestablished",
+      "repeat_condition": "duplicate_protection_supported_as_supplied",
+      "qualified_records": [
+        {
+          "id": "C1",
+          "kind": "duplicate_effect_protection"
+        }
+      ],
+      "excluded_records": [],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA35",
+    "receipt": {
+      "subject_relation": "same_address_new_attempt",
+      "prior_outcome": "not_executed_as_supplied",
+      "repeat_condition": "unresolved_ambiguous_records",
+      "qualified_records": [],
+      "excluded_records": [
+        {
+          "id": "C1",
+          "reason": "qualification_id_ambiguous"
+        }
+      ],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "QRA36",
+    "receipt": {
+      "subject_relation": "not_examined",
+      "prior_outcome": "not_examined",
+      "repeat_condition": "not_invoked",
+      "qualified_records": [],
+      "excluded_records": [],
+      "present_warrant": "outside_review",
+      "recruitment_necessity": "outside_review",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  }
+]

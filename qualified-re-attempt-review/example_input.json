@@ -1,0 +1,108 @@
+{
+  "previous": {
+    "relation_id": "R1",
+    "attempt_id": "A1",
+    "target": "ticket-17",
+    "operation": "update",
+    "effect": "status-written",
+    "start": 10,
+    "end": 20
+  },
+  "proposed": {
+    "relation_id": "R1",
+    "attempt_id": "A2",
+    "target": "ticket-17",
+    "operation": "update",
+    "effect": "status-written",
+    "actor": "operator",
+    "conditions": {
+      "revision": "R1",
+      "state": "pending"
+    }
+  },
+  "review_at": 50,
+  "prior_settlement": {
+    "subject": {
+      "relation_id": "R1",
+      "attempt_id": "A1",
+      "target": "ticket-17",
+      "operation": "update",
+      "effect": "status-written",
+      "start": 10,
+      "end": 20
+    },
+    "record_ref": "settlement-1",
+    "as_of": 30,
+    "outcome": "not_executed_as_supplied"
+  },
+  "condition_records": [
+    {
+      "record_id": "C1",
+      "previous": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "proposed": {
+        "relation_id": "R1",
+        "attempt_id": "A2",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "actor": "operator",
+        "conditions": {
+          "revision": "R1",
+          "state": "pending"
+        }
+      },
+      "kind": "prior_noncompletion_finality",
+      "issuer": "service-owner",
+      "basis_ref": "source-C1",
+      "valid_from": 40,
+      "valid_until": 60,
+      "settlement_ref": "settlement-1"
+    }
+  ],
+  "qualification_records": [
+    {
+      "qualification_id": "Q1",
+      "examined_record": {
+        "record_id": "C1",
+        "previous": {
+          "relation_id": "R1",
+          "attempt_id": "A1",
+          "target": "ticket-17",
+          "operation": "update",
+          "effect": "status-written",
+          "start": 10,
+          "end": 20
+        },
+        "proposed": {
+          "relation_id": "R1",
+          "attempt_id": "A2",
+          "target": "ticket-17",
+          "operation": "update",
+          "effect": "status-written",
+          "actor": "operator",
+          "conditions": {
+            "revision": "R1",
+            "state": "pending"
+          }
+        },
+        "kind": "prior_noncompletion_finality",
+        "issuer": "service-owner",
+        "basis_ref": "source-C1",
+        "valid_from": 40,
+        "valid_until": 60,
+        "settlement_ref": "settlement-1"
+      },
+      "reviewer": "independent-reviewer",
+      "basis_ref": "assessment-Q1",
+      "disposition": "qualified_as_supplied"
+    }
+  ]
+}

@@ -142,6 +142,23 @@ py -3 settlement-review/tests/run_frozen_cases.py --output settlement_frozen_run
 
 No observed effect is not evidence of non-execution; a qualified negative requires complete supplied coverage of the addressed interval. Conflicting eligible assertions remain contested. These synthetic results do not establish live settlement, future finality, production safety or resource savings.
 
+## Ninth specimen — Qualified Re-Attempt Review PROTO v0.1
+
+[Qualified Re-Attempt Review](qualified-re-attempt-review/README.md) examines separately qualified supplied conditions for a new attempt at the same named relation, operation, target and effect. It distinguishes historic settlement, late-effect finality, duplicate-effect protection, risk, conflict and unresolvedness while leaving present authority and recruitment necessity to separate examination.
+
+[Qualification record](qualified-re-attempt-review/TEST_STATUS.md) · [Native Windows result](qualified-re-attempt-review/results/windows_run.json) · [Frozen contract](qualified-re-attempt-review/FROZEN_CONTRACT.md) · [Ledger comparison](qualified-re-attempt-review/results/ledger_comparison.json)
+
+Linux and native Windows 11: 36/36 frozen observations (35 explicit reviews, one no-invocation harness control), exact full results and six fingerprints. Extracted archive and public Linux run passed 36/36. Five separate Linux interface smoke checks passed. A same-author unblinded SQLite comparator matched the four compared fields across all thirty-five explicit cases; no superiority claim.
+
+From the repository root:
+
+```powershell
+py -3 qualified-re-attempt-review/qualified_re_attempt_review.py review --input qualified-re-attempt-review/example_input.json
+py -3 qualified-re-attempt-review/tests/run_frozen_cases.py --output qra_frozen_run.json
+```
+
+Historical non-execution does not establish that an earlier effect cannot still arrive. Duplicate-protection evidence, even if structurally qualified as supplied, does not establish actual retry safety, necessity, present warrant or permission. No execution, recommendatory retry, state monitoring, policy enforcement or real-world qualification.
+
 ## License
 
 GPL-3.0-only. See [LICENSE](LICENSE). This license covers the software and accompanying lab materials in this repository. The separate GRB architectural repositories retain their respective licenses.

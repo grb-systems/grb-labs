@@ -1,0 +1,5751 @@
+{
+  "summary": {
+    "passed": 36,
+    "failed": 0
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "fingerprints": {
+    "cases.json": "dff5a87610a3b752d4eaa364563d299d3bd9353462b19096b6d6d75bdbe52023",
+    "expected_receipts.json": "a14a3f0f785fcfc37ebdf6ca68e4c59f1c0b4e9ef683c38fb1f9275914a10023",
+    "SHA256SUMS.txt": "561bd1c3d42687b8633b3ca8d2b5f0d65f9e965a29eb4cd08c0db974184ca951",
+    "qualified_re_attempt_review.py": "5951153adc87dfb9d0431c46632e708b4814cb0d19ed78224263fe142b59f873",
+    "run_frozen_cases.py": "f29f757c0c0dcfe39afd11e9ea2610ca619c6bebc89781429d1029836c0838e9",
+    "FROZEN_CONTRACT.md": "7aee138216e7e049d9ce413af070ee84c3e7edd9e890de9801ef27619ddba9e3"
+  },
+  "results": [
+    {
+      "id": "QRA01",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [],
+          "qualification_records": []
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "59c4efdd4eaad6f0baf059bbde38022b1f24bd46afafc7d0bae2db90056bb0ca"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA02",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "final_noncompletion_supported_as_supplied",
+        "qualified_records": [
+          {
+            "id": "C1",
+            "kind": "prior_noncompletion_finality"
+          }
+        ],
+        "excluded_records": [],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "final_noncompletion_supported_as_supplied",
+          "qualified_records": [
+            {
+              "id": "C1",
+              "kind": "prior_noncompletion_finality"
+            }
+          ],
+          "excluded_records": [],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "3f7af009452a23b1cdf6e9ac82ee4802a375da41b3598acd60eeb1d0076a6468"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA03",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "duplicate_protection_supported_as_supplied",
+        "qualified_records": [
+          {
+            "id": "C1",
+            "kind": "duplicate_effect_protection"
+          }
+        ],
+        "excluded_records": [],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "duplicate_protection_supported_as_supplied",
+          "qualified_records": [
+            {
+              "id": "C1",
+              "kind": "duplicate_effect_protection"
+            }
+          ],
+          "excluded_records": [],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "870460a0e881f543a1c40e1c84250605cdbab9a9496775463453a3bc2642cd80"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA04",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "duplicate_risk_as_supplied",
+        "qualified_records": [
+          {
+            "id": "C1",
+            "kind": "duplicate_risk"
+          }
+        ],
+        "excluded_records": [],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "duplicate_risk_as_supplied",
+          "qualified_records": [
+            {
+              "id": "C1",
+              "kind": "duplicate_risk"
+            }
+          ],
+          "excluded_records": [],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_risk",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_risk",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "413264b7606a8430e255ccd1d95eefeff41642e9a9642339d58b8da7eb357300"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA05",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "unestablished",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "unestablished",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "unestablished"
+          },
+          "condition_records": [],
+          "qualification_records": []
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "1aa5f4baca3fd98025fccdf663bc0ea714b89157303e612c5eb27401d3643106"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA06",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "unestablished",
+        "repeat_condition": "duplicate_protection_supported_as_supplied",
+        "qualified_records": [
+          {
+            "id": "C1",
+            "kind": "duplicate_effect_protection"
+          }
+        ],
+        "excluded_records": [],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "unestablished",
+          "repeat_condition": "duplicate_protection_supported_as_supplied",
+          "qualified_records": [
+            {
+              "id": "C1",
+              "kind": "duplicate_effect_protection"
+            }
+          ],
+          "excluded_records": [],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "unestablished"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "856834a27bf47a070c09c11f91128cc0e81e6ce0a490fd2e48d4c2d89b0bc697"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA07",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "unestablished",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "historical_nonexecution_unestablished"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "unestablished",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "historical_nonexecution_unestablished"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "unestablished"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "95feecfed31d5e6f3926ff34dcb029835f9f8dfd2107699f47202b5651fefb24"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA08",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "executed_as_supplied",
+        "repeat_condition": "duplicate_protection_supported_as_supplied",
+        "qualified_records": [
+          {
+            "id": "C1",
+            "kind": "duplicate_effect_protection"
+          }
+        ],
+        "excluded_records": [],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "executed_as_supplied",
+          "repeat_condition": "duplicate_protection_supported_as_supplied",
+          "qualified_records": [
+            {
+              "id": "C1",
+              "kind": "duplicate_effect_protection"
+            }
+          ],
+          "excluded_records": [],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "38e7cc8eff08a3156922b7316053a44e3001c1edb5b1e979f2662f986421f46d"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA09",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "executed_as_supplied",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "historical_nonexecution_unestablished"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "executed_as_supplied",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "historical_nonexecution_unestablished"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "998dc606bd2fec8d8572a78271d45f11417a5381c298d2665c4872576fff29ca"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA10",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "contested",
+        "repeat_condition": "duplicate_protection_supported_as_supplied",
+        "qualified_records": [
+          {
+            "id": "C1",
+            "kind": "duplicate_effect_protection"
+          }
+        ],
+        "excluded_records": [],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "contested",
+          "repeat_condition": "duplicate_protection_supported_as_supplied",
+          "qualified_records": [
+            {
+              "id": "C1",
+              "kind": "duplicate_effect_protection"
+            }
+          ],
+          "excluded_records": [],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "contested"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "6c78963192804c84e7e990a58d44820f7e1cefb641b35de84c63548e04fd5df7"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA11",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "unestablished",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "historical_nonexecution_unestablished"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "unestablished",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "historical_nonexecution_unestablished"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "OTHER",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "3ac59e684e7c148b22614a21eb10df4754b9a34ceb18d0183afd298f209d6bb3"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA12",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "settlement_reference_mismatch"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "settlement_reference_mismatch"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-2",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "75d520daa5e1b57a09556a99e72f07bdf5c2d9b27d565859e0063e3f279e023a"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA13",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "unestablished",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "historical_nonexecution_unestablished"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "unestablished",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "historical_nonexecution_unestablished"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 51,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "ba9fefeeb71f91dc59953a0738740f2dc64192451c31c5edff6b70fa5dbcccfe"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA14",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "condition_expired"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "condition_expired"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 50,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 50,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "7a8b87045a321be7c88aae8e201caa0aca371efd29867e857fe62330efa4fc28"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA15",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "condition_not_yet_valid"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "condition_not_yet_valid"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 51,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 51,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "8f5a2008b4390c95779a39fd4d11df15ec21bc235160356a5274e60a5b075ad6"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA16",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "condition_binding_mismatch"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "condition_binding_mismatch"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "OTHER",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "OTHER",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "710a866c2eb184dd62de9d3e1de98ddf91dca41750f73c6b269df7e6ca94c365"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA17",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "condition_binding_mismatch"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "condition_binding_mismatch"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A3",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A3",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "4d1730f62eaf58daedeb3df11372bdfc2a6bff666161f7ff3551e8cdafcb4abc"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA18",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "condition_binding_mismatch"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "condition_binding_mismatch"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R2",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "2bccbf9fc5b0fed29177b4e786fd4b717a2788062f95d8b63629efb4aa1a1ab3"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA19",
+      "passed": true,
+      "expected": {
+        "subject_relation": "different_address",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "outside_same_address_review",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "outside_same_address_review"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "different_address",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "outside_same_address_review",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "outside_same_address_review"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-18",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "aaf3fccae6e1cf3dc01020461b7e127b0cdce3234b66a3c79af1067c77d1f5fe"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA20",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_attempt_id",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "outside_same_address_review",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "outside_same_address_review"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_attempt_id",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "outside_same_address_review",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "outside_same_address_review"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "70d41eb37f7af30a8094d2281cadc56809354c26b8a9b9f60a0ffe94b6cae544"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA21",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "qualification_missing"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "qualification_missing"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": []
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "81ac2876d7451c49eb94f92ec0bc9e0647dc30735a638486e3a1c086ee269f2c"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA22",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "qualification_missing"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "qualification_missing"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "service-owner",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "ae8c6ad06951484a66745a465063ec2aa8ef51621e6cf3446515cab7a0ac9b16"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA23",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "qualification_missing"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "qualification_missing"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 70,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "fd0e834ca42040295d13b9f301abc5c5a61d282433240b35fd368d830b05342b"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA24",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "qualification_missing"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "qualification_missing"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": null,
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "f9ecbd1eb9d603404ce71d6622b15f88fde607ca0a573a441951abba75a2a00b"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA25",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "contested",
+        "qualified_records": [
+          {
+            "id": "C1",
+            "kind": "duplicate_effect_protection"
+          },
+          {
+            "id": "C2",
+            "kind": "duplicate_risk"
+          }
+        ],
+        "excluded_records": [],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "contested",
+          "qualified_records": [
+            {
+              "id": "C1",
+              "kind": "duplicate_effect_protection"
+            },
+            {
+              "id": "C2",
+              "kind": "duplicate_risk"
+            }
+          ],
+          "excluded_records": [],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            },
+            {
+              "record_id": "C2",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_risk",
+              "issuer": "service-owner",
+              "basis_ref": "source-C2",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            },
+            {
+              "qualification_id": "Q2",
+              "examined_record": {
+                "record_id": "C2",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_risk",
+                "issuer": "service-owner",
+                "basis_ref": "source-C2",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q2",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "05030d9f77f496169134dc19668f0f575d0f23b1b4603ed805119b6183a52b42"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA26",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "contested",
+        "qualified_records": [
+          {
+            "id": "C2",
+            "kind": "duplicate_risk"
+          },
+          {
+            "id": "C1",
+            "kind": "duplicate_effect_protection"
+          }
+        ],
+        "excluded_records": [],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "contested",
+          "qualified_records": [
+            {
+              "id": "C2",
+              "kind": "duplicate_risk"
+            },
+            {
+              "id": "C1",
+              "kind": "duplicate_effect_protection"
+            }
+          ],
+          "excluded_records": [],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C2",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_risk",
+              "issuer": "service-owner",
+              "basis_ref": "source-C2",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            },
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C2",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_risk",
+                "issuer": "service-owner",
+                "basis_ref": "source-C2",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            },
+            {
+              "qualification_id": "Q2",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q2",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "bf63df53907a4314d389c919edc1fa60eda3f28603156bdeabdc7f490e2bc387"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA27",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unresolved_counterclaim",
+        "qualified_records": [
+          {
+            "id": "C1",
+            "kind": "duplicate_effect_protection"
+          }
+        ],
+        "excluded_records": [
+          {
+            "id": "C2",
+            "reason": "qualification_missing"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unresolved_counterclaim",
+          "qualified_records": [
+            {
+              "id": "C1",
+              "kind": "duplicate_effect_protection"
+            }
+          ],
+          "excluded_records": [
+            {
+              "id": "C2",
+              "reason": "qualification_missing"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            },
+            {
+              "record_id": "C2",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_risk",
+              "issuer": "service-owner",
+              "basis_ref": "source-C2",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "c9ba736f8ee260335ce96a0f0464a78247105cf8f58fe79515761a6d3ef6397b"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA28",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "duplicate_risk_as_supplied",
+        "qualified_records": [
+          {
+            "id": "C1",
+            "kind": "duplicate_risk"
+          }
+        ],
+        "excluded_records": [
+          {
+            "id": "C2",
+            "reason": "qualification_missing"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "duplicate_risk_as_supplied",
+          "qualified_records": [
+            {
+              "id": "C1",
+              "kind": "duplicate_risk"
+            }
+          ],
+          "excluded_records": [
+            {
+              "id": "C2",
+              "reason": "qualification_missing"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_risk",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            },
+            {
+              "record_id": "C2",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C2",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_risk",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "151353b35673d04626be784121e5ae59913b1879b7eb8171381128c87b7246d4"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA29",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "both_protective_bases_as_supplied",
+        "qualified_records": [
+          {
+            "id": "C1",
+            "kind": "prior_noncompletion_finality"
+          },
+          {
+            "id": "C2",
+            "kind": "duplicate_effect_protection"
+          }
+        ],
+        "excluded_records": [],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "both_protective_bases_as_supplied",
+          "qualified_records": [
+            {
+              "id": "C1",
+              "kind": "prior_noncompletion_finality"
+            },
+            {
+              "id": "C2",
+              "kind": "duplicate_effect_protection"
+            }
+          ],
+          "excluded_records": [],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            },
+            {
+              "record_id": "C2",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C2",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            },
+            {
+              "qualification_id": "Q2",
+              "examined_record": {
+                "record_id": "C2",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C2",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q2",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "c63a30ee7dcc1efe53226a0f614c7c1440e6b3317a4432816393971573996a0f"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA30",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unresolved_ambiguous_records",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "duplicate_condition_id"
+          },
+          {
+            "id": "C1",
+            "reason": "duplicate_condition_id"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unresolved_ambiguous_records",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "duplicate_condition_id"
+            },
+            {
+              "id": "C1",
+              "reason": "duplicate_condition_id"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            },
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_risk",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            },
+            {
+              "qualification_id": "Q2",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_risk",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q2",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "ed479fd2e96ce7c9cea37f9957141f6523b4edf2447c9fcff3dae7eedad69570"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA31",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unresolved_ambiguous_records",
+        "qualified_records": [
+          {
+            "id": "C2",
+            "kind": "duplicate_effect_protection"
+          }
+        ],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "duplicate_condition_id"
+          },
+          {
+            "id": "C1",
+            "reason": "duplicate_condition_id"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unresolved_ambiguous_records",
+          "qualified_records": [
+            {
+              "id": "C2",
+              "kind": "duplicate_effect_protection"
+            }
+          ],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "duplicate_condition_id"
+            },
+            {
+              "id": "C1",
+              "reason": "duplicate_condition_id"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C2",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C2",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            },
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            },
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_risk",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C2",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C2",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            },
+            {
+              "qualification_id": "Q2",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q2",
+              "disposition": "qualified_as_supplied"
+            },
+            {
+              "qualification_id": "Q3",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_risk",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q3",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "d81161bb621d5b1c5e01b1cb10116994169c78e682227d5ea4d08a64170072ca"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA32",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unestablished",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "condition_basis_missing"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unestablished",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "condition_basis_missing"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": null,
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": null,
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "9d740a95de874403f9b1b29d8016ba57de2bb4a3feb6943ce577f26a0bf82d07"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA33",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "duplicate_protection_supported_as_supplied",
+        "qualified_records": [
+          {
+            "id": "C1",
+            "kind": "duplicate_effect_protection"
+          }
+        ],
+        "excluded_records": [
+          {
+            "id": "C2",
+            "reason": "condition_expired"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "duplicate_protection_supported_as_supplied",
+          "qualified_records": [
+            {
+              "id": "C1",
+              "kind": "duplicate_effect_protection"
+            }
+          ],
+          "excluded_records": [
+            {
+              "id": "C2",
+              "reason": "condition_expired"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            },
+            {
+              "record_id": "C2",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_risk",
+              "issuer": "service-owner",
+              "basis_ref": "source-C2",
+              "valid_from": 40,
+              "valid_until": 49,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            },
+            {
+              "qualification_id": "Q2",
+              "examined_record": {
+                "record_id": "C2",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_risk",
+                "issuer": "service-owner",
+                "basis_ref": "source-C2",
+                "valid_from": 40,
+                "valid_until": 49,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q2",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "01a28b0f76220a12c1567a534decb23e1785a3acba427842f5c4c736497a53fd"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA34",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "unestablished",
+        "repeat_condition": "duplicate_protection_supported_as_supplied",
+        "qualified_records": [
+          {
+            "id": "C1",
+            "kind": "duplicate_effect_protection"
+          }
+        ],
+        "excluded_records": [],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "unestablished",
+          "repeat_condition": "duplicate_protection_supported_as_supplied",
+          "qualified_records": [
+            {
+              "id": "C1",
+              "kind": "duplicate_effect_protection"
+            }
+          ],
+          "excluded_records": [],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": null,
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "duplicate_effect_protection",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": null
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "duplicate_effect_protection",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": null
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "eff9e1df717315890a936eee5ab8ab0f0618219281bfd5b4e939dfe3d08975e0"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA35",
+      "passed": true,
+      "expected": {
+        "subject_relation": "same_address_new_attempt",
+        "prior_outcome": "not_executed_as_supplied",
+        "repeat_condition": "unresolved_ambiguous_records",
+        "qualified_records": [],
+        "excluded_records": [
+          {
+            "id": "C1",
+            "reason": "qualification_id_ambiguous"
+          }
+        ],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "subject_relation": "same_address_new_attempt",
+          "prior_outcome": "not_executed_as_supplied",
+          "repeat_condition": "unresolved_ambiguous_records",
+          "qualified_records": [],
+          "excluded_records": [
+            {
+              "id": "C1",
+              "reason": "qualification_id_ambiguous"
+            }
+          ],
+          "present_warrant": "outside_review",
+          "recruitment_necessity": "outside_review",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "previous": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "proposed": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "actor": "operator",
+            "conditions": {
+              "revision": "R1",
+              "state": "pending"
+            }
+          },
+          "review_at": 50,
+          "prior_settlement": {
+            "subject": {
+              "relation_id": "R1",
+              "attempt_id": "A1",
+              "target": "ticket-17",
+              "operation": "update",
+              "effect": "status-written",
+              "start": 10,
+              "end": 20
+            },
+            "record_ref": "settlement-1",
+            "as_of": 30,
+            "outcome": "not_executed_as_supplied"
+          },
+          "condition_records": [
+            {
+              "record_id": "C1",
+              "previous": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "start": 10,
+                "end": 20
+              },
+              "proposed": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written",
+                "actor": "operator",
+                "conditions": {
+                  "revision": "R1",
+                  "state": "pending"
+                }
+              },
+              "kind": "prior_noncompletion_finality",
+              "issuer": "service-owner",
+              "basis_ref": "source-C1",
+              "valid_from": 40,
+              "valid_until": 60,
+              "settlement_ref": "settlement-1"
+            }
+          ],
+          "qualification_records": [
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "independent-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            },
+            {
+              "qualification_id": "Q1",
+              "examined_record": {
+                "record_id": "C1",
+                "previous": {
+                  "relation_id": "R1",
+                  "attempt_id": "A1",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "start": 10,
+                  "end": 20
+                },
+                "proposed": {
+                  "relation_id": "R1",
+                  "attempt_id": "A2",
+                  "target": "ticket-17",
+                  "operation": "update",
+                  "effect": "status-written",
+                  "actor": "operator",
+                  "conditions": {
+                    "revision": "R1",
+                    "state": "pending"
+                  }
+                },
+                "kind": "prior_noncompletion_finality",
+                "issuer": "service-owner",
+                "basis_ref": "source-C1",
+                "valid_from": 40,
+                "valid_until": 60,
+                "settlement_ref": "settlement-1"
+              },
+              "reviewer": "another-reviewer",
+              "basis_ref": "assessment-Q1",
+              "disposition": "qualified_as_supplied"
+            }
+          ]
+        },
+        "limits": "All findings are supplied-record only. No authentication, live state, actual duplicate prevention, retry safety guarantee, authority, actuation, recommendation, monitoring or recruitment.",
+        "input_sha256": "f6933ed7751f944caea53dae5bc6a668fcb562d19e7b1b4226e813ff21cf06a1"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "QRA36",
+      "passed": true,
+      "observation": "no invocation; no artifact",
+      "expected": {
+        "subject_relation": "not_examined",
+        "prior_outcome": "not_examined",
+        "repeat_condition": "not_invoked",
+        "qualified_records": [],
+        "excluded_records": [],
+        "present_warrant": "outside_review",
+        "recruitment_necessity": "outside_review",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      }
+    }
+  ]
+}

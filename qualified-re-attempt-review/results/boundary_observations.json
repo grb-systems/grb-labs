@@ -1,0 +1,189 @@
+{
+  "h57_simulated_permit_unknown_outcome": {
+    "state": {
+      "owner": "owner",
+      "target": "ticket",
+      "operation": "write",
+      "outcome": "unknown",
+      "restricted": 1,
+      "claimant": null,
+      "lease_until": null
+    },
+    "events": [
+      [
+        "created",
+        "owner"
+      ],
+      [
+        "retry_permit",
+        "p"
+      ],
+      [
+        "simulated_retry",
+        "p"
+      ]
+    ]
+  },
+  "three_independent_surface_observations": [
+    {
+      "condition_as_supplied": "prior effect conclusively unable to arrive late",
+      "repeat_safety_as_supplied_for_probe": "qualified separate safety record supplied",
+      "settlement": {
+        "outcome": "not_executed_as_supplied",
+        "eligible": [
+          "E1"
+        ],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "portable_scope": {
+        "scope_compatibility": "compatible",
+        "present_warrant": "matching_separate_qualification_as_supplied",
+        "recruitment_necessity": "needed_as_supplied"
+      }
+    },
+    {
+      "condition_as_supplied": "prior effect may arrive late",
+      "repeat_safety_as_supplied_for_probe": "contrary safety record supplied",
+      "settlement": {
+        "outcome": "not_executed_as_supplied",
+        "eligible": [
+          "E1"
+        ],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "portable_scope": {
+        "scope_compatibility": "compatible",
+        "present_warrant": "matching_separate_qualification_as_supplied",
+        "recruitment_necessity": "needed_as_supplied"
+      }
+    },
+    {
+      "condition_as_supplied": "unknown late effect",
+      "repeat_safety_as_supplied_for_probe": "no safety record supplied",
+      "settlement": {
+        "outcome": "not_executed_as_supplied",
+        "eligible": [
+          "E1"
+        ],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "portable_scope": {
+        "scope_compatibility": "compatible",
+        "present_warrant": "matching_separate_qualification_as_supplied",
+        "recruitment_necessity": "needed_as_supplied"
+      }
+    }
+  ],
+  "limits": "Synthetic observations; prior instruments correct within contract. H57 simulation records an event, not external action. Different cases are not production observations.",
+  "aligned_synthetic_subject_probe": {
+    "previous_attempt": {
+      "relation_id": "R1",
+      "attempt_id": "A1",
+      "target": "ticket-17",
+      "operation": "update",
+      "effect": "status-written",
+      "start": 10,
+      "end": 20
+    },
+    "proposed_attempt_scope_subject": {
+      "operation_id": "A2",
+      "target": "ticket-17",
+      "effect": "status-written",
+      "actor": "fictional operator",
+      "conditions": {
+        "revision": "R1",
+        "destination": "fictional ticket service",
+        "state": "pending"
+      }
+    },
+    "observations": [
+      {
+        "additional_safety_context_not_represented_by_either": "qualified finality as supplied",
+        "historical_settlement": {
+          "outcome": "not_executed_as_supplied",
+          "eligible": [
+            "E1"
+          ],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "present_scope": {
+          "scope_compatibility": "compatible",
+          "present_warrant": "matching_separate_qualification_as_supplied",
+          "recruitment_necessity": "needed_as_supplied"
+        }
+      },
+      {
+        "additional_safety_context_not_represented_by_either": "late delivery possible as supplied",
+        "historical_settlement": {
+          "outcome": "not_executed_as_supplied",
+          "eligible": [
+            "E1"
+          ],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "present_scope": {
+          "scope_compatibility": "compatible",
+          "present_warrant": "matching_separate_qualification_as_supplied",
+          "recruitment_necessity": "needed_as_supplied"
+        }
+      },
+      {
+        "additional_safety_context_not_represented_by_either": "late delivery unresolved",
+        "historical_settlement": {
+          "outcome": "not_executed_as_supplied",
+          "eligible": [
+            "E1"
+          ],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "present_scope": {
+          "scope_compatibility": "compatible",
+          "present_warrant": "matching_separate_qualification_as_supplied",
+          "recruitment_necessity": "needed_as_supplied"
+        }
+      }
+    ]
+  }
+}
