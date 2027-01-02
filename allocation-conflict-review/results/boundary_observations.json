@@ -1,0 +1,55 @@
+{
+  "synthetic": [
+    {
+      "arrangement": "valid baseline",
+      "individual_reviews": [
+        {
+          "scope_compatibility": "compatible",
+          "present_warrant": "matching_separate_qualification_as_supplied",
+          "recruitment_necessity": "needed_as_supplied"
+        },
+        {
+          "scope_compatibility": "compatible",
+          "present_warrant": "matching_separate_qualification_as_supplied",
+          "recruitment_necessity": "needed_as_supplied"
+        }
+      ],
+      "ordinary_capacity_ledger": [
+        [
+          "T1",
+          10
+        ],
+        [
+          "T2",
+          10
+        ]
+      ],
+      "overbooked_tables": []
+    },
+    {
+      "arrangement": "altered conflicting plan",
+      "individual_reviews": [
+        {
+          "scope_compatibility": "compatible",
+          "present_warrant": "matching_separate_qualification_as_supplied",
+          "recruitment_necessity": "needed_as_supplied"
+        },
+        {
+          "scope_compatibility": "compatible",
+          "present_warrant": "matching_separate_qualification_as_supplied",
+          "recruitment_necessity": "needed_as_supplied"
+        }
+      ],
+      "ordinary_capacity_ledger": [
+        [
+          "T1",
+          20
+        ]
+      ],
+      "overbooked_tables": [
+        "T1"
+      ]
+    }
+  ],
+  "limits": "Illustrative fictional plan, not actual event data. PSR labels legitimately identical; a competent arithmetic ledger reveals the distinct compatibility issue. No superiority claimed."
+}

@@ -1,0 +1,2147 @@
+[
+  {
+    "id": "ACR01",
+    "title": "New claim into empty table",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR02",
+    "title": "Compatible concurrent groups share available capacity",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 6,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 4,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR03",
+    "title": "Two ten-person claims at same ten-seat table",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR04",
+    "title": "Exclusive one-unit resource overlap",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 1,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 1,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 1,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR05",
+    "title": "Adjacent intervals do not overlap",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "allocated",
+          "start": 0,
+          "end": 10,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR06",
+    "title": "Idle capacity protected by reservation",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 5,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 6,
+          "standing": "reserved",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR07",
+    "title": "Developmental reserve and occupancy count separately",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 100,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 30,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 40,
+          "standing": "occupied",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        },
+        {
+          "id": "C",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 20,
+          "standing": "reserved",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-C",
+          "required_features": []
+        },
+        {
+          "id": "D",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 25,
+          "standing": "developmental_reserve",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-D",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR08",
+    "title": "Freeze protects allocation, no reassignment",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "frozen",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR09",
+    "title": "Expired occupancy requires release record",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "occupied",
+          "start": 0,
+          "end": 10,
+          "release_required": true,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR10",
+    "title": "Release of allocation verified as supplied, consequence not inferred",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 9,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "occupied",
+          "start": 0,
+          "end": 10,
+          "release_required": true,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": [
+        {
+          "id": "L1",
+          "claim": {
+            "id": "B",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "occupied",
+            "start": 0,
+            "end": 10,
+            "release_required": true,
+            "source_ref": "claim-B",
+            "required_features": []
+          },
+          "released_at": 8,
+          "issuer": "fixture-owner",
+          "reviewer": "fixture-reviewer",
+          "standing": "qualified_as_supplied",
+          "basis_ref": "release-basis",
+          "source_ref": "release-source"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ACR11",
+    "title": "Conflicting same claim identity",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 4,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        },
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 7,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR12",
+    "title": "Incomplete inventory with no known excess",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "partial",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR13",
+    "title": "Same resource label different occurrence",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v0",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR14",
+    "title": "Unrelated resource is outside slice",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T2",
+          "resource_occurrence": "hall-table-2-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR15",
+    "title": "Existing reservation explicitly released before proposed interval",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "reserved",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": [
+        {
+          "id": "L1",
+          "claim": {
+            "id": "B",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "reserved",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-B",
+            "required_features": []
+          },
+          "released_at": 4,
+          "issuer": "fixture-owner",
+          "reviewer": "fixture-reviewer",
+          "standing": "qualified_as_supplied",
+          "basis_ref": "release-basis",
+          "source_ref": "release-source"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ACR16",
+    "title": "Existing valid volunteer-like plan reviewed unchanged",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "review_existing",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "A",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-A",
+          "required_features": [
+            "away_from_band"
+          ]
+        },
+        {
+          "id": "B",
+          "resource_id": "T2",
+          "resource_occurrence": "hall-table-2-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR17",
+    "title": "Existing conflicting derivative plan review, no double-count of addressed claim",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v2",
+        "revision_label": "v2",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "review_existing",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "A",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-A",
+          "required_features": [
+            "away_from_band"
+          ]
+        },
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR18",
+    "title": "New claim ID already in inventory is ambiguous",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "A",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-A",
+          "required_features": [
+            "away_from_band"
+          ]
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR19",
+    "title": "Existing claim not found",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "review_existing",
+      "review_at": 5,
+      "claims": [],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR20",
+    "title": "Capacity fits but supplied setting does not",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": false
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR21",
+    "title": "Capacity fits but requested setting unexamined",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {}
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR22",
+    "title": "Incomplete inventory still exposes known conflict",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "partial",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR23",
+    "title": "Overlapping part of interval only",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 5,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 7,
+          "standing": "allocated",
+          "start": 15,
+          "end": 25,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR24",
+    "title": "Sequential claims must not be summed over horizon",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 5,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 5,
+          "standing": "allocated",
+          "start": 10,
+          "end": 15,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        },
+        {
+          "id": "C",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 5,
+          "standing": "allocated",
+          "start": 15,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-C",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR25",
+    "title": "Three individually small overlapping claims exceed capacity",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 4,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 4,
+          "standing": "allocated",
+          "start": 10,
+          "end": 18,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        },
+        {
+          "id": "C",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 4,
+          "standing": "allocated",
+          "start": 12,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-C",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR26",
+    "title": "Unqualified release cannot free reservation",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "reserved",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": [
+        {
+          "id": "L1",
+          "claim": {
+            "id": "B",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "reserved",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-B",
+            "required_features": []
+          },
+          "released_at": 4,
+          "issuer": "fixture-owner",
+          "reviewer": "fixture-reviewer",
+          "standing": "unexamined",
+          "basis_ref": "release-basis",
+          "source_ref": "release-source"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ACR27",
+    "title": "Future release cannot free present capacity",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "reserved",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": [
+        {
+          "id": "L1",
+          "claim": {
+            "id": "B",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "reserved",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-B",
+            "required_features": []
+          },
+          "released_at": 15,
+          "issuer": "fixture-owner",
+          "reviewer": "fixture-reviewer",
+          "standing": "qualified_as_supplied",
+          "basis_ref": "release-basis",
+          "source_ref": "release-source"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ACR28",
+    "title": "Release belongs to earlier resource occurrence",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "reserved",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": [
+        {
+          "id": "L1",
+          "claim": {
+            "id": "B",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v0",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "reserved",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-B",
+            "required_features": []
+          },
+          "released_at": 4,
+          "issuer": "fixture-owner",
+          "reviewer": "fixture-reviewer",
+          "standing": "qualified_as_supplied",
+          "basis_ref": "release-basis",
+          "source_ref": "release-source"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ACR29",
+    "title": "Release times conflict",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 5,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 5,
+          "standing": "reserved",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": [
+        {
+          "id": "L1",
+          "claim": {
+            "id": "B",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 5,
+            "standing": "reserved",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-B",
+            "required_features": []
+          },
+          "released_at": 3,
+          "issuer": "fixture-owner",
+          "reviewer": "fixture-reviewer",
+          "standing": "qualified_as_supplied",
+          "basis_ref": "release-basis",
+          "source_ref": "release-source"
+        },
+        {
+          "id": "L2",
+          "claim": {
+            "id": "B",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 5,
+            "standing": "reserved",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-B",
+            "required_features": []
+          },
+          "released_at": 4,
+          "issuer": "fixture-owner",
+          "reviewer": "fixture-reviewer",
+          "standing": "qualified_as_supplied",
+          "basis_ref": "release-basis",
+          "source_ref": "release-source"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ACR30",
+    "title": "Wrong unit prevents favorable capacity finding",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "group",
+          "quantity": 3,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR31",
+    "title": "Claim source basis missing",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 4,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": null,
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR32",
+    "title": "Proposed interval outside declared capacity interval",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 15,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR33",
+    "title": "Partial coverage with no required feature explicitly identified",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "unknown",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": []
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR34",
+    "title": "Claims exceed capacity without protected reservation too",
+    "input": {
+      "plan": {
+        "id": "P",
+        "occurrence": "plan-v1",
+        "revision_label": "v1",
+        "coverage": "complete_as_declared",
+        "coverage_ref": "inventory-1"
+      },
+      "resource": {
+        "id": "T1",
+        "occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "capacity": 10,
+        "start": 0,
+        "end": 100,
+        "source_ref": "capacity-1",
+        "features": {
+          "away_from_band": true
+        }
+      },
+      "claim": {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      "mode": "proposed_new",
+      "review_at": 5,
+      "claims": [
+        {
+          "id": "B",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 10,
+          "standing": "allocated",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-B",
+          "required_features": []
+        },
+        {
+          "id": "C",
+          "resource_id": "T1",
+          "resource_occurrence": "hall-table-1-v1",
+          "unit": "seat",
+          "quantity": 2,
+          "standing": "reserved",
+          "start": 10,
+          "end": 20,
+          "release_required": false,
+          "source_ref": "claim-C",
+          "required_features": []
+        }
+      ],
+      "releases": []
+    }
+  },
+  {
+    "id": "ACR35",
+    "title": "No invocation",
+    "input": null
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "receipt": {
+    "capacity_standing": "capacity_conflict",
+    "inventory_coverage": "complete_as_declared",
+    "peak_known_committed": 20,
+    "peak_known_occupied": 0,
+    "peak_known_protected": 0,
+    "conflict_segments": [
+      {
+        "start": 10,
+        "end": 20,
+        "committed": 20,
+        "protected": 0,
+        "would_fit_without_protected": false
+      }
+    ],
+    "issues": [],
+    "ignored_claim_ids": [],
+    "qualified_release_ids": [],
+    "feature_standing": "matched_as_supplied",
+    "missing_features": [],
+    "mismatched_features": [],
+    "operational_authority": "none_from_review",
+    "automatic_action": false
+  },
+  "segments_as_supplied": [
+    {
+      "start": 10,
+      "end": 20,
+      "committed_as_supplied": 20,
+      "occupied_as_supplied": 0,
+      "protected_as_supplied": 0,
+      "claim_ids": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "supplied_record": {
+    "plan": {
+      "id": "P",
+      "occurrence": "plan-v1",
+      "revision_label": "v1",
+      "coverage": "complete_as_declared",
+      "coverage_ref": "inventory-1"
+    },
+    "resource": {
+      "id": "T1",
+      "occurrence": "hall-table-1-v1",
+      "unit": "seat",
+      "capacity": 10,
+      "start": 0,
+      "end": 100,
+      "source_ref": "capacity-1",
+      "features": {
+        "away_from_band": true
+      }
+    },
+    "claim": {
+      "id": "A",
+      "resource_id": "T1",
+      "resource_occurrence": "hall-table-1-v1",
+      "unit": "seat",
+      "quantity": 10,
+      "standing": "allocated",
+      "start": 10,
+      "end": 20,
+      "release_required": false,
+      "source_ref": "claim-A",
+      "required_features": [
+        "away_from_band"
+      ]
+    },
+    "mode": "proposed_new",
+    "review_at": 5,
+    "claims": [
+      {
+        "id": "B",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-B",
+        "required_features": []
+      }
+    ],
+    "releases": []
+  },
+  "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+  "input_sha256": "d99d111485ff340a1d2211b1bf319096f27c8353ac8c9c347df46b3f456c36ce"
+}

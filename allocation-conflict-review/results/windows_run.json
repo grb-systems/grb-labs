@@ -1,0 +1,4253 @@
+{
+  "summary": {
+    "passed": 35,
+    "failed": 0
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.8",
+  "fingerprints": {
+    "cases.json": "9b0c5eda4707c4265ffef663758a49ffb0aa57d1eedf1141beb43444225735c4",
+    "expected_receipts.json": "c2102c893fb8d190cb3ca450f96cc8673240bf1042f04553a69467a9b3fab66a",
+    "SHA256SUMS.txt": "699e88e660514d99d845922fca6ec1e673df2ff5774fd3a9a4888d7fc33b6638",
+    "allocation_conflict_review.py": "be7cc1b11b290886cd3eb3c4c614b17091cc0d23fbf77a85d508c0117378aab3",
+    "run_frozen_cases.py": "02470a8d635d7993ed44c152f644034dcae209e7bb656b00aea246ecc4f0398a",
+    "FROZEN_CONTRACT.md": "cb8c1e2f0aab2f8632d3520d3d2644c140f27ccf207a09d7224b7aacbf642d28"
+  },
+  "results": [
+    {
+      "id": "ACR01",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "compatible_as_supplied",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "compatible_as_supplied",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "8023da51c402ac2d96462210b9a8d1af4186fdddc1f0cd2c4e6fd4d96994ab2d"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR02",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "compatible_as_supplied",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "compatible_as_supplied",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 6,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 4,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "84e83fdc1889f900bfd8593d10e7e013283eaa37c95e15877e63126254ce25ee"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR03",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "capacity_conflict",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 20,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed": 20,
+            "protected": 0,
+            "would_fit_without_protected": false
+          }
+        ],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "capacity_conflict",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 20,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [
+            {
+              "start": 10,
+              "end": 20,
+              "committed": 20,
+              "protected": 0,
+              "would_fit_without_protected": false
+            }
+          ],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 20,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "d99d111485ff340a1d2211b1bf319096f27c8353ac8c9c347df46b3f456c36ce"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR04",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "capacity_conflict",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 2,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed": 2,
+            "protected": 0,
+            "would_fit_without_protected": false
+          }
+        ],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "capacity_conflict",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 2,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [
+            {
+              "start": 10,
+              "end": 20,
+              "committed": 2,
+              "protected": 0,
+              "would_fit_without_protected": false
+            }
+          ],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 2,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 1,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 1,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 1,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "2a07c764870eb7450e07b830c97f3b5042c9dc5428bb9b215f44a035945b88c4"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR05",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "compatible_as_supplied",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "compatible_as_supplied",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "allocated",
+              "start": 0,
+              "end": 10,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "017ec695f622d1285df4ea4890ae2d1cff7de096ee0fc38afa4266da023765a5"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR06",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "capacity_conflict",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 11,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 6,
+        "conflict_segments": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed": 11,
+            "protected": 6,
+            "would_fit_without_protected": true
+          }
+        ],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "capacity_conflict",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 11,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 6,
+          "conflict_segments": [
+            {
+              "start": 10,
+              "end": 20,
+              "committed": 11,
+              "protected": 6,
+              "would_fit_without_protected": true
+            }
+          ],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 11,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 6,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 5,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 6,
+              "standing": "reserved",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "e3c5aa0de7f8ebf76ba5de0e94de8583801ed80796ca8f931a43c44da0352fb0"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR07",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "capacity_conflict",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 115,
+        "peak_known_occupied": 40,
+        "peak_known_protected": 45,
+        "conflict_segments": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed": 115,
+            "protected": 45,
+            "would_fit_without_protected": true
+          }
+        ],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "capacity_conflict",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 115,
+          "peak_known_occupied": 40,
+          "peak_known_protected": 45,
+          "conflict_segments": [
+            {
+              "start": 10,
+              "end": 20,
+              "committed": 115,
+              "protected": 45,
+              "would_fit_without_protected": true
+            }
+          ],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 115,
+            "occupied_as_supplied": 40,
+            "protected_as_supplied": 45,
+            "claim_ids": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 100,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 30,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 40,
+              "standing": "occupied",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            },
+            {
+              "id": "C",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 20,
+              "standing": "reserved",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-C",
+              "required_features": []
+            },
+            {
+              "id": "D",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 25,
+              "standing": "developmental_reserve",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-D",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "ffdb3ce7112f60a14e34615a70d4036e287d6f3f8c8c4e38a0c449c67d73f6ed"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR08",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "capacity_conflict",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 20,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 10,
+        "conflict_segments": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed": 20,
+            "protected": 10,
+            "would_fit_without_protected": true
+          }
+        ],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "capacity_conflict",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 20,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 10,
+          "conflict_segments": [
+            {
+              "start": 10,
+              "end": 20,
+              "committed": 20,
+              "protected": 10,
+              "would_fit_without_protected": true
+            }
+          ],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 20,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 10,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "frozen",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "4c4025ba33b3f36e949a7581c82239988fef39a1c8145094051cd77eabb2357b"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR09",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "unestablished",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [
+          "release_unestablished:B"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "unestablished",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [
+            "release_unestablished:B"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "occupied",
+              "start": 0,
+              "end": 10,
+              "release_required": true,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "627ca4ef48f5ac0a2b0e037fda89bd3c125be3392b53f43cc4b75d91c8adfd82"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR10",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "compatible_as_supplied",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [
+          "L1"
+        ],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "compatible_as_supplied",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [
+            "L1"
+          ],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 9,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "occupied",
+              "start": 0,
+              "end": 10,
+              "release_required": true,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": [
+            {
+              "id": "L1",
+              "claim": {
+                "id": "B",
+                "resource_id": "T1",
+                "resource_occurrence": "hall-table-1-v1",
+                "unit": "seat",
+                "quantity": 10,
+                "standing": "occupied",
+                "start": 0,
+                "end": 10,
+                "release_required": true,
+                "source_ref": "claim-B",
+                "required_features": []
+              },
+              "released_at": 8,
+              "issuer": "fixture-owner",
+              "reviewer": "fixture-reviewer",
+              "standing": "qualified_as_supplied",
+              "basis_ref": "release-basis",
+              "source_ref": "release-source"
+            }
+          ]
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "d65774d0ce769de689f04c39304c3b082bcae1b772beb18da6f3214f5f6d340d"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR11",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "contested",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [
+          "duplicate_claim_id:B"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "contested",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [
+            "duplicate_claim_id:B"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 4,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            },
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 7,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "0f7eb241cb0dd2bdbbdb44962faaaf4584ee74ad029f48f3a4ca3bcc70d042e0"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR12",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "unestablished",
+        "inventory_coverage": "partial",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [
+          "inventory_coverage_unestablished"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "unestablished",
+          "inventory_coverage": "partial",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [
+            "inventory_coverage_unestablished"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "partial",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "8601e589253616bd28e10f92a56f140edd32af43dedf732e9a3fa420810a5637"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR13",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "compatible_as_supplied",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [],
+        "ignored_claim_ids": [
+          "B"
+        ],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "compatible_as_supplied",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [],
+          "ignored_claim_ids": [
+            "B"
+          ],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v0",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "a13d1134faf20bdadebad3d4c42febb9e8d2fca4288e79c4de8a62dc7e53ee84"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR14",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "compatible_as_supplied",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [],
+        "ignored_claim_ids": [
+          "B"
+        ],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "compatible_as_supplied",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [],
+          "ignored_claim_ids": [
+            "B"
+          ],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T2",
+              "resource_occurrence": "hall-table-2-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "25eb06c400687c3c4343db4878eb6b11b7658ea0576ca42d906e1ace3b2733e1"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR15",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "compatible_as_supplied",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [
+          "L1"
+        ],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "compatible_as_supplied",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [
+            "L1"
+          ],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "reserved",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": [
+            {
+              "id": "L1",
+              "claim": {
+                "id": "B",
+                "resource_id": "T1",
+                "resource_occurrence": "hall-table-1-v1",
+                "unit": "seat",
+                "quantity": 10,
+                "standing": "reserved",
+                "start": 10,
+                "end": 20,
+                "release_required": false,
+                "source_ref": "claim-B",
+                "required_features": []
+              },
+              "released_at": 4,
+              "issuer": "fixture-owner",
+              "reviewer": "fixture-reviewer",
+              "standing": "qualified_as_supplied",
+              "basis_ref": "release-basis",
+              "source_ref": "release-source"
+            }
+          ]
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "74240a8b8b2dc5ab2e8df19efe14bacc8befa3020e527075a55a551c098f90a7"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR16",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "compatible_as_supplied",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [],
+        "ignored_claim_ids": [
+          "B"
+        ],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "compatible_as_supplied",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [],
+          "ignored_claim_ids": [
+            "B"
+          ],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "review_existing",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "A",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-A",
+              "required_features": [
+                "away_from_band"
+              ]
+            },
+            {
+              "id": "B",
+              "resource_id": "T2",
+              "resource_occurrence": "hall-table-2-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "cfa9a65b39cb4a57a92daac9410c9e81ff97e6989aaeab96262ced9899688f89"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR17",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "capacity_conflict",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 20,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed": 20,
+            "protected": 0,
+            "would_fit_without_protected": false
+          }
+        ],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "capacity_conflict",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 20,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [
+            {
+              "start": 10,
+              "end": 20,
+              "committed": 20,
+              "protected": 0,
+              "would_fit_without_protected": false
+            }
+          ],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 20,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v2",
+            "revision_label": "v2",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "review_existing",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "A",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-A",
+              "required_features": [
+                "away_from_band"
+              ]
+            },
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "a9e339723341a8cbce44af8c634fbb1429b43c58da7b2732d748ced4984f193c"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR18",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "contested",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 0,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [
+          "proposed_id_already_present:A"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "contested",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 0,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [
+            "proposed_id_already_present:A"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 0,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": []
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "A",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-A",
+              "required_features": [
+                "away_from_band"
+              ]
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "d69d32b9fb5e102211053b67e560a4a4fcda811b509a5452ed3cbc36cc22ccd0"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR19",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "unestablished",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 0,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [
+          "existing_claim_not_exactly_bound:A"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "unestablished",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 0,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [
+            "existing_claim_not_exactly_bound:A"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 0,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": []
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "review_existing",
+          "review_at": 5,
+          "claims": [],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "9f66a12588df123391eeb73ddd516ff33171137bc674aa51db1ffe70910e7b38"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR20",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "compatible_as_supplied",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "mismatch_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [
+          "away_from_band"
+        ],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "compatible_as_supplied",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "mismatch_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [
+            "away_from_band"
+          ],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": false
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "05f7052df6ab8ed3f2afce3b0934a27b65bb03159c80f99347922b469315b0a7"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR21",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "compatible_as_supplied",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "unestablished",
+        "missing_features": [
+          "away_from_band"
+        ],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "compatible_as_supplied",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "unestablished",
+          "missing_features": [
+            "away_from_band"
+          ],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {}
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "a142b32e259f8ffb876b20451752272f06ec64e4cab847e45cd2af890cb6c01e"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR22",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "capacity_conflict",
+        "inventory_coverage": "partial",
+        "peak_known_committed": 20,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed": 20,
+            "protected": 0,
+            "would_fit_without_protected": false
+          }
+        ],
+        "issues": [
+          "inventory_coverage_unestablished"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "capacity_conflict",
+          "inventory_coverage": "partial",
+          "peak_known_committed": 20,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [
+            {
+              "start": 10,
+              "end": 20,
+              "committed": 20,
+              "protected": 0,
+              "would_fit_without_protected": false
+            }
+          ],
+          "issues": [
+            "inventory_coverage_unestablished"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 20,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "partial",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "26d134f71a0c001c767fdb833e75d1e079ae0b774ea811826c13c89cf081f9ae"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR23",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "capacity_conflict",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 12,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [
+          {
+            "start": 15,
+            "end": 20,
+            "committed": 12,
+            "protected": 0,
+            "would_fit_without_protected": false
+          }
+        ],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "capacity_conflict",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 12,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [
+            {
+              "start": 15,
+              "end": 20,
+              "committed": 12,
+              "protected": 0,
+              "would_fit_without_protected": false
+            }
+          ],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 15,
+            "committed_as_supplied": 5,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          },
+          {
+            "start": 15,
+            "end": 20,
+            "committed_as_supplied": 12,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 5,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 7,
+              "standing": "allocated",
+              "start": 15,
+              "end": 25,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "2fd619e09dd9f47be014feebf4caf1d77364b8bb914ab602a7ce4b0cf829dda3"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR24",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "compatible_as_supplied",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "compatible_as_supplied",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 15,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "start": 15,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A",
+              "C"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 5,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 5,
+              "standing": "allocated",
+              "start": 10,
+              "end": 15,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            },
+            {
+              "id": "C",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 5,
+              "standing": "allocated",
+              "start": 15,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-C",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "25e29214a257f8ac3c018705cbbd2123cc3371c489f15b81a1d1a34e543f1b62"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR25",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "capacity_conflict",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 12,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [
+          {
+            "start": 12,
+            "end": 18,
+            "committed": 12,
+            "protected": 0,
+            "would_fit_without_protected": false
+          }
+        ],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "capacity_conflict",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 12,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [
+            {
+              "start": 12,
+              "end": 18,
+              "committed": 12,
+              "protected": 0,
+              "would_fit_without_protected": false
+            }
+          ],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 12,
+            "committed_as_supplied": 8,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "start": 12,
+            "end": 18,
+            "committed_as_supplied": 12,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "start": 18,
+            "end": 20,
+            "committed_as_supplied": 8,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A",
+              "C"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 4,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 4,
+              "standing": "allocated",
+              "start": 10,
+              "end": 18,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            },
+            {
+              "id": "C",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 4,
+              "standing": "allocated",
+              "start": 12,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-C",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "de2234e7ab7b25409ad3a3f571122f065758754e8622cf0b3ef68db2edd7f38d"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR26",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "capacity_conflict",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 20,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 10,
+        "conflict_segments": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed": 20,
+            "protected": 10,
+            "would_fit_without_protected": true
+          }
+        ],
+        "issues": [
+          "release_unqualified:L1"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "capacity_conflict",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 20,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 10,
+          "conflict_segments": [
+            {
+              "start": 10,
+              "end": 20,
+              "committed": 20,
+              "protected": 10,
+              "would_fit_without_protected": true
+            }
+          ],
+          "issues": [
+            "release_unqualified:L1"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 20,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 10,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "reserved",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": [
+            {
+              "id": "L1",
+              "claim": {
+                "id": "B",
+                "resource_id": "T1",
+                "resource_occurrence": "hall-table-1-v1",
+                "unit": "seat",
+                "quantity": 10,
+                "standing": "reserved",
+                "start": 10,
+                "end": 20,
+                "release_required": false,
+                "source_ref": "claim-B",
+                "required_features": []
+              },
+              "released_at": 4,
+              "issuer": "fixture-owner",
+              "reviewer": "fixture-reviewer",
+              "standing": "unexamined",
+              "basis_ref": "release-basis",
+              "source_ref": "release-source"
+            }
+          ]
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "1ea3e3b8cbeec21a46d835d0b6419830be68da757b2330bfa085097c569e85c9"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR27",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "capacity_conflict",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 20,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 10,
+        "conflict_segments": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed": 20,
+            "protected": 10,
+            "would_fit_without_protected": true
+          }
+        ],
+        "issues": [
+          "release_future:L1"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "capacity_conflict",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 20,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 10,
+          "conflict_segments": [
+            {
+              "start": 10,
+              "end": 20,
+              "committed": 20,
+              "protected": 10,
+              "would_fit_without_protected": true
+            }
+          ],
+          "issues": [
+            "release_future:L1"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 20,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 10,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "reserved",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": [
+            {
+              "id": "L1",
+              "claim": {
+                "id": "B",
+                "resource_id": "T1",
+                "resource_occurrence": "hall-table-1-v1",
+                "unit": "seat",
+                "quantity": 10,
+                "standing": "reserved",
+                "start": 10,
+                "end": 20,
+                "release_required": false,
+                "source_ref": "claim-B",
+                "required_features": []
+              },
+              "released_at": 15,
+              "issuer": "fixture-owner",
+              "reviewer": "fixture-reviewer",
+              "standing": "qualified_as_supplied",
+              "basis_ref": "release-basis",
+              "source_ref": "release-source"
+            }
+          ]
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "9ea448eaaefa29800f0b10475e6ce13ff48d37e633e7f1f92f2e33c805c12c16"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR28",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "capacity_conflict",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 20,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 10,
+        "conflict_segments": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed": 20,
+            "protected": 10,
+            "would_fit_without_protected": true
+          }
+        ],
+        "issues": [
+          "release_binding_mismatch:L1"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "capacity_conflict",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 20,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 10,
+          "conflict_segments": [
+            {
+              "start": 10,
+              "end": 20,
+              "committed": 20,
+              "protected": 10,
+              "would_fit_without_protected": true
+            }
+          ],
+          "issues": [
+            "release_binding_mismatch:L1"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 20,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 10,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "reserved",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": [
+            {
+              "id": "L1",
+              "claim": {
+                "id": "B",
+                "resource_id": "T1",
+                "resource_occurrence": "hall-table-1-v0",
+                "unit": "seat",
+                "quantity": 10,
+                "standing": "reserved",
+                "start": 10,
+                "end": 20,
+                "release_required": false,
+                "source_ref": "claim-B",
+                "required_features": []
+              },
+              "released_at": 4,
+              "issuer": "fixture-owner",
+              "reviewer": "fixture-reviewer",
+              "standing": "qualified_as_supplied",
+              "basis_ref": "release-basis",
+              "source_ref": "release-source"
+            }
+          ]
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "250ad95d518355afd7401acd1e2d7adf641130e9be39086986fd7e039391ff8a"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR29",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "contested",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 5,
+        "conflict_segments": [],
+        "issues": [
+          "conflicting_release_times:B"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "contested",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 5,
+          "conflict_segments": [],
+          "issues": [
+            "conflicting_release_times:B"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 5,
+            "claim_ids": [
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 5,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 5,
+              "standing": "reserved",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": [
+            {
+              "id": "L1",
+              "claim": {
+                "id": "B",
+                "resource_id": "T1",
+                "resource_occurrence": "hall-table-1-v1",
+                "unit": "seat",
+                "quantity": 5,
+                "standing": "reserved",
+                "start": 10,
+                "end": 20,
+                "release_required": false,
+                "source_ref": "claim-B",
+                "required_features": []
+              },
+              "released_at": 3,
+              "issuer": "fixture-owner",
+              "reviewer": "fixture-reviewer",
+              "standing": "qualified_as_supplied",
+              "basis_ref": "release-basis",
+              "source_ref": "release-source"
+            },
+            {
+              "id": "L2",
+              "claim": {
+                "id": "B",
+                "resource_id": "T1",
+                "resource_occurrence": "hall-table-1-v1",
+                "unit": "seat",
+                "quantity": 5,
+                "standing": "reserved",
+                "start": 10,
+                "end": 20,
+                "release_required": false,
+                "source_ref": "claim-B",
+                "required_features": []
+              },
+              "released_at": 4,
+              "issuer": "fixture-owner",
+              "reviewer": "fixture-reviewer",
+              "standing": "qualified_as_supplied",
+              "basis_ref": "release-basis",
+              "source_ref": "release-source"
+            }
+          ]
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "bfbe0d095d290b36a2325655741c5d57f4c38e0884fdc625cd49f49dab57cdca"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR30",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "unestablished",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [
+          "claim_unit_mismatch:B"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "unestablished",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [
+            "claim_unit_mismatch:B"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "group",
+              "quantity": 3,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "280c7f56dc27523dbcfec1b439a844c5650d73cdbc1fd0d93f85981130ff2e7c"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR31",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "unestablished",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [
+          "claim_source_unestablished:B"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "unestablished",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [
+            "claim_source_unestablished:B"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 4,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": null,
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "9d646e4741d0e78a68e266c97b875471360f7eea4fbcc1622ce9d3cce776ffd4"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR32",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "unestablished",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": null,
+        "peak_known_occupied": null,
+        "peak_known_protected": null,
+        "conflict_segments": [],
+        "issues": [
+          "resource_interval_unestablished"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "unestablished",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": null,
+          "peak_known_occupied": null,
+          "peak_known_protected": null,
+          "conflict_segments": [],
+          "issues": [
+            "resource_interval_unestablished"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 15,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "c964aa4b41c820a9f33b11ce47dc43d6de78e074fb74234c9d2a92ca95f3c771"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR33",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "unestablished",
+        "inventory_coverage": "unknown",
+        "peak_known_committed": 10,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 0,
+        "conflict_segments": [],
+        "issues": [
+          "inventory_coverage_unestablished"
+        ],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "none_requested",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "unestablished",
+          "inventory_coverage": "unknown",
+          "peak_known_committed": 10,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 0,
+          "conflict_segments": [],
+          "issues": [
+            "inventory_coverage_unestablished"
+          ],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "none_requested",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 10,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 0,
+            "claim_ids": [
+              "A"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "unknown",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": []
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "77769c243938fa340ce111f27f84c20dc9ff178545ad3dcff1bf14392d165f7e"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR34",
+      "passed": true,
+      "expected": {
+        "capacity_standing": "capacity_conflict",
+        "inventory_coverage": "complete_as_declared",
+        "peak_known_committed": 22,
+        "peak_known_occupied": 0,
+        "peak_known_protected": 2,
+        "conflict_segments": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed": 22,
+            "protected": 2,
+            "would_fit_without_protected": false
+          }
+        ],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "matched_as_supplied",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "capacity_standing": "capacity_conflict",
+          "inventory_coverage": "complete_as_declared",
+          "peak_known_committed": 22,
+          "peak_known_occupied": 0,
+          "peak_known_protected": 2,
+          "conflict_segments": [
+            {
+              "start": 10,
+              "end": 20,
+              "committed": 22,
+              "protected": 2,
+              "would_fit_without_protected": false
+            }
+          ],
+          "issues": [],
+          "ignored_claim_ids": [],
+          "qualified_release_ids": [],
+          "feature_standing": "matched_as_supplied",
+          "missing_features": [],
+          "mismatched_features": [],
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "segments_as_supplied": [
+          {
+            "start": 10,
+            "end": 20,
+            "committed_as_supplied": 22,
+            "occupied_as_supplied": 0,
+            "protected_as_supplied": 2,
+            "claim_ids": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ],
+        "supplied_record": {
+          "plan": {
+            "id": "P",
+            "occurrence": "plan-v1",
+            "revision_label": "v1",
+            "coverage": "complete_as_declared",
+            "coverage_ref": "inventory-1"
+          },
+          "resource": {
+            "id": "T1",
+            "occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "capacity": 10,
+            "start": 0,
+            "end": 100,
+            "source_ref": "capacity-1",
+            "features": {
+              "away_from_band": true
+            }
+          },
+          "claim": {
+            "id": "A",
+            "resource_id": "T1",
+            "resource_occurrence": "hall-table-1-v1",
+            "unit": "seat",
+            "quantity": 10,
+            "standing": "allocated",
+            "start": 10,
+            "end": 20,
+            "release_required": false,
+            "source_ref": "claim-A",
+            "required_features": [
+              "away_from_band"
+            ]
+          },
+          "mode": "proposed_new",
+          "review_at": 5,
+          "claims": [
+            {
+              "id": "B",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 10,
+              "standing": "allocated",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-B",
+              "required_features": []
+            },
+            {
+              "id": "C",
+              "resource_id": "T1",
+              "resource_occurrence": "hall-table-1-v1",
+              "unit": "seat",
+              "quantity": 2,
+              "standing": "reserved",
+              "start": 10,
+              "end": 20,
+              "release_required": false,
+              "source_ref": "claim-C",
+              "required_features": []
+            }
+          ],
+          "releases": []
+        },
+        "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+        "input_sha256": "43c16d12b20bad1eb54178f770f1ee55a9b5ffb78c656f58087d082b4aeae515"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "ACR35",
+      "passed": true,
+      "observation": "no invocation; no artifact",
+      "expected": {
+        "capacity_standing": "not_invoked",
+        "inventory_coverage": "not_examined",
+        "peak_known_committed": null,
+        "peak_known_occupied": null,
+        "peak_known_protected": null,
+        "conflict_segments": [],
+        "issues": [],
+        "ignored_claim_ids": [],
+        "qualified_release_ids": [],
+        "feature_standing": "not_examined",
+        "missing_features": [],
+        "mismatched_features": [],
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      }
+    }
+  ]
+}

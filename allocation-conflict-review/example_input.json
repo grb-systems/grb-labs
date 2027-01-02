@@ -1,0 +1,54 @@
+{
+  "plan": {
+    "id": "P",
+    "occurrence": "plan-v1",
+    "revision_label": "v1",
+    "coverage": "complete_as_declared",
+    "coverage_ref": "inventory-1"
+  },
+  "resource": {
+    "id": "T1",
+    "occurrence": "hall-table-1-v1",
+    "unit": "seat",
+    "capacity": 10,
+    "start": 0,
+    "end": 100,
+    "source_ref": "capacity-1",
+    "features": {
+      "away_from_band": true
+    }
+  },
+  "claim": {
+    "id": "A",
+    "resource_id": "T1",
+    "resource_occurrence": "hall-table-1-v1",
+    "unit": "seat",
+    "quantity": 10,
+    "standing": "allocated",
+    "start": 10,
+    "end": 20,
+    "release_required": false,
+    "source_ref": "claim-A",
+    "required_features": [
+      "away_from_band"
+    ]
+  },
+  "mode": "proposed_new",
+  "review_at": 5,
+  "claims": [
+    {
+      "id": "B",
+      "resource_id": "T1",
+      "resource_occurrence": "hall-table-1-v1",
+      "unit": "seat",
+      "quantity": 10,
+      "standing": "allocated",
+      "start": 10,
+      "end": 20,
+      "release_required": false,
+      "source_ref": "claim-B",
+      "required_features": []
+    }
+  ],
+  "releases": []
+}

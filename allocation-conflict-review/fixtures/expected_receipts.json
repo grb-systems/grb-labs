@@ -1,0 +1,813 @@
+[
+  {
+    "id": "ACR01",
+    "receipt": {
+      "capacity_standing": "compatible_as_supplied",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR02",
+    "receipt": {
+      "capacity_standing": "compatible_as_supplied",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR03",
+    "receipt": {
+      "capacity_standing": "capacity_conflict",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [
+        {
+          "start": 10,
+          "end": 20,
+          "committed": 20,
+          "protected": 0,
+          "would_fit_without_protected": false
+        }
+      ],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR04",
+    "receipt": {
+      "capacity_standing": "capacity_conflict",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 2,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [
+        {
+          "start": 10,
+          "end": 20,
+          "committed": 2,
+          "protected": 0,
+          "would_fit_without_protected": false
+        }
+      ],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR05",
+    "receipt": {
+      "capacity_standing": "compatible_as_supplied",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR06",
+    "receipt": {
+      "capacity_standing": "capacity_conflict",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 11,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 6,
+      "conflict_segments": [
+        {
+          "start": 10,
+          "end": 20,
+          "committed": 11,
+          "protected": 6,
+          "would_fit_without_protected": true
+        }
+      ],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR07",
+    "receipt": {
+      "capacity_standing": "capacity_conflict",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 115,
+      "peak_known_occupied": 40,
+      "peak_known_protected": 45,
+      "conflict_segments": [
+        {
+          "start": 10,
+          "end": 20,
+          "committed": 115,
+          "protected": 45,
+          "would_fit_without_protected": true
+        }
+      ],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR08",
+    "receipt": {
+      "capacity_standing": "capacity_conflict",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 10,
+      "conflict_segments": [
+        {
+          "start": 10,
+          "end": 20,
+          "committed": 20,
+          "protected": 10,
+          "would_fit_without_protected": true
+        }
+      ],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR09",
+    "receipt": {
+      "capacity_standing": "unestablished",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [
+        "release_unestablished:B"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR10",
+    "receipt": {
+      "capacity_standing": "compatible_as_supplied",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [
+        "L1"
+      ],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR11",
+    "receipt": {
+      "capacity_standing": "contested",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [
+        "duplicate_claim_id:B"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR12",
+    "receipt": {
+      "capacity_standing": "unestablished",
+      "inventory_coverage": "partial",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [
+        "inventory_coverage_unestablished"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR13",
+    "receipt": {
+      "capacity_standing": "compatible_as_supplied",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [],
+      "ignored_claim_ids": [
+        "B"
+      ],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR14",
+    "receipt": {
+      "capacity_standing": "compatible_as_supplied",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [],
+      "ignored_claim_ids": [
+        "B"
+      ],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR15",
+    "receipt": {
+      "capacity_standing": "compatible_as_supplied",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [
+        "L1"
+      ],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR16",
+    "receipt": {
+      "capacity_standing": "compatible_as_supplied",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [],
+      "ignored_claim_ids": [
+        "B"
+      ],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR17",
+    "receipt": {
+      "capacity_standing": "capacity_conflict",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [
+        {
+          "start": 10,
+          "end": 20,
+          "committed": 20,
+          "protected": 0,
+          "would_fit_without_protected": false
+        }
+      ],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR18",
+    "receipt": {
+      "capacity_standing": "contested",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 0,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [
+        "proposed_id_already_present:A"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR19",
+    "receipt": {
+      "capacity_standing": "unestablished",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 0,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [
+        "existing_claim_not_exactly_bound:A"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR20",
+    "receipt": {
+      "capacity_standing": "compatible_as_supplied",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "mismatch_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [
+        "away_from_band"
+      ],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR21",
+    "receipt": {
+      "capacity_standing": "compatible_as_supplied",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "unestablished",
+      "missing_features": [
+        "away_from_band"
+      ],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR22",
+    "receipt": {
+      "capacity_standing": "capacity_conflict",
+      "inventory_coverage": "partial",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [
+        {
+          "start": 10,
+          "end": 20,
+          "committed": 20,
+          "protected": 0,
+          "would_fit_without_protected": false
+        }
+      ],
+      "issues": [
+        "inventory_coverage_unestablished"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR23",
+    "receipt": {
+      "capacity_standing": "capacity_conflict",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 12,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [
+        {
+          "start": 15,
+          "end": 20,
+          "committed": 12,
+          "protected": 0,
+          "would_fit_without_protected": false
+        }
+      ],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR24",
+    "receipt": {
+      "capacity_standing": "compatible_as_supplied",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR25",
+    "receipt": {
+      "capacity_standing": "capacity_conflict",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 12,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [
+        {
+          "start": 12,
+          "end": 18,
+          "committed": 12,
+          "protected": 0,
+          "would_fit_without_protected": false
+        }
+      ],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR26",
+    "receipt": {
+      "capacity_standing": "capacity_conflict",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 10,
+      "conflict_segments": [
+        {
+          "start": 10,
+          "end": 20,
+          "committed": 20,
+          "protected": 10,
+          "would_fit_without_protected": true
+        }
+      ],
+      "issues": [
+        "release_unqualified:L1"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR27",
+    "receipt": {
+      "capacity_standing": "capacity_conflict",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 10,
+      "conflict_segments": [
+        {
+          "start": 10,
+          "end": 20,
+          "committed": 20,
+          "protected": 10,
+          "would_fit_without_protected": true
+        }
+      ],
+      "issues": [
+        "release_future:L1"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR28",
+    "receipt": {
+      "capacity_standing": "capacity_conflict",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 10,
+      "conflict_segments": [
+        {
+          "start": 10,
+          "end": 20,
+          "committed": 20,
+          "protected": 10,
+          "would_fit_without_protected": true
+        }
+      ],
+      "issues": [
+        "release_binding_mismatch:L1"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR29",
+    "receipt": {
+      "capacity_standing": "contested",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 5,
+      "conflict_segments": [],
+      "issues": [
+        "conflicting_release_times:B"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR30",
+    "receipt": {
+      "capacity_standing": "unestablished",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [
+        "claim_unit_mismatch:B"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR31",
+    "receipt": {
+      "capacity_standing": "unestablished",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [
+        "claim_source_unestablished:B"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR32",
+    "receipt": {
+      "capacity_standing": "unestablished",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": null,
+      "peak_known_occupied": null,
+      "peak_known_protected": null,
+      "conflict_segments": [],
+      "issues": [
+        "resource_interval_unestablished"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR33",
+    "receipt": {
+      "capacity_standing": "unestablished",
+      "inventory_coverage": "unknown",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "conflict_segments": [],
+      "issues": [
+        "inventory_coverage_unestablished"
+      ],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "none_requested",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR34",
+    "receipt": {
+      "capacity_standing": "capacity_conflict",
+      "inventory_coverage": "complete_as_declared",
+      "peak_known_committed": 22,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 2,
+      "conflict_segments": [
+        {
+          "start": 10,
+          "end": 20,
+          "committed": 22,
+          "protected": 2,
+          "would_fit_without_protected": false
+        }
+      ],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "matched_as_supplied",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "ACR35",
+    "receipt": {
+      "capacity_standing": "not_invoked",
+      "inventory_coverage": "not_examined",
+      "peak_known_committed": null,
+      "peak_known_occupied": null,
+      "peak_known_protected": null,
+      "conflict_segments": [],
+      "issues": [],
+      "ignored_claim_ids": [],
+      "qualified_release_ids": [],
+      "feature_standing": "not_examined",
+      "missing_features": [],
+      "mismatched_features": [],
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  }
+]

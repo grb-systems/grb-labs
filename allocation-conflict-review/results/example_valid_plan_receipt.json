@@ -1,0 +1,103 @@
+{
+  "receipt": {
+    "capacity_standing": "compatible_as_supplied",
+    "inventory_coverage": "complete_as_declared",
+    "peak_known_committed": 10,
+    "peak_known_occupied": 0,
+    "peak_known_protected": 0,
+    "conflict_segments": [],
+    "issues": [],
+    "ignored_claim_ids": [
+      "B"
+    ],
+    "qualified_release_ids": [],
+    "feature_standing": "matched_as_supplied",
+    "missing_features": [],
+    "mismatched_features": [],
+    "operational_authority": "none_from_review",
+    "automatic_action": false
+  },
+  "segments_as_supplied": [
+    {
+      "start": 10,
+      "end": 20,
+      "committed_as_supplied": 10,
+      "occupied_as_supplied": 0,
+      "protected_as_supplied": 0,
+      "claim_ids": [
+        "A"
+      ]
+    }
+  ],
+  "supplied_record": {
+    "plan": {
+      "id": "P",
+      "occurrence": "plan-v1",
+      "revision_label": "v1",
+      "coverage": "complete_as_declared",
+      "coverage_ref": "inventory-1"
+    },
+    "resource": {
+      "id": "T1",
+      "occurrence": "hall-table-1-v1",
+      "unit": "seat",
+      "capacity": 10,
+      "start": 0,
+      "end": 100,
+      "source_ref": "capacity-1",
+      "features": {
+        "away_from_band": true
+      }
+    },
+    "claim": {
+      "id": "A",
+      "resource_id": "T1",
+      "resource_occurrence": "hall-table-1-v1",
+      "unit": "seat",
+      "quantity": 10,
+      "standing": "allocated",
+      "start": 10,
+      "end": 20,
+      "release_required": false,
+      "source_ref": "claim-A",
+      "required_features": [
+        "away_from_band"
+      ]
+    },
+    "mode": "review_existing",
+    "review_at": 5,
+    "claims": [
+      {
+        "id": "A",
+        "resource_id": "T1",
+        "resource_occurrence": "hall-table-1-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-A",
+        "required_features": [
+          "away_from_band"
+        ]
+      },
+      {
+        "id": "B",
+        "resource_id": "T2",
+        "resource_occurrence": "hall-table-2-v1",
+        "unit": "seat",
+        "quantity": 10,
+        "standing": "allocated",
+        "start": 10,
+        "end": 20,
+        "release_required": false,
+        "source_ref": "claim-B",
+        "required_features": []
+      }
+    ],
+    "releases": []
+  },
+  "limits": "Supplied records only, no independent completeness, state, feature suitability, permission, scheduling, allocation, prioritization, restoration, release, remediation or monitoring.",
+  "input_sha256": "cfa9a65b39cb4a57a92daac9410c9e81ff97e6989aaeab96262ced9899688f89"
+}

@@ -1,0 +1,419 @@
+{
+  "comparison": "Same-author unblinded ordinary SQLite discrete-time ledger; five fields on finite synthetic integer intervals. No time or superiority claim; a competent ledger may suffice.",
+  "summary": {
+    "matched": 34,
+    "different": 0
+  },
+  "ledger": [
+    {
+      "id": "ACR01",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR02",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR03",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": true,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR04",
+      "peak_known_committed": 2,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": true,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR05",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR06",
+      "peak_known_committed": 11,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 6,
+      "known_conflict": true,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR07",
+      "peak_known_committed": 115,
+      "peak_known_occupied": 40,
+      "peak_known_protected": 45,
+      "known_conflict": true,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR08",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 10,
+      "known_conflict": true,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR09",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR10",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR11",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR12",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR13",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR14",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR15",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR16",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR17",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": true,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR18",
+      "peak_known_committed": 0,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR19",
+      "peak_known_committed": 0,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR20",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "mismatch_as_supplied"
+    },
+    {
+      "id": "ACR21",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "unestablished"
+    },
+    {
+      "id": "ACR22",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": true,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR23",
+      "peak_known_committed": 12,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": true,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR24",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR25",
+      "peak_known_committed": 12,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": true,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR26",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 10,
+      "known_conflict": true,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR27",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 10,
+      "known_conflict": true,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR28",
+      "peak_known_committed": 20,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 10,
+      "known_conflict": true,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR29",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 5,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR30",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR31",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR32",
+      "peak_known_committed": null,
+      "peak_known_occupied": null,
+      "peak_known_protected": null,
+      "known_conflict": false,
+      "feature_standing": "matched_as_supplied"
+    },
+    {
+      "id": "ACR33",
+      "peak_known_committed": 10,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 0,
+      "known_conflict": false,
+      "feature_standing": "none_requested"
+    },
+    {
+      "id": "ACR34",
+      "peak_known_committed": 22,
+      "peak_known_occupied": 0,
+      "peak_known_protected": 2,
+      "known_conflict": true,
+      "feature_standing": "matched_as_supplied"
+    }
+  ],
+  "matches": [
+    {
+      "id": "ACR01",
+      "matched": true
+    },
+    {
+      "id": "ACR02",
+      "matched": true
+    },
+    {
+      "id": "ACR03",
+      "matched": true
+    },
+    {
+      "id": "ACR04",
+      "matched": true
+    },
+    {
+      "id": "ACR05",
+      "matched": true
+    },
+    {
+      "id": "ACR06",
+      "matched": true
+    },
+    {
+      "id": "ACR07",
+      "matched": true
+    },
+    {
+      "id": "ACR08",
+      "matched": true
+    },
+    {
+      "id": "ACR09",
+      "matched": true
+    },
+    {
+      "id": "ACR10",
+      "matched": true
+    },
+    {
+      "id": "ACR11",
+      "matched": true
+    },
+    {
+      "id": "ACR12",
+      "matched": true
+    },
+    {
+      "id": "ACR13",
+      "matched": true
+    },
+    {
+      "id": "ACR14",
+      "matched": true
+    },
+    {
+      "id": "ACR15",
+      "matched": true
+    },
+    {
+      "id": "ACR16",
+      "matched": true
+    },
+    {
+      "id": "ACR17",
+      "matched": true
+    },
+    {
+      "id": "ACR18",
+      "matched": true
+    },
+    {
+      "id": "ACR19",
+      "matched": true
+    },
+    {
+      "id": "ACR20",
+      "matched": true
+    },
+    {
+      "id": "ACR21",
+      "matched": true
+    },
+    {
+      "id": "ACR22",
+      "matched": true
+    },
+    {
+      "id": "ACR23",
+      "matched": true
+    },
+    {
+      "id": "ACR24",
+      "matched": true
+    },
+    {
+      "id": "ACR25",
+      "matched": true
+    },
+    {
+      "id": "ACR26",
+      "matched": true
+    },
+    {
+      "id": "ACR27",
+      "matched": true
+    },
+    {
+      "id": "ACR28",
+      "matched": true
+    },
+    {
+      "id": "ACR29",
+      "matched": true
+    },
+    {
+      "id": "ACR30",
+      "matched": true
+    },
+    {
+      "id": "ACR31",
+      "matched": true
+    },
+    {
+      "id": "ACR32",
+      "matched": true
+    },
+    {
+      "id": "ACR33",
+      "matched": true
+    },
+    {
+      "id": "ACR34",
+      "matched": true
+    }
+  ]
+}

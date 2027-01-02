@@ -159,6 +159,24 @@ py -3 qualified-re-attempt-review/tests/run_frozen_cases.py --output qra_frozen_
 
 Historical non-execution does not establish that an earlier effect cannot still arrive. Duplicate-protection evidence, even if structurally qualified as supplied, does not establish actual retry safety, necessity, present warrant or permission. No execution, recommendatory retry, state monitoring, policy enforcement or real-world qualification.
 
+## Tenth specimen — Allocation Conflict Review PROTO v0.1
+
+[Allocation Conflict Review](allocation-conflict-review/README.md) examines whether one proposed or already recorded claim on an exact resource occurrence can coexist with supplied capacity, overlapping allocations, reservations, protected reserve and applicable release records. Capacity, inventory coverage and supplied required features remain distinct. It does not determine priority, schedule, allocate, release, repair or authorize.
+
+[Qualification record](allocation-conflict-review/TEST_STATUS.md) · [Native Windows result](allocation-conflict-review/results/windows_run.json) · [Frozen contract](allocation-conflict-review/FROZEN_CONTRACT.md) · [Ledger comparison](allocation-conflict-review/results/ledger_comparison.json)
+
+Linux and native Windows 11: 35/35 frozen observations (34 explicit reviews, one no-invocation control), exact full results and six fingerprints. Extracted ZIP and public Linux reruns passed 35/35. Five separate interface smoke checks passed. Same-author unblinded ordinary SQLite ledger matched 34/34 explicit cases on five fields; no superiority claimed. A fictional valid plan needs no correction; two ten-person allocations at a ten-seat table conflict; a capacity-compatible table with the wrong supplied setting is not thereby suitable.
+
+From the repository root:
+
+```powershell
+py -3 allocation-conflict-review/allocation_conflict_review.py review --input allocation-conflict-review/example_input.json
+py -3 allocation-conflict-review/allocation_conflict_review.py review --input allocation-conflict-review/example_valid_plan.json
+py -3 allocation-conflict-review/tests/run_frozen_cases.py --output acr_frozen_run.json
+```
+
+Unoccupied capacity need not be uncommitted or unreserved. An expired scheduled interval need not establish actual release of release-required occupation. No entire-plan certification, actual feature verification, source authentication, authority, prioritization, automatic rearrangement or production qualification.
+
 ## License
 
 GPL-3.0-only. See [LICENSE](LICENSE). This license covers the software and accompanying lab materials in this repository. The separate GRB architectural repositories retain their respective licenses.
