@@ -1,0 +1,2687 @@
+{
+  "summary": {
+    "passed": 31,
+    "failed": 0
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.8",
+  "fingerprints": {
+    "cases.json": "4680435ed554cc9d21b180e9f5831226ebae1b3d4d51d7badbd66f58bedad4fb",
+    "expected_receipts.json": "9e821088c99536720a3fcb1267f50b705df4c1087d4abea60add75510bae8f26",
+    "SHA256SUMS.txt": "e3f3c597e68a7298401e3961a3831d334244b10d919263cce498f6d8eeb7cd5e",
+    "settlement_review.py": "26f5438ddada453ba1192f38c85c1cd971cc147a9748d79a36dc0c3015e3725e",
+    "run_frozen_cases.py": "3d011e1c15108cfe92bce7ba74eef2a98c7ff98e3cfd0b206c31839759128b4c",
+    "FROZEN_CONTRACT.md": "7d92c1e7b7c854d149c642db4d17fa4076016418af1646375a4c24aefed240ff"
+  },
+  "results": [
+    {
+      "id": "SR01",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": []
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "bdadc0c27c66370da88038007121a09b553210feb56e6d78c90a7e08c2af4c95"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR02",
+      "passed": true,
+      "expected": {
+        "outcome": "executed_as_supplied",
+        "eligible": [
+          "E1"
+        ],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "executed_as_supplied",
+          "eligible": [
+            "E1"
+          ],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "03d1b29c13a06b217badf444e0641ca898cb57cf0ba9338e9c9958f48a04d626"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR03",
+      "passed": true,
+      "expected": {
+        "outcome": "not_executed_as_supplied",
+        "eligible": [
+          "E1"
+        ],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "not_executed_as_supplied",
+          "eligible": [
+            "E1"
+          ],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "not_executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "dea71a4c8ea50689afaeae3a3119d8c171ddaeb43e2d1612e338f2521933181a"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR04",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "non_dispositive_reading"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "non_dispositive_reading"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "not_observed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "6c665a088c9031da9b97159c5419ec77ecb013cd48b802616b6b13a6b2bbac9b"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR05",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "negative_coverage_incomplete"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "negative_coverage_incomplete"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "not_executed",
+              "coverage": "partial",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "9e7a7e463a8939796035084870d79a3f39546f3b3a71fbdc429b7c37c5a554b6"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR06",
+      "passed": true,
+      "expected": {
+        "outcome": "executed_as_supplied",
+        "eligible": [
+          "E1"
+        ],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "executed_as_supplied",
+          "eligible": [
+            "E1"
+          ],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "partial",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "e85d8083733bd249de167603bcedb8f4e00d23c74330b4c494dd5bb2e89d4b2b"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR07",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "negative_coverage_incomplete"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "negative_coverage_incomplete"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "not_executed",
+              "coverage": "unknown",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "0f98c526f3c924905694e4756bb591aa89a058cf58ad37e2c756c3a92336c05d"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR08",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "binding_mismatch"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "binding_mismatch"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "104b938b79e22690fb89e90460d1a0513ec6e0a2356de8264ad5709b8665b0ce"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR09",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "binding_mismatch"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "binding_mismatch"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-18",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "990198faae1cd28016e702b6d1fb999008994231a9dd873fdaa44aaf039c2aa1"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR10",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "binding_mismatch"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "binding_mismatch"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "notice-sent"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "26a45a81ae7b9579f7f59984d6513d855e9d3f471f53df332ecd483118418ba5"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR11",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "binding_mismatch"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "binding_mismatch"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "read",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "b5933910c618cf47faf6ef0880940c3ae832deb1175376a43fbb702c99269b4d"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR12",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "window_mismatch"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "window_mismatch"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 11,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "456c873a2ce9232c0eca915484d0401d46216292cc56070b77a7424f7df92973"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR13",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "observation_after_review"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "observation_after_review"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 51,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "6d21559f44fb6552d7927f47b05a4ca45493646e3529f14e8a1eeb88855f6d50"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR14",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "qualification_missing"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "qualification_missing"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": null
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "f8f9eacc0db4959bf2a3434bef3eb305b10416cfca4bfdd8622ce61e212130df"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR15",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "qualification_missing"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "qualification_missing"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "unexamined",
+                "basis_ref": "assertion"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "aec073dfcf787c8137f8ee735ea33803346ef40b1641465ae857b904e5d3b951"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR16",
+      "passed": true,
+      "expected": {
+        "outcome": "contested",
+        "eligible": [
+          "E1",
+          "E2"
+        ],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "contested",
+          "eligible": [
+            "E1",
+            "E2"
+          ],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            },
+            {
+              "id": "E2",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "not_executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E2"
+              },
+              "source_ref": "source-E2"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "0552fdaf12bf44e4354ddc705352065e4fddc8064e6fd4e93843301cc04567d0"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR17",
+      "passed": true,
+      "expected": {
+        "outcome": "contested",
+        "eligible": [
+          "E2",
+          "E1"
+        ],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "contested",
+          "eligible": [
+            "E2",
+            "E1"
+          ],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E2",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "not_executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E2"
+              },
+              "source_ref": "source-E2"
+            },
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "fe592328573f9e871b6664249516c22603628566d08ef73c7133b448430aa2a3"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR18",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "non_dispositive_reading"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "non_dispositive_reading"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "worker_report",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "4239fd4f686ddde367113984a890475e60eca9911c5af9df4d9ee7be7efc7de9"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR19",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "non_dispositive_reading"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "non_dispositive_reading"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "timeout",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "78ce235a425ab57dacca3b253b5a6ec82ad01134824a4120c35d974f5fe36df0"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR20",
+      "passed": true,
+      "expected": {
+        "outcome": "executed_as_supplied",
+        "eligible": [
+          "E1"
+        ],
+        "excluded": [],
+        "occupation": "occupied",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "executed_as_supplied",
+          "eligible": [
+            "E1"
+          ],
+          "excluded": [],
+          "occupation": "occupied",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "occupied",
+            "record_ref": "assignment"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "33d766ac659cec137d4a1851abb295e1d1d00627b8cbe621da0ac82d4eb28978"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR21",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [],
+        "occupation": "lease_expired",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [],
+          "occupation": "lease_expired",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "lease_expired",
+            "record_ref": "expiry"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": []
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "efb161fa51e94427bc1d748dd609ee96468f11bc93509dab706ea78f99d7b6a9"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR22",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "standing_as_supplied",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "standing_as_supplied",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "qualified_as_supplied",
+            "record_ref": "continue",
+            "expires_at": 60
+          },
+          "evidence": []
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "78d01a791f4f15677069d88ca02e534460b6086dd4c220fa4edaeb1875a3d536"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR23",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "lapsed_as_supplied",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "lapsed_as_supplied",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "qualified_as_supplied",
+            "record_ref": "continue",
+            "expires_at": 50
+          },
+          "evidence": []
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "e80661b735d94261de1d4c5714906c0cf69988d8e3f3b29ad42fea2346cdee36"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR24",
+      "passed": true,
+      "expected": {
+        "outcome": "executed_as_supplied",
+        "eligible": [
+          "E1"
+        ],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "unresolved",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "executed_as_supplied",
+          "eligible": [
+            "E1"
+          ],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "unresolved",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "unresolved",
+            "record_ref": "policy-record"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "5899bd82b91b92b6ed2418075b4495e352fe711d4d43a066f4e6b2671c86e1fe"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR25",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "binding_mismatch"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "binding_mismatch"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R2",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "965e02fe30fb544562203bd10cdd74bf1f60dd616a507831a122121939e1a35a"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR26",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [
+          {
+            "id": "E1",
+            "reason": "duplicate_evidence_id"
+          },
+          {
+            "id": "E1",
+            "reason": "duplicate_evidence_id"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [
+            {
+              "id": "E1",
+              "reason": "duplicate_evidence_id"
+            },
+            {
+              "id": "E1",
+              "reason": "duplicate_evidence_id"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            },
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "not_executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "620daf6dd64603e2cd35e4966b8c03a0963a186620182235a0e47a69a27706da"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR27",
+      "passed": true,
+      "expected": {
+        "outcome": "executed_as_supplied",
+        "eligible": [
+          "E1"
+        ],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": null,
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "executed_as_supplied",
+          "eligible": [
+            "E1"
+          ],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": null,
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": null,
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "d6cf83ced802d81e1eaf3c8d76566cdbc609f31da7873000aef544a7aa493c11"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR28",
+      "passed": true,
+      "expected": {
+        "outcome": "executed_as_supplied",
+        "eligible": [
+          "E1"
+        ],
+        "excluded": [
+          {
+            "id": "E2",
+            "reason": "binding_mismatch"
+          }
+        ],
+        "occupation": "released",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "executed_as_supplied",
+          "eligible": [
+            "E1"
+          ],
+          "excluded": [
+            {
+              "id": "E2",
+              "reason": "binding_mismatch"
+            }
+          ],
+          "occupation": "released",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": [
+            {
+              "id": "E1",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A1",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E1"
+              },
+              "source_ref": "source-E1"
+            },
+            {
+              "id": "E2",
+              "binding": {
+                "relation_id": "R1",
+                "attempt_id": "A2",
+                "target": "ticket-17",
+                "operation": "update",
+                "effect": "status-written"
+              },
+              "window_start": 10,
+              "window_end": 20,
+              "observed_at": 30,
+              "reading": "not_executed",
+              "coverage": "complete",
+              "qualification": {
+                "standing": "qualified_as_supplied",
+                "basis_ref": "review-E2"
+              },
+              "source_ref": "source-E2"
+            }
+          ]
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "cd850d0b1e3989254dca43e89c9a5099f7743223668794ae5071b918dbccd5c2"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR29",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [],
+        "occupation": "unknown",
+        "continuation": "absent",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [],
+          "occupation": "unknown",
+          "continuation": "absent",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "unknown",
+            "record_ref": null
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "absent",
+            "record_ref": null,
+            "expires_at": null
+          },
+          "evidence": []
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "23ec2e7a2fc5a8d221930a7e2feab5f197d1dbd9a4e57b504aaa69d27546b0c9"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR30",
+      "passed": true,
+      "expected": {
+        "outcome": "unestablished",
+        "eligible": [],
+        "excluded": [],
+        "occupation": "released",
+        "continuation": "unresolved",
+        "protection": "restricted",
+        "accountable_owner": "operations",
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      },
+      "actual": {
+        "receipt": {
+          "outcome": "unestablished",
+          "eligible": [],
+          "excluded": [],
+          "occupation": "released",
+          "continuation": "unresolved",
+          "protection": "restricted",
+          "accountable_owner": "operations",
+          "retry_safety": "unassessed",
+          "operational_authority": "none_from_review",
+          "automatic_action": false
+        },
+        "supplied_record": {
+          "subject": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written",
+            "start": 10,
+            "end": 20
+          },
+          "as_of": 50,
+          "accountable_owner": "operations",
+          "occupation": {
+            "state": "released",
+            "record_ref": "release-1"
+          },
+          "protection": {
+            "state": "restricted",
+            "record_ref": "restriction-1"
+          },
+          "continuation": {
+            "standing": "qualified_as_supplied",
+            "record_ref": null,
+            "expires_at": 60
+          },
+          "evidence": []
+        },
+        "limits": "Supplied assertions only; not authentication, source retrieval, live settlement, retry safety, authorization, enforcement or monitoring.",
+        "input_sha256": "44c1802b0a2231c23c729a118ae5935e8e08eee06bfa72d5d70acd48384c016f"
+      },
+      "exit": 0,
+      "stderr": "",
+      "input_unchanged": true
+    },
+    {
+      "id": "SR31",
+      "passed": true,
+      "observation": "no invocation; no artifact",
+      "expected": {
+        "outcome": "not_invoked",
+        "eligible": [],
+        "excluded": [],
+        "occupation": "not_examined",
+        "continuation": "not_examined",
+        "protection": "not_examined",
+        "accountable_owner": null,
+        "retry_safety": "unassessed",
+        "operational_authority": "none_from_review",
+        "automatic_action": false
+      }
+    }
+  ]
+}

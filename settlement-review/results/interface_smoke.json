@@ -1,0 +1,33 @@
+{
+  "summary": {
+    "passed": 5,
+    "failed": 0
+  },
+  "results": [
+    {
+      "test": "existing_output_refused",
+      "passed": true,
+      "exit": 2
+    },
+    {
+      "test": "duplicate_JSON_key_refused",
+      "passed": true,
+      "exit": 2
+    },
+    {
+      "test": "nonfinite_JSON_refused",
+      "passed": true,
+      "exit": 2
+    },
+    {
+      "test": "boolean_timestamp_refused",
+      "passed": true,
+      "exit": 2
+    },
+    {
+      "test": "oversize_input_refused",
+      "passed": true,
+      "exit": 2
+    }
+  ]
+}

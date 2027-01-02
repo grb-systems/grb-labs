@@ -1,0 +1,1521 @@
+[
+  {
+    "id": "SR01",
+    "title": "Released worker; no settlement evidence",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": []
+    }
+  },
+  {
+    "id": "SR02",
+    "title": "Supplied qualified positive",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR03",
+    "title": "Qualified complete negative",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "not_executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR04",
+    "title": "Not visible is not non-execution",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "not_observed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR05",
+    "title": "Partial coverage cannot settle non-execution",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "not_executed",
+          "coverage": "partial",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR06",
+    "title": "Qualified positive within partial coverage",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "partial",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR07",
+    "title": "Negative unknown coverage",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "not_executed",
+          "coverage": "unknown",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR08",
+    "title": "Wrong attempt, same effect",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR09",
+    "title": "Wrong target",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-18",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR10",
+    "title": "Wrong effect",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "notice-sent"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR11",
+    "title": "Wrong operation",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "read",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR12",
+    "title": "Insufficient evidence interval",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 11,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR13",
+    "title": "Observation in future",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 51,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR14",
+    "title": "Label alone is not supplied qualification",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": null
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR15",
+    "title": "Unexamined supplied positive",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "unexamined",
+            "basis_ref": "assertion"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR16",
+    "title": "Conflicting qualifying assertions",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        },
+        {
+          "id": "E2",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "not_executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E2"
+          },
+          "source_ref": "source-E2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR17",
+    "title": "Reverse order conflict",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E2",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "not_executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E2"
+          },
+          "source_ref": "source-E2"
+        },
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR18",
+    "title": "Worker report only",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "worker_report",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR19",
+    "title": "Timeout only",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "timeout",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR20",
+    "title": "Same evidence, active worker",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "occupied",
+        "record_ref": "assignment"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR21",
+    "title": "Unresolved outcome with expired lease record",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "lease_expired",
+        "record_ref": "expiry"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": []
+    }
+  },
+  {
+    "id": "SR22",
+    "title": "Standing continuation independent of unknown outcome",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "qualified_as_supplied",
+        "record_ref": "continue",
+        "expires_at": 60
+      },
+      "evidence": []
+    }
+  },
+  {
+    "id": "SR23",
+    "title": "Continuation expires at review boundary",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "qualified_as_supplied",
+        "record_ref": "continue",
+        "expires_at": 50
+      },
+      "evidence": []
+    }
+  },
+  {
+    "id": "SR24",
+    "title": "Settled supplied outcome leaves protection untouched",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "unresolved",
+        "record_ref": "policy-record"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR25",
+    "title": "Wrong relation identity",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R2",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR26",
+    "title": "Duplicate evidence identity withheld, both records retained",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        },
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "not_executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR27",
+    "title": "Missing owner is exposed independently",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": null,
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR28",
+    "title": "Irrelevant contrary record does not erase supported result",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": [
+        {
+          "id": "E1",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A1",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E1"
+          },
+          "source_ref": "source-E1"
+        },
+        {
+          "id": "E2",
+          "binding": {
+            "relation_id": "R1",
+            "attempt_id": "A2",
+            "target": "ticket-17",
+            "operation": "update",
+            "effect": "status-written"
+          },
+          "window_start": 10,
+          "window_end": 20,
+          "observed_at": 30,
+          "reading": "not_executed",
+          "coverage": "complete",
+          "qualification": {
+            "standing": "qualified_as_supplied",
+            "basis_ref": "review-E2"
+          },
+          "source_ref": "source-E2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SR29",
+    "title": "No occupation record, no inferred release",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "unknown",
+        "record_ref": null
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "absent",
+        "record_ref": null,
+        "expires_at": null
+      },
+      "evidence": []
+    }
+  },
+  {
+    "id": "SR30",
+    "title": "Continuation assertion without bound record",
+    "input": {
+      "subject": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written",
+        "start": 10,
+        "end": 20
+      },
+      "as_of": 50,
+      "accountable_owner": "operations",
+      "occupation": {
+        "state": "released",
+        "record_ref": "release-1"
+      },
+      "protection": {
+        "state": "restricted",
+        "record_ref": "restriction-1"
+      },
+      "continuation": {
+        "standing": "qualified_as_supplied",
+        "record_ref": null,
+        "expires_at": 60
+      },
+      "evidence": []
+    }
+  },
+  {
+    "id": "SR31",
+    "title": "No invocation; no output artifact",
+    "input": null
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "subject": {
+    "relation_id": "R1",
+    "attempt_id": "A1",
+    "target": "ticket-17",
+    "operation": "update",
+    "effect": "status-written",
+    "start": 10,
+    "end": 20
+  },
+  "as_of": 50,
+  "accountable_owner": "operations",
+  "occupation": {
+    "state": "released",
+    "record_ref": "release-1"
+  },
+  "protection": {
+    "state": "restricted",
+    "record_ref": "restriction-1"
+  },
+  "continuation": {
+    "standing": "absent",
+    "record_ref": null,
+    "expires_at": null
+  },
+  "evidence": [
+    {
+      "id": "E1",
+      "binding": {
+        "relation_id": "R1",
+        "attempt_id": "A1",
+        "target": "ticket-17",
+        "operation": "update",
+        "effect": "status-written"
+      },
+      "window_start": 10,
+      "window_end": 20,
+      "observed_at": 30,
+      "reading": "not_executed",
+      "coverage": "partial",
+      "qualification": {
+        "standing": "qualified_as_supplied",
+        "basis_ref": "review-E1"
+      },
+      "source_ref": "source-E1"
+    }
+  ]
+}

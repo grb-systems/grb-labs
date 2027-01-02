@@ -125,6 +125,23 @@ py -3 source-coverage-audit/tests/run_frozen_cases.py --output sca_frozen_run.js
 
 Examination-derived and ambiguous denominator standings remain differentiated. Reported full examination is not competence; source universe completeness is not established. Real-source and production qualification remain outstanding.
 
+## Eighth specimen — Settlement Review PROTO v0.1
+
+[Settlement Review](settlement-review/README.md) reconciles supplied evidence for an exact operation attempt and interval, separately representing outcome, owner, occupation, protection and continuation. It does not perform settlement, authenticate records, lift restrictions, determine retry safety, grant authority, monitor or actuate.
+
+[Qualification record](settlement-review/TEST_STATUS.md) · [Native Windows result](settlement-review/results/windows_run.json) · [Frozen contract](settlement-review/FROZEN_CONTRACT.md) · [Ledger comparison](settlement-review/results/ledger_comparison.json)
+
+Linux and native Windows 11: 31/31 frozen observations (30 explicit reviews and one no-invocation harness control), exact full results and six fingerprints. Five separate Linux interface smoke checks passed. The same-author unblinded ordinary SQLite ledger matched all thirty explicit cases on six fields; no demonstrated superiority. An earlier privately retained ASAR H57 specimen reran 15/15; no runtime dependency. A released worker can coexist with an unsettled consequence and continuing restrictions.
+
+From the repository root:
+
+```powershell
+py -3 settlement-review/settlement_review.py review --input settlement-review/example_input.json
+py -3 settlement-review/tests/run_frozen_cases.py --output settlement_frozen_run.json
+```
+
+No observed effect is not evidence of non-execution; a qualified negative requires complete supplied coverage of the addressed interval. Conflicting eligible assertions remain contested. These synthetic results do not establish live settlement, future finality, production safety or resource savings.
+
 ## License
 
 GPL-3.0-only. See [LICENSE](LICENSE). This license covers the software and accompanying lab materials in this repository. The separate GRB architectural repositories retain their respective licenses.

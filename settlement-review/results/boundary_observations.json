@@ -1,0 +1,61 @@
+{
+  "partial_scope": {
+    "applicable": true,
+    "coverage": "partial",
+    "reading": "not visible",
+    "authorizes_retry": false
+  },
+  "released_unsettled": {
+    "owner": "org",
+    "target": "ticket",
+    "operation": "write",
+    "outcome": "unknown",
+    "restricted": 1,
+    "claimant": null,
+    "lease_until": null
+  },
+  "supplied_verified_positive": {
+    "owner": "org",
+    "target": "ticket",
+    "operation": "write",
+    "outcome": "executed",
+    "restricted": 1,
+    "claimant": null,
+    "lease_until": null
+  },
+  "opposite_supplied_verified": {
+    "owner": "org",
+    "target": "ticket",
+    "operation": "write",
+    "outcome": "not_executed",
+    "restricted": 1,
+    "claimant": null,
+    "lease_until": null
+  },
+  "events": [
+    [
+      "created",
+      "org"
+    ],
+    [
+      "take_up",
+      "A"
+    ],
+    [
+      "release",
+      "A"
+    ],
+    [
+      "settled",
+      "executed"
+    ],
+    [
+      "settled",
+      "not_executed"
+    ]
+  ],
+  "handoff_results": [
+    "requested_effect_not_observed_in_supplied_evidence",
+    "requested_effect_not_observed_in_supplied_evidence"
+  ]
+}

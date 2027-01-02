@@ -1,0 +1,421 @@
+{
+  "comparison": "Same-author unblinded SQLite ledger, six output fields; not a measured human comparator. No superiority claim. No invocation not applicable.",
+  "summary": {
+    "matched": 30,
+    "different": 0
+  },
+  "ledger": [
+    {
+      "id": "SR01",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR02",
+      "outcome": "executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR03",
+      "outcome": "not_executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR04",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR05",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR06",
+      "outcome": "executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR07",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR08",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR09",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR10",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR11",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR12",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR13",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR14",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR15",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR16",
+      "outcome": "contested",
+      "eligible": [
+        "E1",
+        "E2"
+      ],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR17",
+      "outcome": "contested",
+      "eligible": [
+        "E2",
+        "E1"
+      ],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR18",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR19",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR20",
+      "outcome": "executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "occupation": "occupied",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR21",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "lease_expired",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR22",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "standing_as_supplied",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR23",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "lapsed_as_supplied",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR24",
+      "outcome": "executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "occupation": "released",
+      "protection": "unresolved",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR25",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR26",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR27",
+      "outcome": "executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": null
+    },
+    {
+      "id": "SR28",
+      "outcome": "executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR29",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "unknown",
+      "protection": "restricted",
+      "continuation": "absent",
+      "accountable_owner": "operations"
+    },
+    {
+      "id": "SR30",
+      "outcome": "unestablished",
+      "eligible": [],
+      "occupation": "released",
+      "protection": "restricted",
+      "continuation": "unresolved",
+      "accountable_owner": "operations"
+    }
+  ],
+  "matches": [
+    {
+      "id": "SR01",
+      "matched": true
+    },
+    {
+      "id": "SR02",
+      "matched": true
+    },
+    {
+      "id": "SR03",
+      "matched": true
+    },
+    {
+      "id": "SR04",
+      "matched": true
+    },
+    {
+      "id": "SR05",
+      "matched": true
+    },
+    {
+      "id": "SR06",
+      "matched": true
+    },
+    {
+      "id": "SR07",
+      "matched": true
+    },
+    {
+      "id": "SR08",
+      "matched": true
+    },
+    {
+      "id": "SR09",
+      "matched": true
+    },
+    {
+      "id": "SR10",
+      "matched": true
+    },
+    {
+      "id": "SR11",
+      "matched": true
+    },
+    {
+      "id": "SR12",
+      "matched": true
+    },
+    {
+      "id": "SR13",
+      "matched": true
+    },
+    {
+      "id": "SR14",
+      "matched": true
+    },
+    {
+      "id": "SR15",
+      "matched": true
+    },
+    {
+      "id": "SR16",
+      "matched": true
+    },
+    {
+      "id": "SR17",
+      "matched": true
+    },
+    {
+      "id": "SR18",
+      "matched": true
+    },
+    {
+      "id": "SR19",
+      "matched": true
+    },
+    {
+      "id": "SR20",
+      "matched": true
+    },
+    {
+      "id": "SR21",
+      "matched": true
+    },
+    {
+      "id": "SR22",
+      "matched": true
+    },
+    {
+      "id": "SR23",
+      "matched": true
+    },
+    {
+      "id": "SR24",
+      "matched": true
+    },
+    {
+      "id": "SR25",
+      "matched": true
+    },
+    {
+      "id": "SR26",
+      "matched": true
+    },
+    {
+      "id": "SR27",
+      "matched": true
+    },
+    {
+      "id": "SR28",
+      "matched": true
+    },
+    {
+      "id": "SR29",
+      "matched": true
+    },
+    {
+      "id": "SR30",
+      "matched": true
+    }
+  ]
+}

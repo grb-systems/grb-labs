@@ -1,0 +1,571 @@
+[
+  {
+    "id": "SR01",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR02",
+    "receipt": {
+      "outcome": "executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "excluded": [],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR03",
+    "receipt": {
+      "outcome": "not_executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "excluded": [],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR04",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "non_dispositive_reading"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR05",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "negative_coverage_incomplete"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR06",
+    "receipt": {
+      "outcome": "executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "excluded": [],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR07",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "negative_coverage_incomplete"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR08",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "binding_mismatch"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR09",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "binding_mismatch"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR10",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "binding_mismatch"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR11",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "binding_mismatch"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR12",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "window_mismatch"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR13",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "observation_after_review"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR14",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "qualification_missing"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR15",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "qualification_missing"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR16",
+    "receipt": {
+      "outcome": "contested",
+      "eligible": [
+        "E1",
+        "E2"
+      ],
+      "excluded": [],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR17",
+    "receipt": {
+      "outcome": "contested",
+      "eligible": [
+        "E2",
+        "E1"
+      ],
+      "excluded": [],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR18",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "non_dispositive_reading"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR19",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "non_dispositive_reading"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR20",
+    "receipt": {
+      "outcome": "executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "excluded": [],
+      "occupation": "occupied",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR21",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [],
+      "occupation": "lease_expired",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR22",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [],
+      "occupation": "released",
+      "continuation": "standing_as_supplied",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR23",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [],
+      "occupation": "released",
+      "continuation": "lapsed_as_supplied",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR24",
+    "receipt": {
+      "outcome": "executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "excluded": [],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "unresolved",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR25",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "binding_mismatch"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR26",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [
+        {
+          "id": "E1",
+          "reason": "duplicate_evidence_id"
+        },
+        {
+          "id": "E1",
+          "reason": "duplicate_evidence_id"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR27",
+    "receipt": {
+      "outcome": "executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "excluded": [],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": null,
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR28",
+    "receipt": {
+      "outcome": "executed_as_supplied",
+      "eligible": [
+        "E1"
+      ],
+      "excluded": [
+        {
+          "id": "E2",
+          "reason": "binding_mismatch"
+        }
+      ],
+      "occupation": "released",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR29",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [],
+      "occupation": "unknown",
+      "continuation": "absent",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR30",
+    "receipt": {
+      "outcome": "unestablished",
+      "eligible": [],
+      "excluded": [],
+      "occupation": "released",
+      "continuation": "unresolved",
+      "protection": "restricted",
+      "accountable_owner": "operations",
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  },
+  {
+    "id": "SR31",
+    "receipt": {
+      "outcome": "not_invoked",
+      "eligible": [],
+      "excluded": [],
+      "occupation": "not_examined",
+      "continuation": "not_examined",
+      "protection": "not_examined",
+      "accountable_owner": null,
+      "retry_safety": "unassessed",
+      "operational_authority": "none_from_review",
+      "automatic_action": false
+    }
+  }
+]
